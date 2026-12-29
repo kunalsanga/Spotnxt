@@ -1,0 +1,112 @@
+{
+  "info": {
+    "name": "Spotnxt Demo Mode API Tests",
+    "description": "A collection of API endpoints to test the Demo Mode (Meta Integration) in Spotnxt.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Generate AI Audit Recommendations",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/audit-recommendations",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "audit-recommendations"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"user_id\": 1,\n  \"ad_account_id\": \"act_demo_123456\",\n  \"campaign_id\": \"12345678901\",\n  \"audit_report\": {\n    \"issues\": [\n      {\n        \"entity_type\": \"adset\",\n        \"entity_id\": \"12345678902\",\n        \"issue\": \"Audience Too Broad\",\n        \"recommendation\": \"Decrease max age to 45\",\n        \"field\": \"targeting.age_max\",\n        \"recommended_value\": 45\n      }\n    ]\n  }\n}"
+        }
+      }
+    },
+    {
+      "name": "2. Apply AI Recommendations (Mutation)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/apply-recommendations",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "apply-recommendations"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"user_id\": 1,\n  \"ad_account_id\": \"act_demo_123456\",\n  \"selected_changes\": [\n    {\n      \"entity_type\": \"adset\",\n      \"entity_id\": \"12345678902\",\n      \"field\": \"targeting.age_max\",\n      \"new_value\": 45\n    }\n  ]\n}"
+        }
+      }
+    },
+    {
+      "name": "3. Create Multi-Variant Campaign (Mutation)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/create-campaign",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "create-campaign"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"user_id\": 1,\n  \"ad_account_id\": \"act_demo_123456\",\n  \"campaign_name\": \"AI Generated Demo Campaign\",\n  \"objective\": \"OUTCOME_TRAFFIC\",\n  \"special_ad_categories\": [],\n  \"ad_sets\": [\n    {\n      \"adset_name\": \"Demo Target Audience\",\n      \"daily_budget\": 50000,\n      \"targeting\": {\n        \"age_min\": 18,\n        \"age_max\": 65,\n        \"geo_locations\": {\"countries\": [\"US\"]}\n      },\n      \"ads\": [\n        {\n          \"ad_name\": \"Demo Ad 1\",\n          \"ad_type\": \"IMAGE\",\n          \"ad_copy\": {\n            \"primary_text\": \"Test Primary Text\",\n            \"headline\": \"Test Headline\",\n            \"description\": \"Test Desc\"\n          },\n          \"creative\": {\n            \"image_hash\": \"mock_hash_123\",\n            \"call_to_action\": \"LEARN_MORE\",\n            \"destination_url\": \"https://spotnxt.com\"\n          }\n        }\n      ]\n    }\n  ]\n}"
+        }
+      }
+    },
+    {
+      "name": "4. Refresh Campaign Live Data",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/campaigns/12345678901/refresh",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "campaigns",
+            "12345678901",
+            "refresh"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8000"
+    }
+  ]
+}

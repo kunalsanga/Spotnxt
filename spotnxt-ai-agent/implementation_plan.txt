@@ -1,0 +1,103 @@
+
+============================================================
+       IMPLEMENTATION PLAN - LANDING PAGE CONSISTENCY
+============================================================
+
+We will add a new module to the Creative Audit workflow that
+validates the consistency between the Ad Creative and its
+Landing Page.
+
+
+------------------------------------------------------------
+USER REVIEW REQUIRED
+------------------------------------------------------------
+
+[ ] Meta API Fields:
+        We need to modify 'services/meta_api.py' to request 
+        additional fields:
+          - call_to_action_type
+          - link_url
+          - object_story_spec
+
+        This is necessary to extract the landing page URL.
+
+
+------------------------------------------------------------
+PROPOSED CHANGES
+------------------------------------------------------------
+
+1. CORE LOGIC & TOOLS
+
+   A. [NEW] landing_page_consistency.py
+      Location: agents/tools/analysis/creative_analysis/
+
+      Create a new node 'landing_page_consistency_node'.
+      Logic:
+      1. Iterate through 'state["creatives"]'.
+      2. Check if a valid URL exists (from CTA or Link Data).
+      3. Use 'LandingPageScraper' to fetch page content.
+      4. Use LLM to compare Ad Claims (from visual_analysis)
+         vs. Page Content.
+      5. Add insights to 'creative["landing_page_audit"]'.
+
+   B. [NEW] landing_page_scraper.py
+      Location: agents/tools/analysis/webscrapping/
+
+      - Simple scraper using 'httpx' or 'playwright'.
+      - Fetches text content from a valid URL.
+      - Handles timeouts and errors gracefully.
+
+
+2. DATA FETCHING
+
+   A. [MODIFY] meta_api.py
+      Location: services/meta_api.py
+
+      - Update 'get_creatives_for_ads'.
+      - Include fields: 'call_to_action_type', 'link_url',
+        'object_story_spec'.
+
+   B. [MODIFY] meta_ads_creative_fetch.py
+      Location: agents/tools/analysis/general_analysis/
+
+      - Update extraction logic.
+      - Parse CTA URL from 'object_story_spec' or direct fields.
+      - Store in 'creative["website_url"]'.
+
+
+3. GRAPH INTEGRATION
+
+   A. [MODIFY] audit.py
+      Location: agents/subgraphs/audit.py
+
+      - Import 'landing_page_consistency_node'.
+      - Update workflow:
+        analyze_visuals -> landing_page_consistency_node -> score_creatives
+
+
+------------------------------------------------------------
+VERIFICATION PLAN
+------------------------------------------------------------
+
+1. AUTOMATED TESTS
+   - We will NOT run automated tests for this feature as it
+     requires live URLs.
+
+2. MANUAL VERIFICATION
+
+   A. Configure Environment
+      - Ensure valid Meta Ads credentials in DB.
+   
+   B. Run Audit
+      - Trigger audit via chat (e.g., "Audit my ads").
+   
+   C. Check Logs
+      - Verify 'fetch_creatives' captures the URL.
+      - Verify 'landing_page_consistency_node' runs.
+      - Verify Scraper visits the URL.
+      - Verify Insights are generated.
+   
+   D. Verify Output
+      - Check final report for "Landing Page Consistency".
+
+============================================================

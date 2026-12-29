@@ -1,0 +1,342 @@
+[
+  {
+    "fb_ad_set_id": "adset_833015142860562",
+    "campaign_id": "camp_610222946839743",
+    "name": "Ad Set 1 - TRAFFIC Campaign - Fatigue (2)",
+    "status": "ACTIVE",
+    "budget_type": "DAILY",
+    "budget_value": 40.0,
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    }
+  },
+  {
+    "fb_ad_set_id": "adset_165311584139989",
+    "campaign_id": "camp_601423703157316",
+    "name": "Ad Set 2 - SALES Campaign - Fatigue (3)",
+    "status": "ACTIVE",
+    "budget_type": "DAILY",
+    "budget_value": 20.0,
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    }
+  },
+  {
+    "fb_ad_set_id": "adset_192067095982386",
+    "campaign_id": "camp_835149948635230",
+    "name": "Ad Set 3 - APP_PROMOTION Campaign - Underperforming (4)",
+    "status": "ACTIVE",
+    "budget_type": "DAILY",
+    "budget_value": 20.0,
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    }
+  },
+  {
+    "fb_ad_set_id": "adset_251220772434788",
+    "campaign_id": "camp_377485728077125",
+    "name": "Ad Set 4 - SALES Campaign - Average (5)",
+    "status": "ACTIVE",
+    "budget_type": "DAILY",
+    "budget_value": 200.0,
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    }
+  },
+  {
+    "fb_ad_set_id": "adset_414726012532552",
+    "campaign_id": "camp_575609559443652",
+    "name": "Ad Set 5 - AWARENESS Campaign - Fatigue (6)",
+    "status": "ACTIVE",
+    "budget_type": "DAILY",
+    "budget_value": 80.0,
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    }
+  },
+  {
+    "fb_ad_set_id": "adset_773561197017124",
+    "campaign_id": "camp_401964901818023",
+    "name": "Ad Set 6 - TRAFFIC Campaign - Average (7)",
+    "status": "ACTIVE",
+    "budget_type": "DAILY",
+    "budget_value": 20.0,
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    }
+  },
+  {
+    "fb_ad_set_id": "adset_513798464272057",
+    "campaign_id": "camp_432291701879833",
+    "name": "Ad Set 7 - APP_PROMOTION Campaign - Fatigue (8)",
+    "status": "ACTIVE",
+    "budget_type": "DAILY",
+    "budget_value": 80.0,
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    }
+  },
+  {
+    "fb_ad_set_id": "adset_759137759272361",
+    "campaign_id": "camp_876755225695057",
+    "name": "Ad Set 8 - SALES Campaign - Fatigue (1)",
+    "status": "ACTIVE",
+    "budget_type": "DAILY",
+    "budget_value": 20.0,
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    }
+  },
+  {
+    "fb_ad_set_id": "adset_207092733844052",
+    "campaign_id": "camp_610222946839743",
+    "name": "Ad Set 9 - TRAFFIC Campaign - Fatigue (2)",
+    "status": "ACTIVE",
+    "budget_type": "DAILY",
+    "budget_value": 40.0,
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    }
+  },
+  {
+    "fb_ad_set_id": "adset_791660769334589",
+    "campaign_id": "camp_601423703157316",
+    "name": "Ad Set 10 - SALES Campaign - Fatigue (3)",
+    "status": "ACTIVE",
+    "budget_type": "DAILY",
+    "budget_value": 20.0,
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    }
+  },
+  {
+    "fb_ad_set_id": "adset_564105674942641",
+    "campaign_id": "camp_835149948635230",
+    "name": "Ad Set 11 - APP_PROMOTION Campaign - Underperforming (4)",
+    "status": "ACTIVE",
+    "budget_type": "DAILY",
+    "budget_value": 20.0,
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    }
+  },
+  {
+    "fb_ad_set_id": "adset_198922744896027",
+    "campaign_id": "camp_377485728077125",
+    "name": "Ad Set 12 - SALES Campaign - Average (5)",
+    "status": "ACTIVE",
+    "budget_type": "DAILY",
+    "budget_value": 200.0,
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    }
+  },
+  {
+    "fb_ad_set_id": "adset_171545007630107",
+    "campaign_id": "camp_575609559443652",
+    "name": "Ad Set 13 - AWARENESS Campaign - Fatigue (6)",
+    "status": "ACTIVE",
+    "budget_type": "DAILY",
+    "budget_value": 80.0,
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    }
+  },
+  {
+    "fb_ad_set_id": "adset_824958448574949",
+    "campaign_id": "camp_401964901818023",
+    "name": "Ad Set 14 - TRAFFIC Campaign - Average (7)",
+    "status": "ACTIVE",
+    "budget_type": "DAILY",
+    "budget_value": 20.0,
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    }
+  },
+  {
+    "fb_ad_set_id": "adset_199864636860177",
+    "campaign_id": "camp_432291701879833",
+    "name": "Ad Set 15 - APP_PROMOTION Campaign - Fatigue (8)",
+    "status": "ACTIVE",
+    "budget_type": "DAILY",
+    "budget_value": 80.0,
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    }
+  },
+  {
+    "fb_ad_set_id": "adset_740759012380617",
+    "campaign_id": "camp_876755225695057",
+    "name": "Ad Set 16 - SALES Campaign - Fatigue (1)",
+    "status": "ACTIVE",
+    "budget_type": "DAILY",
+    "budget_value": 20.0,
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    }
+  },
+  {
+    "fb_ad_set_id": "adset_105223152764104",
+    "campaign_id": "camp_610222946839743",
+    "name": "Ad Set 17 - TRAFFIC Campaign - Fatigue (2)",
+    "status": "ACTIVE",
+    "budget_type": "DAILY",
+    "budget_value": 40.0,
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    }
+  },
+  {
+    "fb_ad_set_id": "adset_213730544180549",
+    "campaign_id": "camp_601423703157316",
+    "name": "Ad Set 18 - SALES Campaign - Fatigue (3)",
+    "status": "ACTIVE",
+    "budget_type": "DAILY",
+    "budget_value": 20.0,
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    }
+  },
+  {
+    "fb_ad_set_id": "adset_559038687565727",
+    "campaign_id": "camp_835149948635230",
+    "name": "Ad Set 19 - APP_PROMOTION Campaign - Underperforming (4)",
+    "status": "ACTIVE",
+    "budget_type": "DAILY",
+    "budget_value": 20.0,
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    }
+  },
+  {
+    "fb_ad_set_id": "adset_797265790560989",
+    "campaign_id": "camp_377485728077125",
+    "name": "Ad Set 20 - SALES Campaign - Average (5)",
+    "status": "ACTIVE",
+    "budget_type": "DAILY",
+    "budget_value": 200.0,
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    }
+  }
+]

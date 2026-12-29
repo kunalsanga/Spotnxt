@@ -1,0 +1,52 @@
+[
+  {
+    "campaign_id": "g_camp_365893704080768",
+    "ad_account_id": "g_act_5045303579",
+    "name": "VIDEO Campaign - Seasonal (1)",
+    "status": "ENABLED",
+    "campaign_type": "VIDEO",
+    "bidding_strategy": "MAXIMIZE_CLICKS",
+    "daily_budget": 500,
+    "start_time": "2026-07-07T13:18:16.048179"
+  },
+  {
+    "campaign_id": "g_camp_265273558083711",
+    "ad_account_id": "g_act_5045303579",
+    "name": "PERFORMANCE_MAX Campaign - Fatigue (2)",
+    "status": "ENABLED",
+    "campaign_type": "PERFORMANCE_MAX",
+    "bidding_strategy": "TARGET_ROAS",
+    "daily_budget": 250,
+    "start_time": "2026-07-07T13:18:16.048179"
+  },
+  {
+    "campaign_id": "g_camp_670941422610273",
+    "ad_account_id": "g_act_5045303579",
+    "name": "DISPLAY Campaign - High_performing (3)",
+    "status": "ENABLED",
+    "campaign_type": "DISPLAY",
+    "bidding_strategy": "MAXIMIZE_CLICKS",
+    "daily_budget": 250,
+    "start_time": "2026-07-07T13:18:16.048179"
+  },
+  {
+    "campaign_id": "g_camp_743140663585090",
+    "ad_account_id": "g_act_5045303579",
+    "name": "VIDEO Campaign - High_performing (4)",
+    "status": "ENABLED",
+    "campaign_type": "VIDEO",
+    "bidding_strategy": "MAXIMIZE_CLICKS",
+    "daily_budget": 250,
+    "start_time": "2026-07-07T13:18:16.048179"
+  },
+  {
+    "campaign_id": "g_camp_898974119305027",
+    "ad_account_id": "g_act_5045303579",
+    "name": "DISPLAY Campaign - Seasonal (5)",
+    "status": "ENABLED",
+    "campaign_type": "DISPLAY",
+    "bidding_strategy": "MAXIMIZE_CLICKS",
+    "daily_budget": 250,
+    "start_time": "2026-07-07T13:18:16.048179"
+  }
+]

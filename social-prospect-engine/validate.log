@@ -1,0 +1,258 @@
+=== Testing Successful Flow ===
+Validation failed: 
+=== Testing Successful Flow ===
+Successful Flow Validated.
+=== Testing Scraper Failure ===
+Scraper Failure Validated.
+=== Testing AI Failure ===
+AI Failure Validated: Post saved, no analysis.
+=== Testing Idempotent Processing ===
+Idempotent Processing Validated.
+=== Testing Graceful Worker Shutdown ===
+=== Testing Successful Flow ===
+Successful Flow Validated.
+=== Testing Scraper Failure ===
+Scraper Failure Validated.
+=== Testing AI Failure ===
+AI Failure Validated: Post saved, no analysis.
+=== Testing Idempotent Processing ===
+Idempotent Processing Validated.
+=== Testing Graceful Worker Shutdown ===
+Mock processing job 1
+Mock processing job 2
+Mock processing job 3
+Graceful Shutdown Validated.
+ALL VALIDATIONS PASSED.
+=== Testing Successful Flow ===
+=== Testing Scraper Failure ===
+Scraper Failure Validated.
+=== Testing AI Failure ===
+AI Failure Validated: Post saved, no analysis.
+=== Testing Idempotent Processing ===
+=== Testing Graceful Worker Shutdown ===
+Mock processing job 1
+Graceful Shutdown Validated.
+=== Testing Successful Flow ===
+Successful Flow Validated.
+=== Testing Scraper Failure ===
+Scraper Failure Validated.
+=== Testing AI Failure ===
+AI Failure Validated: Post saved, no analysis.
+=== Testing Idempotent Processing ===
+Idempotent Processing Validated.
+=== Testing Graceful Worker Shutdown ===
+Mock processing job 1
+Graceful Shutdown Validated.
+=== Testing Successful Flow ===
+Successful Flow Validated.
+=== Testing Scraper Failure ===
+Scraper Failure Validated.
+=== Testing AI Failure ===
+AI Failure Validated: Post saved, no analysis.
+=== Testing Idempotent Processing ===
+Idempotent Processing Validated.
+=== Testing Graceful Worker Shutdown ===
+Mock processing job 1
+Graceful Shutdown Validated.
+=== Testing Successful Flow ===
+Successful Flow Validated.
+=== Testing Scraper Failure ===
+Scraper Failure Validated.
+=== Testing AI Failure ===
+AI Failure Validated: Post saved, no analysis.
+=== Testing Idempotent Processing ===
+Idempotent Processing Validated.
+=== Testing Graceful Worker Shutdown ===
+Mock processing job 1
+Graceful Shutdown Validated.
+=== Testing Successful Flow ===
+Successful Flow Validated.
+=== Testing Scraper Failure ===
+Scraper Failure Validated.
+=== Testing AI Failure ===
+AI Failure Validated: Post saved, no analysis.
+=== Testing Idempotent Processing ===
+Idempotent Processing Validated.
+=== Testing Graceful Worker Shutdown ===
+Mock processing job 1
+Graceful Shutdown Validated.
+=== Testing Successful Flow ===
+Successful Flow Validated.
+=== Testing Scraper Failure ===
+Scraper Failure Validated.
+=== Testing AI Failure ===
+AI Failure Validated: Post saved, no analysis.
+=== Testing Idempotent Processing ===
+Idempotent Processing Validated.
+=== Testing Graceful Worker Shutdown ===
+Mock processing job 1
+Graceful Shutdown Validated.
+=== Testing Successful Flow ===
+Successful Flow Validated.
+=== Testing Scraper Failure ===
+Scraper Failure Validated.
+=== Testing AI Failure ===
+AI Failure Validated: Post saved, no analysis.
+=== Testing Idempotent Processing ===
+Idempotent Processing Validated.
+=== Testing Graceful Worker Shutdown ===
+Mock processing job 1
+Graceful Shutdown Validated.
+=== Testing Successful Flow ===
+Successful Flow Validated.
+=== Testing Scraper Failure ===
+Scraper Failure Validated.
+=== Testing AI Failure ===
+AI Failure Validated: Post saved, no analysis.
+=== Testing Idempotent Processing ===
+Idempotent Processing Validated.
+=== Testing Graceful Worker Shutdown ===
+Mock processing job 1
+Graceful Shutdown Validated.
+=== Testing Successful Flow ===
+Successful Flow Validated.
+=== Testing Scraper Failure ===
+Scraper Failure Validated.
+=== Testing AI Failure ===
+AI Failure Validated: Post saved, no analysis.
+=== Testing Idempotent Processing ===
+Idempotent Processing Validated.
+=== Testing Graceful Worker Shutdown ===
+Mock processing job 1
+Graceful Shutdown Validated.
+=== Testing Successful Flow ===
+Successful Flow Validated.
+=== Testing Scraper Failure ===
+Scraper Failure Validated.
+=== Testing AI Failure ===
+AI Failure Validated: Post saved, no analysis.
+=== Testing Idempotent Processing ===
+Idempotent Processing Validated.
+=== Testing Graceful Worker Shutdown ===
+Mock processing job 1
+Graceful Shutdown Validated.
+=== Testing Successful Flow ===
+Successful Flow Validated.
+=== Testing Scraper Failure ===
+Scraper Failure Validated.
+=== Testing AI Failure ===
+AI Failure Validated: Post saved, no analysis.
+=== Testing Idempotent Processing ===
+Idempotent Processing Validated.
+=== Testing Graceful Worker Shutdown ===
+Mock processing job 1
+Graceful Shutdown Validated.
+=== Testing Successful Flow ===
+Successful Flow Validated.
+=== Testing Scraper Failure ===
+Scraper Failure Validated.
+=== Testing AI Failure ===
+AI Failure Validated: Post saved, no analysis.
+=== Testing Idempotent Processing ===
+Idempotent Processing Validated.
+=== Testing Graceful Worker Shutdown ===
+Mock processing job 1
+Graceful Shutdown Validated.
+=== Testing Successful Flow ===
+Successful Flow Validated.
+=== Testing Scraper Failure ===
+Scraper Failure Validated.
+=== Testing AI Failure ===
+AI Failure Validated: Post saved, no analysis.
+=== Testing Idempotent Processing ===
+Idempotent Processing Validated.
+=== Testing Graceful Worker Shutdown ===
+Mock processing job 1
+Graceful Shutdown Validated.
+=== Testing Successful Flow ===
+Successful Flow Validated.
+=== Testing Scraper Failure ===
+Scraper Failure Validated.
+=== Testing AI Failure ===
+AI Failure Validated: Post saved, no analysis.
+=== Testing Idempotent Processing ===
+Idempotent Processing Validated.
+=== Testing Graceful Worker Shutdown ===
+Mock processing job 1
+Graceful Shutdown Validated.
+=== Testing Successful Flow ===
+Successful Flow Validated.
+=== Testing Scraper Failure ===
+Scraper Failure Validated.
+=== Testing AI Failure ===
+AI Failure Validated: Post saved, no analysis.
+=== Testing Idempotent Processing ===
+Idempotent Processing Validated.
+=== Testing Graceful Worker Shutdown ===
+Mock processing job 1
+Graceful Shutdown Validated.
+=== Testing Reddit Successful Flow ===
+=== Testing Reddit Post Normalization ===
+Reddit Post Normalization Validated.
+=== Testing Source Field Backward Compatibility ===
+Source Field Backward Compatibility Validated.
+=== Testing Reddit Successful Flow ===
+=== Testing Reddit Successful Flow ===
+=== Testing Reddit Successful Flow ===
+=== Testing Reddit Successful Flow ===
+Reddit Successful Flow Validated.
+=== Testing Reddit Source Routing ===
+Reddit Source Routing Validated.
+=== Testing Reddit Scraper Failure ===
+Reddit Scraper Failure Validated.
+=== Testing API Source Filter ===
+=== Testing Reddit Successful Flow ===
+Reddit Successful Flow Validated.
+=== Testing Reddit Source Routing ===
+Reddit Source Routing Validated.
+=== Testing Reddit Scraper Failure ===
+Reddit Scraper Failure Validated.
+=== Testing Reddit Post Normalization ===
+Reddit Post Normalization Validated.
+=== Testing Source Field Backward Compatibility ===
+Source Field Backward Compatibility Validated.
+=== Testing API Source Filter ===
+=== Testing Reddit Successful Flow ===
+Reddit Successful Flow Validated.
+=== Testing Reddit Source Routing ===
+Reddit Source Routing Validated.
+=== Testing Reddit Scraper Failure ===
+Reddit Scraper Failure Validated.
+=== Testing Reddit Post Normalization ===
+Reddit Post Normalization Validated.
+=== Testing Source Field Backward Compatibility ===
+Source Field Backward Compatibility Validated.
+=== Testing API Source Filter ===
+API Source Filter Validated.
+=== Testing CSV Source Column ===
+CSV Source Column Validated.
+=== Testing Successful Flow ===
+Successful Flow Validated.
+=== Testing Scraper Failure ===
+Scraper Failure Validated.
+=== Testing AI Failure ===
+AI Failure Validated: Post saved, no analysis.
+=== Testing Idempotent Processing ===
+Idempotent Processing Validated.
+=== Testing Successful Flow ===
+Successful Flow Validated.
+=== Testing Scraper Failure ===
+Scraper Failure Validated.
+=== Testing AI Failure ===
+AI Failure Validated: Post saved, no analysis.
+=== Testing Idempotent Processing ===
+Idempotent Processing Validated.
+=== Testing Reddit Successful Flow ===
+Reddit Successful Flow Validated.
+=== Testing Reddit Source Routing ===
+Reddit Source Routing Validated.
+=== Testing Reddit Scraper Failure ===
+Reddit Scraper Failure Validated.
+=== Testing Reddit Post Normalization ===
+Reddit Post Normalization Validated.
+=== Testing Source Field Backward Compatibility ===
+Source Field Backward Compatibility Validated.
+=== Testing API Source Filter ===
+API Source Filter Validated.
+=== Testing CSV Source Column ===
+CSV Source Column Validated.

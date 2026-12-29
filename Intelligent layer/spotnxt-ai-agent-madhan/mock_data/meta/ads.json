@@ -1,0 +1,402 @@
+[
+  {
+    "fb_ad_id": "ad_876345360749480",
+    "ad_set_id": "adset_165311584139989",
+    "creative_id": 2,
+    "name": "Ad 1 - Creative Asset 2",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_100035793083652",
+    "ad_set_id": "adset_192067095982386",
+    "creative_id": 3,
+    "name": "Ad 2 - Creative Asset 3",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_877364385927323",
+    "ad_set_id": "adset_251220772434788",
+    "creative_id": 4,
+    "name": "Ad 3 - Creative Asset 4",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_611595741227006",
+    "ad_set_id": "adset_414726012532552",
+    "creative_id": 5,
+    "name": "Ad 4 - Creative Asset 5",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_856565333393887",
+    "ad_set_id": "adset_773561197017124",
+    "creative_id": 6,
+    "name": "Ad 5 - Creative Asset 6",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_502673319733011",
+    "ad_set_id": "adset_513798464272057",
+    "creative_id": 7,
+    "name": "Ad 6 - Creative Asset 7",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_439613213432179",
+    "ad_set_id": "adset_759137759272361",
+    "creative_id": 8,
+    "name": "Ad 7 - Creative Asset 8",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_204133607264682",
+    "ad_set_id": "adset_207092733844052",
+    "creative_id": 9,
+    "name": "Ad 8 - Creative Asset 9",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_329281878891566",
+    "ad_set_id": "adset_791660769334589",
+    "creative_id": 10,
+    "name": "Ad 9 - Creative Asset 10",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_426398212689909",
+    "ad_set_id": "adset_564105674942641",
+    "creative_id": 11,
+    "name": "Ad 10 - Creative Asset 11",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_748412807213039",
+    "ad_set_id": "adset_198922744896027",
+    "creative_id": 12,
+    "name": "Ad 11 - Creative Asset 12",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_200142330878108",
+    "ad_set_id": "adset_171545007630107",
+    "creative_id": 13,
+    "name": "Ad 12 - Creative Asset 13",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_812189874908709",
+    "ad_set_id": "adset_824958448574949",
+    "creative_id": 14,
+    "name": "Ad 13 - Creative Asset 14",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_170058748196337",
+    "ad_set_id": "adset_199864636860177",
+    "creative_id": 15,
+    "name": "Ad 14 - Creative Asset 15",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_440038656980009",
+    "ad_set_id": "adset_740759012380617",
+    "creative_id": 16,
+    "name": "Ad 15 - Creative Asset 16",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_239123062184586",
+    "ad_set_id": "adset_105223152764104",
+    "creative_id": 17,
+    "name": "Ad 16 - Creative Asset 17",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_195698445298921",
+    "ad_set_id": "adset_213730544180549",
+    "creative_id": 18,
+    "name": "Ad 17 - Creative Asset 18",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_401299783500540",
+    "ad_set_id": "adset_559038687565727",
+    "creative_id": 19,
+    "name": "Ad 18 - Creative Asset 19",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_300772640825877",
+    "ad_set_id": "adset_797265790560989",
+    "creative_id": 20,
+    "name": "Ad 19 - Creative Asset 20",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_573216434917933",
+    "ad_set_id": "adset_833015142860562",
+    "creative_id": 21,
+    "name": "Ad 20 - Creative Asset 21",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_917171397745526",
+    "ad_set_id": "adset_165311584139989",
+    "creative_id": 22,
+    "name": "Ad 21 - Creative Asset 22",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_871351994701000",
+    "ad_set_id": "adset_192067095982386",
+    "creative_id": 23,
+    "name": "Ad 22 - Creative Asset 23",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_155281821350132",
+    "ad_set_id": "adset_251220772434788",
+    "creative_id": 24,
+    "name": "Ad 23 - Creative Asset 24",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_400935893487927",
+    "ad_set_id": "adset_414726012532552",
+    "creative_id": 25,
+    "name": "Ad 24 - Creative Asset 25",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_146511172595897",
+    "ad_set_id": "adset_773561197017124",
+    "creative_id": 26,
+    "name": "Ad 25 - Creative Asset 26",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_372885677350923",
+    "ad_set_id": "adset_513798464272057",
+    "creative_id": 27,
+    "name": "Ad 26 - Creative Asset 27",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_252153696300297",
+    "ad_set_id": "adset_759137759272361",
+    "creative_id": 28,
+    "name": "Ad 27 - Creative Asset 28",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_159491764686816",
+    "ad_set_id": "adset_207092733844052",
+    "creative_id": 29,
+    "name": "Ad 28 - Creative Asset 29",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_206086153384700",
+    "ad_set_id": "adset_791660769334589",
+    "creative_id": 30,
+    "name": "Ad 29 - Creative Asset 30",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_317996522919520",
+    "ad_set_id": "adset_564105674942641",
+    "creative_id": 31,
+    "name": "Ad 30 - Creative Asset 31",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_189601415721000",
+    "ad_set_id": "adset_198922744896027",
+    "creative_id": 32,
+    "name": "Ad 31 - Creative Asset 32",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_592256042308349",
+    "ad_set_id": "adset_171545007630107",
+    "creative_id": 33,
+    "name": "Ad 32 - Creative Asset 33",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_230328205066020",
+    "ad_set_id": "adset_824958448574949",
+    "creative_id": 34,
+    "name": "Ad 33 - Creative Asset 34",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_599499533841449",
+    "ad_set_id": "adset_199864636860177",
+    "creative_id": 35,
+    "name": "Ad 34 - Creative Asset 35",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_706939443203845",
+    "ad_set_id": "adset_740759012380617",
+    "creative_id": 36,
+    "name": "Ad 35 - Creative Asset 36",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_158269277266135",
+    "ad_set_id": "adset_105223152764104",
+    "creative_id": 37,
+    "name": "Ad 36 - Creative Asset 37",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_316906652671577",
+    "ad_set_id": "adset_213730544180549",
+    "creative_id": 38,
+    "name": "Ad 37 - Creative Asset 38",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_426050972072566",
+    "ad_set_id": "adset_559038687565727",
+    "creative_id": 39,
+    "name": "Ad 38 - Creative Asset 39",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_640809978370250",
+    "ad_set_id": "adset_797265790560989",
+    "creative_id": 40,
+    "name": "Ad 39 - Creative Asset 40",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_122862912692711",
+    "ad_set_id": "adset_833015142860562",
+    "creative_id": 41,
+    "name": "Ad 40 - Creative Asset 41",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_574320381252696",
+    "ad_set_id": "adset_165311584139989",
+    "creative_id": 42,
+    "name": "Ad 41 - Creative Asset 42",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_651879009962931",
+    "ad_set_id": "adset_192067095982386",
+    "creative_id": 43,
+    "name": "Ad 42 - Creative Asset 43",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_663014071599301",
+    "ad_set_id": "adset_251220772434788",
+    "creative_id": 44,
+    "name": "Ad 43 - Creative Asset 44",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_212378144128343",
+    "ad_set_id": "adset_414726012532552",
+    "creative_id": 45,
+    "name": "Ad 44 - Creative Asset 45",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_857826130158079",
+    "ad_set_id": "adset_773561197017124",
+    "creative_id": 46,
+    "name": "Ad 45 - Creative Asset 46",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_255137395791361",
+    "ad_set_id": "adset_513798464272057",
+    "creative_id": 47,
+    "name": "Ad 46 - Creative Asset 47",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_574140138671119",
+    "ad_set_id": "adset_759137759272361",
+    "creative_id": 48,
+    "name": "Ad 47 - Creative Asset 48",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_348690204030355",
+    "ad_set_id": "adset_207092733844052",
+    "creative_id": 49,
+    "name": "Ad 48 - Creative Asset 49",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_757769591304518",
+    "ad_set_id": "adset_791660769334589",
+    "creative_id": 50,
+    "name": "Ad 49 - Creative Asset 50",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  },
+  {
+    "fb_ad_id": "ad_858917115494618",
+    "ad_set_id": "adset_564105674942641",
+    "creative_id": 1,
+    "name": "Ad 50 - Creative Asset 1",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE"
+  }
+]

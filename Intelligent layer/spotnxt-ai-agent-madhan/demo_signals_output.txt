@@ -1,0 +1,19 @@
+[DEMO] Running Intelligence Layer (Signal Architecture) Demo...
+
+[STEP 1] Raw disconnected data in AgentState (Mocked):
+- Performance metrics (High spend, 0 conversions, low CTR)
+- Pixel status (Purchase event missing)
+- Sentiment (Frustration, Scam/Trust issues)
+- Creative metrics (Weak hooks, low UGC)
+--------------------------------------------------
+
+[STEP 2] Running SignalAggregator (Extracting schemas & detecting correlations)...
+
+[STEP 3] Final Context Injected to the LLM ('main_brain.py'):
+
+📊 PERFORMANCE: Score 45/100 (D), 1 critical + 1 warnings. CTR: 0.85%
+🩺 DIAGNOSTICS: 1 issues detected. Assessment: The account is suffering from severe creative fatigue and strong competitor bidding on key terms.... Top issue: Competitor outbidding on branded terms
+⚔️ COMPETITORS for 'premium athletic wear': Competitors are heavily discounting their products. We recommend running a limited-time flash sale.
+📈 TRENDS: Evaluated 1 campaigns. Avg CTR change: -15.5%, Avg CPC change: 10.2%
+📄 USER DOCUMENT context active. Type: brand guidelines. Intents: ensure premium tone, no discount messaging
+🔗 CORRELATIONS: $150 spent with 0 conversions and 0.00% CTR - pause underperforming ads, budget being wasted | $150 spent with 0x ROAS - no revenue generated, review conversion tracking or offer | Low ROAS (0.00x) while competitors are active on 'premium athletic wear' - review competitor ad copy to regain market share | Critical structural issues detected while 'brand guidelines' context is active - ensure fixes comply with provided constraints | Poor health score (45) aligned with LLM Root Cause: prioritize addressing structural issues over bid adjustments

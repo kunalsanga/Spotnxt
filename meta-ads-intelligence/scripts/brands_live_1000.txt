@@ -1,0 +1,1007 @@
+# 1,000-brand live benchmark — real consumer/DTC brands
+# Format: Brand Name,page_id (optional — resolver handles name-only)
+# No duplicates. No overlap with brands_live_100.txt.
+
+# ═══════════════════════════════════════════════════════════════
+# FASHION & APPAREL (1–100)
+# ═══════════════════════════════════════════════════════════════
+Tommy Hilfiger
+Calvin Klein
+Ralph Lauren
+Michael Kors
+Coach
+Kate Spade
+Tory Burch
+Gap
+Banana Republic
+Old Navy
+J.Crew
+Anthropologie
+Free People
+Urban Outfitters
+ASOS
+Boohoo
+PrettyLittleThing
+Shein
+Temu
+Uniqlo
+Mango
+Massimo Dutti
+Pull & Bear
+Bershka
+Stradivarius
+COS
+& Other Stories
+Weekday
+Monki
+Esprit
+Tommy Jeans
+Diesel
+True Religion
+7 For All Mankind
+Citizens of Humanity
+AG Jeans
+Frame Denim
+Good American
+Skims
+Fabletics
+Alo Yoga
+Lululemon Athletica
+Athleta
+Gymshark
+Set Active
+Aritzia
+Simons
+Everlane
+Reformation
+Staud
+Doen
+Jennifer Fisher
+Mejuri
+Pandora
+Swarovski
+Tiffany & Co
+David Yurman
+Bulgari
+Cartier
+Van Cleef & Arpels
+Hermes
+Bottega Veneta
+Balenciaga
+Valentino
+Fendi
+Givenchy
+Loewe
+Celine
+Saint Laurent
+Acne Studios
+Comme des Garcons
+Issey Miyake
+Maison Margiela
+Off-White
+Fear of God
+A Bathing Ape
+Stussy
+Carhartt WIP
+Dickies
+The North Face
+Patagonia
+Arc'teryx
+Columbia
+Mammut
+Jack Wolfskin
+Fjallraven
+Helly Hansen
+Berghaus
+Barbour
+Stone Island
+Moncler
+Canada Goose
+Woolrich
+Lucky Brand
+Wrangler
+Lee
+Carhartt
+Timberland
+Dr. Martens
+Birkenstock
+Steve Madden
+Sam Edelman
+Cole Haan
+Clarks
+Keen
+Merrell
+Salomon
+Hoka
+On Running
+Allbirds
+Estee Lauder
+Clinique
+MAC Cosmetics
+Too Faced
+Benefit Cosmetics
+NARS
+Urban Decay
+Tarte Cosmetics
+Anastasia Beverly Hills
+Huda Beauty
+Fenty Beauty
+Rare Beauty
+Kosas
+Ilia Beauty
+Tower 28
+Saie
+Merit
+Jones Road Beauty
+Westman Atelier
+Glossier
+The Ordinary
+CeraVe
+La Roche-Posay
+Vichy
+Avène
+Paula's Choice
+Drunk Elephant
+Tatcha
+Summer Fridays
+Supergoop
+Sun Bum
+Neutrogena
+Olay
+Dove Beauty
+Dove
+Pantene
+Herbal Essences
+TRESemme
+L'Oreal Paris
+Maybelline
+Revlon
+Charlotte Tilbury
+Bobbi Brown
+Laura Mercier
+Dermablend
+IT Cosmetics
+Cover FX
+Smashbox
+Make Up For Ever
+Yves Saint Laurent Beauté
+Lancome
+Chanel Beauty
+Armani Beauty
+Versace Perfume
+Jo Malone
+Tom Ford Beauty
+Le Labo
+Byredo
+Diptyque
+Maison Francis Kurkdjian
+Creed
+Killian
+Aerin
+Candle-lite
+Bath & Body Works
+Yankee Candle
+Crabtree & Evelyn
+Aesop
+L'Occitane
+Kiehl's
+Origins
+Clarins
+Shiseido
+SK-II
+Sulwhasoo
+Innisfree
+Laneige
+COSRX
+Snail mucin
+Beauty of Joseon
+Murad
+SkinCeuticals
+Augustinus Bader
+Ole Henriksen
+Sunday Riley
+Herbivore Botanics
+Youth to the People
+Farmacy
+Glow Recipe
+Sol de Janeiro
+Ouai
+Virtue
+Olaplex
+Color Wow
+Living Proof
+Bumble and bumble
+Davines
+Moroccanoil
+Verb Products
+Curlsmith
+Mielle Organics
+SheaMoisture
+Carol's Daughter
+TGIN
+Camille Rose
+As I Am
+Ebin
+Got2b
+Schwarzkopf
+PepsiCo
+Frito-Lay
+Gatorade
+Mountain Dew
+Tropicana
+Quaker Oats
+Lays
+Doritos
+Cheetos
+Tostitos
+Ruffles
+Fritos
+Nabisco
+Oreo
+Ritz
+Cheez-It
+Kraft Heinz
+Heinz
+Kraft
+Philadelphia Cream Cheese
+Jell-O
+Oscar Mayer
+Lunchables
+Mondelez International
+Cadbury
+Milka
+Toblerone
+Trident
+Stride
+Halls
+Nestle
+Nescafe
+Nespresso
+KitKat
+Smarties
+Stouffer's
+DiGiorno
+Hot Pockets
+Green Giant
+Pillsbury
+Betty Crocker
+General Mills
+Cheerios
+Lucky Charms
+Trix
+Cinnamon Toast Crunch
+Nature Valley
+Annie's
+Häagen-Dazs
+Ben & Jerry's
+Talenti
+Breyers
+Blue Bell
+Tillamook
+Cabot
+Chobani
+Fage
+Oikos
+Siggi's
+Stonyfield
+Fairlife
+Fairlife Milk
+Organic Valley
+Horizon Organic
+Reddi-wip
+Silk
+Almond Breeze
+Califia Farms
+Oatly
+Ripple
+Perfect Day
+Beyond Meat
+Impossible Foods
+Gardein
+MorningStar Farms
+Amy's Kitchen
+Siete Foods
+Dave's Killer Bread
+King's Hawaiian
+Martin's Potato Rolls
+Arnold Bread
+Thomas'
+Pepperidge Farm
+Sara Lee
+Wonder Bread
+Little Debbie
+Hostess
+Entenmann's
+Tastykake
+Boar's Head
+Applegate
+Hillshire Farm
+Aidells
+Alders Sausage
+Johnsonville
+Butterball
+Perdue
+Tyson Foods
+Pilgrim's
+Sanderson Farms
+Boudreaux's
+Cholula
+Tabasco
+Frank's RedHot
+Sriracha
+Huy Fong
+French's
+Grey Poupon
+Maille
+Kikkoman
+Teriyaki
+Wish-Bone
+Newman's Own
+Ken's Steak House
+Hidden Valley
+Ranch
+Taco Bell
+Chipotle
+Qdoba
+Moe's Southwest
+Panera Bread
+Chick-fil-A
+Popeyes
+Wingstop
+Raising Cane's
+Zaxby's
+Waffle House
+Cracker Barrel
+Golden Corral
+Texas Roadhouse
+Outback Steakhouse
+LongHorn Steakhouse
+Red Lobster
+Olive Garden
+Macaroni Grill
+Noodles & Company
+Sweetgreen
+CAVA
+Dig Inn
+Just Salad
+Pret A Manger
+Dell
+Lenovo
+HP Inc
+ASUS
+Acer
+MSI
+Razer
+Corsair
+Logitech
+SteelSeries
+HyperX
+JBL
+Bose
+Sonos
+Sennheiser
+Audio-Technica
+Beats by Dre
+Anker
+Belkin
+UGREEN
+Baseus
+EcoFlow
+Jackery
+Bluetti
+Goal Zero
+GoPro
+DJI
+Insta360
+Garmin
+Fitbit
+Whoop
+Oura
+Meta Quest
+Nothing Phone
+OnePlus
+Xiaomi
+Pixel
+Nokia
+Motorola
+Asus ROG
+Steam Deck
+Razer Edge
+Nvidia
+AMD
+Intel
+Qualcomm
+Western Digital
+Seagate
+Crucial
+Kingston
+Samsung Mobile
+Nothing Technology
+Peloton
+Tonal
+Mirror
+Echelon
+NordicTrack
+ProForm
+Bowflex
+Concept2
+Rogue Fitness
+TRX
+Hydrow
+Tempo Studio
+Forme Life
+CLMBR
+Liteboxer
+Planet Fitness
+Equinox
+24 Hour Fitness
+Gold's Gym
+Anytime Fitness
+Orangetheory
+F45
+CrossFit
+Barry's
+SoulCycle
+Y7 Studio
+Alo Moves
+Gaia
+FitOn
+Fiit
+Centr
+Nike Training Club
+Adidas Training
+Strava
+MapMyRun
+MapMyFitness
+Under Armour MapMyRun
+Zwift
+TrainerRoad
+TrainingPeaks
+Komoot
+AllTrails
+Gaia GPS
+Fitbit Premium
+Oura Ring
+Levels Health
+Nutrisense
+January AI
+Rewire Fitness
+Wahoo Fitness
+Hammerhead
+Coros
+Suunto
+Polar
+Wahoo
+IKEA
+West Elm
+Pottery Barn
+Crate & Barrel
+CB2
+Restoration Hardware
+RH
+Serena & Lily
+Lulu and Georgia
+Anthropologie Home
+Article Furniture
+Burrow
+Floyd Home
+Joybird
+Castlery
+Albany Park
+Interior Define
+Casper
+Purple
+Tempur-Pedic
+Nectar
+Saatva
+Avocado
+Helix
+Bear Mattress
+Eight Sleep
+Coop Home Goods
+Brooklinen
+Parachute
+Boll & Branch
+Loom
+Birch
+PlushBeds
+Nolah
+WinkBeds
+Amerisleep
+Zinus
+Linenspa
+Green Goddess
+Ruggable
+Loloi
+Rugs USA
+Rugs.com
+Pottery Barn Kids
+Crate & Kids
+Pottery Barn Teen
+Threshold
+Project 62
+Hearth & Hand
+Room & Board
+Ethnicraft
+Kohl's
+Macy's
+Nordstrom
+Saks Fifth Avenue
+Neiman Marcus
+Bloomingdale's
+JCPenney
+Dillard's
+Burlington
+Ross Dress for Less
+TJ Maxx
+Marshalls
+HomeGoods
+Five Below
+Dollar General
+Dollar Tree
+Family Dollar
+Big Lots
+Ollie's
+At Home
+Tuesday Morning
+Wayfair
+Overstock
+1stDibs
+Chairish
+Etsy
+Amazon Handmade
+Shopify
+BigCommerce
+WooCommerce
+Squarespace
+Wix
+Weebly
+GoDaddy
+Namecheap
+Cloudflare
+Vercel
+Netlify
+DigitalOcean
+Linode
+Vultr
+AWS
+Azure
+Google Cloud
+Hulu
+Disney+
+HBO Max
+Paramount+
+Peacock
+Apple TV+
+Amazon Prime Video
+Crunchyroll
+Funimation
+MUBI
+Kanopy
+BritBox
+Acorn TV
+CuriosityStream
+Discovery+
+Pluto TV
+Tubi
+Roku
+Fire TV
+Chromecast
+Apple TV
+NVIDIA Shield
+Chevrolet
+GMC
+Ram
+Dodge
+Jeep
+Chrysler
+Cadillac
+Buick
+Lincoln
+Acura
+Lexus
+Infiniti
+Audi
+Porsche
+Volkswagen
+Volvo
+Land Rover
+Jaguar
+Maserati
+Alfa Romeo
+Fiat
+Mini
+Smart
+Polestar
+Lucid Motors
+Rivian
+Canoo
+Fisker
+Nio
+Xpeng
+Li Auto
+BYD
+Genesis
+Hyundai
+Kia
+Mazda
+Subaru
+Mitsubishi
+Nissan
+Mitsubishi Motors
+Toyota Racing
+Honda Racing
+Ford Performance
+Chevrolet Racing
+BMW Motorsport
+Mercedes-AMG
+Audi Sport
+Porsche Motorsport
+Marriott
+Hilton
+Hyatt
+IHG
+Wyndham
+Best Western
+Choice Hotels
+Radisson
+AccorHotels
+Four Seasons
+Ritz-Carlton
+W Hotels
+St. Regis
+Mandarin Oriental
+Park Hyatt
+Aman
+Rosewood
+Six Senses
+Soho House
+1 Hotels
+Edition Hotels
+Ace Hotel
+citizenM
+Moxy Hotels
+Pod Hotels
+Generator Hostels
+Selina
+Motel 6
+Super 8
+La Quinta
+Hampton Inn
+Holiday Inn
+Fairfield Inn
+SpringHill Suites
+Embassy Suites
+Palace Resorts
+Beaches Resorts
+Club Med
+Sandals
+Hard Rock Hotels
+Wynn
+MGM Resorts
+Caesars
+Bellagio
+Venetian
+Palazzo
+Cosmopolitan
+ARIA
+Encore
+Wynn Las Vegas
+Mandalay Bay
+Luxor
+Excalibur
+New York-New York
+Park MGM
+NoMad
+Delano
+Four Seasons Resort
+Aman Tokyo
+Aman New York
+Rosewood Hong Kong
+One&Only
+Anantara
+COMO Hotels
+Banyan Tree
+Six Senses Shaharut
+Stripe
+Square
+Cash App
+Venmo
+Chime
+Current
+SoFi
+LendingClub
+Upstart
+Affirm
+Klarna
+Afterpay
+Zip
+Sezzle
+Bread Financial
+Capital One
+Discover
+American Express
+Visa
+Mastercard
+Robinhood
+Webull
+E*TRADE
+Charles Schwab
+TD Ameritrade
+Fidelity
+Vanguard
+Ally Bank
+Marcus by Goldman Sachs
+Discover Bank
+Synchrony
+Synchrony Bank
+Wells Fargo
+JPMorgan Chase
+Bank of America
+Citibank
+US Bank
+Truist
+PNC Bank
+KeyBank
+Huntington
+Regions Bank
+Fifth Third
+Brex
+Ramp
+Mercury
+Relay
+Novo
+Bluevine
+Fundbox
+OnDeck
+Kabbage
+Payoneer
+Wise
+Revolut
+N26
+Monzo
+Starling Bank
+Acorns
+Stash
+Wealthfront
+Betterment
+Ellevest
+Greenlight
+Step
+Copper
+CVS Health
+Walgreens
+Rite Aid
+GoodRx
+Hims & Hers
+Ro
+Nurx
+Cerebral
+Talkspace
+BetterHelp
+Headspace
+Calm
+Calm App
+Noom
+WW
+Weight Watchers
+Jenny Craig
+Nutrisystem
+Herbalife
+Amway
+Shaklee
+Usana
+doTERRA
+Young Living
+Modere
+Arbonne
+Isagenix
+Optavia
+BistroMD
+Factor Meals
+Freshly
+Home Chef
+HelloFresh
+Blue Apron
+Sun Basket
+Green Chef
+Daily Harvest
+Sakara Life
+Splendid Spoon
+Thrive Market
+Vitacost
+iHerb
+Bodybuilding.com
+GNC
+Vitamin Shoppe
+Now Foods
+Garden of Life
+Orgain
+Athletic Greens
+AG1
+Momentous
+Thorne
+Pure Encapsulations
+Life Extension
+Jarrow Formulas
+Nature Made
+Nature's Way
+Rainbow Light
+MegaFood
+New Chapter
+Gaia Herbs
+Host Defense
+Real Mushrooms
+Four Sigmatic
+Fourigmatic
+Laird Superfood
+Vital Proteins
+Ancient Nutrition
+Sports Research
+Nordic Naturals
+Carlson Labs
+Nature's Bounty
+21st Century
+Equate
+Kirkland Signature
+Members Mark
+store brand
+Natural Vitality
+Sleep Number
+Theragun
+Hypervolt
+Compex
+Normatec
+Tone
+Fittime
+Salesforce
+HubSpot
+Zoho
+Monday.com
+Asana
+ClickUp
+Notion
+Coda
+Airtable
+Smartsheet
+Jira
+Confluence
+Atlassian
+GitLab
+GitHub
+Bitbucket
+Slack
+Microsoft Teams
+Zoom
+Google Meet
+Webex
+Vidyard
+Wistia
+Linear
+Shortcut
+Basecamp
+Trello
+Wrike
+Workfront
+ServiceNow
+Zendesk
+Freshdesk
+Intercom
+Drift
+Crisp
+Tidio
+LiveChat
+Help Scout
+Front
+Dixa
+Kustomer
+Gorgias
+Re:amaze
+Aircall
+RingCentral
+Dialpad
+Vonage
+Bandwidth
+Twilio
+SendGrid
+Mailchimp
+Klaviyo
+ActiveCampaign
+ConvertKit
+Beehiiv
+Substack
+Ghost
+WordPress
+Webflow
+Carrd
+Framer
+Canva
+Figma
+Sketch
+Adobe Creative Cloud
+Photoshop
+Illustrator
+Dollar Shave Club
+Harry's
+Gillette
+Schick
+Braun
+Philips Norelco
+Remington
+Bevel
+Oui the People
+Billie
+Flamingo
+Seed
+Ritual
+Care/of
+LMNT
+Liquid IV
+Drip Drop
+Nuun
+Gnarly
+Precision Fuel & Hydration
+Maurten
+SiS Science in Sport
+GU Energy
+Clif Bar
+KIND
+RXBAR
+Perfect Bar
+GoMacro
+Larabar
+Justin's
+No Cow
+Aloha
+BHU Foods
+Quest Nutrition
+Protein Bar
+Optimum Nutrition
+Gold Standard
+BSN
+MuscleTech
+Cellucor
+Alani Nu
+C4 Energy
+Ryse
+Axe & Sledge
+Huge Supplements
+Transparent Labs
+Nutrabolt
+G Fuel
+Celsius
+Monster Energy
+Bang Energy
+Reign
+Rockstar
+Venom
+Full Throttle
+Nos Energy
+Zevia
+Olipop
+Poppi
+Culture Pop
+Health-Ade
+GT's Kombucha
+Remedy
+KeVita
+Drink Olipop
+Haus
+Lumen
+Levels
+Veri
+Supersapiens
+Cosinuss
+PitPat
+Terra Kaffe
+Cometeer
+Trade Coffee
+Atlas Coffee
+Blue Bottle
+La Colombe
+Stumptown
+Counter Culture
+Intelligentsia
+Verve
+Onyx
+George Howell

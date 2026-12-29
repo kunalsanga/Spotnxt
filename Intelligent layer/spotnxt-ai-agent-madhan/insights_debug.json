@@ -1,0 +1,32 @@
+{
+  "data": [
+    {
+      "impressions": "2",
+      "spend": "0",
+      "clicks": "0",
+      "ctr": "0",
+      "cpm": "0",
+      "reach": "2",
+      "frequency": "1",
+      "date_start": "2026-02-06",
+      "date_stop": "2026-02-06"
+    },
+    {
+      "impressions": "1",
+      "spend": "0",
+      "clicks": "0",
+      "ctr": "0",
+      "cpm": "0",
+      "reach": "1",
+      "frequency": "1",
+      "date_start": "2026-02-07",
+      "date_stop": "2026-02-07"
+    }
+  ],
+  "paging": {
+    "cursors": {
+      "before": "MAZDZD",
+      "after": "MQZDZD"
+    }
+  }
+}

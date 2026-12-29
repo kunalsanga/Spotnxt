@@ -1,0 +1,952 @@
+[
+  {
+    "id": 1,
+    "source": "META_IMPORT",
+    "external_id": "creative_440144272479071",
+    "name": "Creative Asset 1",
+    "asset_type": "CAROUSEL",
+    "file_url": "https://mock-storage.com/creative_1.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 1",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 7,
+      "visual_score": 8,
+      "copy_score": 9
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 2,
+    "source": "META_IMPORT",
+    "external_id": "creative_261322823624528",
+    "name": "Creative Asset 2",
+    "asset_type": "CAROUSEL",
+    "file_url": "https://mock-storage.com/creative_2.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 2",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 6,
+      "visual_score": 5,
+      "copy_score": 8
+    },
+    "ai_summary": "Strong visual but weak hook."
+  },
+  {
+    "id": 3,
+    "source": "META_IMPORT",
+    "external_id": "creative_841838796138945",
+    "name": "Creative Asset 3",
+    "asset_type": "CAROUSEL",
+    "file_url": "https://mock-storage.com/creative_3.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 3",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 6,
+      "visual_score": 6,
+      "copy_score": 8
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 4,
+    "source": "META_IMPORT",
+    "external_id": "creative_334749933976319",
+    "name": "Creative Asset 4",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_4.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 4",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 7,
+      "visual_score": 10,
+      "copy_score": 9
+    },
+    "ai_summary": "Strong visual but weak hook."
+  },
+  {
+    "id": 5,
+    "source": "META_IMPORT",
+    "external_id": "creative_936674677023666",
+    "name": "Creative Asset 5",
+    "asset_type": "CAROUSEL",
+    "file_url": "https://mock-storage.com/creative_5.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 5",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 5,
+      "visual_score": 10,
+      "copy_score": 10
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 6,
+    "source": "META_IMPORT",
+    "external_id": "creative_546614199295953",
+    "name": "Creative Asset 6",
+    "asset_type": "IMAGE",
+    "file_url": "https://mock-storage.com/creative_6.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 6",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 8,
+      "visual_score": 9,
+      "copy_score": 6
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 7,
+    "source": "META_IMPORT",
+    "external_id": "creative_512909922321523",
+    "name": "Creative Asset 7",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_7.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 7",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 7,
+      "visual_score": 10,
+      "copy_score": 10
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 8,
+    "source": "META_IMPORT",
+    "external_id": "creative_236617807181188",
+    "name": "Creative Asset 8",
+    "asset_type": "CAROUSEL",
+    "file_url": "https://mock-storage.com/creative_8.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 8",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 7,
+      "visual_score": 5,
+      "copy_score": 6
+    },
+    "ai_summary": "Strong visual but weak hook."
+  },
+  {
+    "id": 9,
+    "source": "META_IMPORT",
+    "external_id": "creative_827113902393608",
+    "name": "Creative Asset 9",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_9.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 9",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 9,
+      "visual_score": 8,
+      "copy_score": 7
+    },
+    "ai_summary": "Strong visual but weak hook."
+  },
+  {
+    "id": 10,
+    "source": "META_IMPORT",
+    "external_id": "creative_558896792148138",
+    "name": "Creative Asset 10",
+    "asset_type": "IMAGE",
+    "file_url": "https://mock-storage.com/creative_10.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 10",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 8,
+      "visual_score": 9,
+      "copy_score": 7
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 11,
+    "source": "META_IMPORT",
+    "external_id": "creative_971355433127417",
+    "name": "Creative Asset 11",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_11.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 11",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 4,
+      "visual_score": 9,
+      "copy_score": 10
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 12,
+    "source": "META_IMPORT",
+    "external_id": "creative_342243432325172",
+    "name": "Creative Asset 12",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_12.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 12",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 8,
+      "visual_score": 8,
+      "copy_score": 9
+    },
+    "ai_summary": "Strong visual but weak hook."
+  },
+  {
+    "id": 13,
+    "source": "META_IMPORT",
+    "external_id": "creative_469775844466026",
+    "name": "Creative Asset 13",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_13.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 13",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 6,
+      "visual_score": 10,
+      "copy_score": 7
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 14,
+    "source": "META_IMPORT",
+    "external_id": "creative_308537028643824",
+    "name": "Creative Asset 14",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_14.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 14",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 9,
+      "visual_score": 5,
+      "copy_score": 6
+    },
+    "ai_summary": "Strong visual but weak hook."
+  },
+  {
+    "id": 15,
+    "source": "META_IMPORT",
+    "external_id": "creative_878625257261525",
+    "name": "Creative Asset 15",
+    "asset_type": "IMAGE",
+    "file_url": "https://mock-storage.com/creative_15.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 15",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 7,
+      "visual_score": 7,
+      "copy_score": 8
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 16,
+    "source": "META_IMPORT",
+    "external_id": "creative_223006997209347",
+    "name": "Creative Asset 16",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_16.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 16",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 10,
+      "visual_score": 7,
+      "copy_score": 9
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 17,
+    "source": "META_IMPORT",
+    "external_id": "creative_712894584212306",
+    "name": "Creative Asset 17",
+    "asset_type": "IMAGE",
+    "file_url": "https://mock-storage.com/creative_17.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 17",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 5,
+      "visual_score": 10,
+      "copy_score": 9
+    },
+    "ai_summary": "Strong visual but weak hook."
+  },
+  {
+    "id": 18,
+    "source": "META_IMPORT",
+    "external_id": "creative_388143518450386",
+    "name": "Creative Asset 18",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_18.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 18",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 10,
+      "visual_score": 9,
+      "copy_score": 6
+    },
+    "ai_summary": "Strong visual but weak hook."
+  },
+  {
+    "id": 19,
+    "source": "META_IMPORT",
+    "external_id": "creative_254947137738919",
+    "name": "Creative Asset 19",
+    "asset_type": "IMAGE",
+    "file_url": "https://mock-storage.com/creative_19.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 19",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 5,
+      "visual_score": 7,
+      "copy_score": 8
+    },
+    "ai_summary": "Strong visual but weak hook."
+  },
+  {
+    "id": 20,
+    "source": "META_IMPORT",
+    "external_id": "creative_762716947061084",
+    "name": "Creative Asset 20",
+    "asset_type": "CAROUSEL",
+    "file_url": "https://mock-storage.com/creative_20.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 20",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 10,
+      "visual_score": 9,
+      "copy_score": 6
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 21,
+    "source": "META_IMPORT",
+    "external_id": "creative_984030822451688",
+    "name": "Creative Asset 21",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_21.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 21",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 10,
+      "visual_score": 6,
+      "copy_score": 10
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 22,
+    "source": "META_IMPORT",
+    "external_id": "creative_234958191456027",
+    "name": "Creative Asset 22",
+    "asset_type": "CAROUSEL",
+    "file_url": "https://mock-storage.com/creative_22.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 22",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 8,
+      "visual_score": 8,
+      "copy_score": 8
+    },
+    "ai_summary": "Strong visual but weak hook."
+  },
+  {
+    "id": 23,
+    "source": "META_IMPORT",
+    "external_id": "creative_601968082692557",
+    "name": "Creative Asset 23",
+    "asset_type": "IMAGE",
+    "file_url": "https://mock-storage.com/creative_23.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 23",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 6,
+      "visual_score": 8,
+      "copy_score": 8
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 24,
+    "source": "META_IMPORT",
+    "external_id": "creative_294129568578681",
+    "name": "Creative Asset 24",
+    "asset_type": "IMAGE",
+    "file_url": "https://mock-storage.com/creative_24.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 24",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 7,
+      "visual_score": 7,
+      "copy_score": 7
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 25,
+    "source": "META_IMPORT",
+    "external_id": "creative_411133624074367",
+    "name": "Creative Asset 25",
+    "asset_type": "CAROUSEL",
+    "file_url": "https://mock-storage.com/creative_25.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 25",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 10,
+      "visual_score": 5,
+      "copy_score": 10
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 26,
+    "source": "META_IMPORT",
+    "external_id": "creative_234149606241710",
+    "name": "Creative Asset 26",
+    "asset_type": "CAROUSEL",
+    "file_url": "https://mock-storage.com/creative_26.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 26",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 5,
+      "visual_score": 8,
+      "copy_score": 7
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 27,
+    "source": "META_IMPORT",
+    "external_id": "creative_862892514936140",
+    "name": "Creative Asset 27",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_27.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 27",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 8,
+      "visual_score": 10,
+      "copy_score": 6
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 28,
+    "source": "META_IMPORT",
+    "external_id": "creative_986783003308670",
+    "name": "Creative Asset 28",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_28.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 28",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 9,
+      "visual_score": 10,
+      "copy_score": 7
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 29,
+    "source": "META_IMPORT",
+    "external_id": "creative_458153220110138",
+    "name": "Creative Asset 29",
+    "asset_type": "IMAGE",
+    "file_url": "https://mock-storage.com/creative_29.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 29",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 10,
+      "visual_score": 6,
+      "copy_score": 7
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 30,
+    "source": "META_IMPORT",
+    "external_id": "creative_162198783257218",
+    "name": "Creative Asset 30",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_30.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 30",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 5,
+      "visual_score": 8,
+      "copy_score": 7
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 31,
+    "source": "META_IMPORT",
+    "external_id": "creative_877063961868816",
+    "name": "Creative Asset 31",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_31.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 31",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 5,
+      "visual_score": 8,
+      "copy_score": 9
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 32,
+    "source": "META_IMPORT",
+    "external_id": "creative_864038805738042",
+    "name": "Creative Asset 32",
+    "asset_type": "IMAGE",
+    "file_url": "https://mock-storage.com/creative_32.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 32",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 4,
+      "visual_score": 6,
+      "copy_score": 10
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 33,
+    "source": "META_IMPORT",
+    "external_id": "creative_238624130498868",
+    "name": "Creative Asset 33",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_33.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 33",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 6,
+      "visual_score": 7,
+      "copy_score": 7
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 34,
+    "source": "META_IMPORT",
+    "external_id": "creative_666262400060754",
+    "name": "Creative Asset 34",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_34.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 34",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 5,
+      "visual_score": 9,
+      "copy_score": 7
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 35,
+    "source": "META_IMPORT",
+    "external_id": "creative_180711759763013",
+    "name": "Creative Asset 35",
+    "asset_type": "IMAGE",
+    "file_url": "https://mock-storage.com/creative_35.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 35",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 7,
+      "visual_score": 6,
+      "copy_score": 6
+    },
+    "ai_summary": "Strong visual but weak hook."
+  },
+  {
+    "id": 36,
+    "source": "META_IMPORT",
+    "external_id": "creative_420670551849580",
+    "name": "Creative Asset 36",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_36.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 36",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 4,
+      "visual_score": 9,
+      "copy_score": 7
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 37,
+    "source": "META_IMPORT",
+    "external_id": "creative_874562726836687",
+    "name": "Creative Asset 37",
+    "asset_type": "CAROUSEL",
+    "file_url": "https://mock-storage.com/creative_37.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 37",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 6,
+      "visual_score": 7,
+      "copy_score": 9
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 38,
+    "source": "META_IMPORT",
+    "external_id": "creative_673482166528007",
+    "name": "Creative Asset 38",
+    "asset_type": "IMAGE",
+    "file_url": "https://mock-storage.com/creative_38.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 38",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 8,
+      "visual_score": 6,
+      "copy_score": 9
+    },
+    "ai_summary": "Strong visual but weak hook."
+  },
+  {
+    "id": 39,
+    "source": "META_IMPORT",
+    "external_id": "creative_770940963401827",
+    "name": "Creative Asset 39",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_39.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 39",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 10,
+      "visual_score": 10,
+      "copy_score": 9
+    },
+    "ai_summary": "Strong visual but weak hook."
+  },
+  {
+    "id": 40,
+    "source": "META_IMPORT",
+    "external_id": "creative_275496030725421",
+    "name": "Creative Asset 40",
+    "asset_type": "IMAGE",
+    "file_url": "https://mock-storage.com/creative_40.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 40",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 4,
+      "visual_score": 9,
+      "copy_score": 10
+    },
+    "ai_summary": "Strong visual but weak hook."
+  },
+  {
+    "id": 41,
+    "source": "META_IMPORT",
+    "external_id": "creative_565787978243302",
+    "name": "Creative Asset 41",
+    "asset_type": "CAROUSEL",
+    "file_url": "https://mock-storage.com/creative_41.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 41",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 7,
+      "visual_score": 5,
+      "copy_score": 7
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 42,
+    "source": "META_IMPORT",
+    "external_id": "creative_842006612264810",
+    "name": "Creative Asset 42",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_42.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 42",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 5,
+      "visual_score": 7,
+      "copy_score": 7
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 43,
+    "source": "META_IMPORT",
+    "external_id": "creative_325296345296415",
+    "name": "Creative Asset 43",
+    "asset_type": "CAROUSEL",
+    "file_url": "https://mock-storage.com/creative_43.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 43",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 4,
+      "visual_score": 7,
+      "copy_score": 7
+    },
+    "ai_summary": "Strong visual but weak hook."
+  },
+  {
+    "id": 44,
+    "source": "META_IMPORT",
+    "external_id": "creative_758522896433771",
+    "name": "Creative Asset 44",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_44.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 44",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 10,
+      "visual_score": 9,
+      "copy_score": 6
+    },
+    "ai_summary": "Strong visual but weak hook."
+  },
+  {
+    "id": 45,
+    "source": "META_IMPORT",
+    "external_id": "creative_410367229025517",
+    "name": "Creative Asset 45",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_45.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 45",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 4,
+      "visual_score": 7,
+      "copy_score": 7
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 46,
+    "source": "META_IMPORT",
+    "external_id": "creative_342961771981452",
+    "name": "Creative Asset 46",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_46.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 46",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 4,
+      "visual_score": 6,
+      "copy_score": 8
+    },
+    "ai_summary": "Strong visual but weak hook."
+  },
+  {
+    "id": 47,
+    "source": "META_IMPORT",
+    "external_id": "creative_298204545954471",
+    "name": "Creative Asset 47",
+    "asset_type": "CAROUSEL",
+    "file_url": "https://mock-storage.com/creative_47.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 47",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 5,
+      "visual_score": 6,
+      "copy_score": 7
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 48,
+    "source": "META_IMPORT",
+    "external_id": "creative_294527910109452",
+    "name": "Creative Asset 48",
+    "asset_type": "VIDEO",
+    "file_url": "https://mock-storage.com/creative_48.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 48",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 7,
+      "visual_score": 6,
+      "copy_score": 10
+    },
+    "ai_summary": "Excellent overall ad creative."
+  },
+  {
+    "id": 49,
+    "source": "META_IMPORT",
+    "external_id": "creative_107083477201555",
+    "name": "Creative Asset 49",
+    "asset_type": "CAROUSEL",
+    "file_url": "https://mock-storage.com/creative_49.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 49",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 6,
+      "visual_score": 5,
+      "copy_score": 6
+    },
+    "ai_summary": "Strong visual but weak hook."
+  },
+  {
+    "id": 50,
+    "source": "META_IMPORT",
+    "external_id": "creative_329430137364504",
+    "name": "Creative Asset 50",
+    "asset_type": "CAROUSEL",
+    "file_url": "https://mock-storage.com/creative_50.jpg",
+    "text_content": {
+      "headline": "Amazing Offer 50",
+      "body": "Buy now and save 20% on your first order.",
+      "cta": "LEARN_MORE"
+    },
+    "ai_analysis_json": {
+      "hook_score": 10,
+      "visual_score": 10,
+      "copy_score": 10
+    },
+    "ai_summary": "Excellent overall ad creative."
+  }
+]

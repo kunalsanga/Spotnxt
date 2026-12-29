@@ -1,0 +1,12 @@
+STDOUT:
+[DEBUG] TABLES: ['meta_campaigns', 'campaign_daily_summary', 'campaign_breakdown_insights', 'meta_ad_accounts', 'meta_oauth_accounts', 'ad_scores', 'meta_ad_sets', 'creative_library', 'meta_ads', 'ad_daily_summary', 'agent_tasks', 'conversations', 'conversation_messages', 'checkpoints', 'coupons', 'creative_asset_analysis', 'credit_transactions', 'payments', 'recommendations', 'subscription_plans', 'users', 'payment_logs', 'rule_definitions', 'agent_outcomes', 'knowledge_vectors', 'ad_set_daily_summary', 'campaign_publish_log', 'image_upload_registry', 'policy_violation_log', 'meta_audiences', 'async_jobs', 'google_ad_accounts', 'google_campaigns', 'google_ad_groups', 'google_ads', 'google_campaign_daily', 'activity_logs', 'admin_users', 'partners']
+
+
+STDERR:
+INFO:config:\u2705 .env file loaded from: C:\Users\sekar\sample\spotnxt-ai-agent\.env
+INFO:config:\U0001f680 Configuration loaded successfully. ENV=local
+INFO  [alembic.env] Importing all models for Alembic metadata...
+INFO  [alembic.env] Model imports complete.
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade b6587a40c5e9 -> 0333d63569b2, add_meta_audiences_async_jobs_pixel_id

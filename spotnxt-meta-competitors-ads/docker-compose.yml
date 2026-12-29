@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  scraper-service:
+    build: .
+    container_name: spotnxt-scraper-service
+    ports:
+      - "8001:8001"
+    environment:
+      - SCRAPER_PORT=8001
+      - SCRAPER_HOST=0.0.0.0
+      - MAX_CONCURRENT_SCRAPES=3
+      - OVERALL_TIMEOUT_SECONDS=120
+      - HEADLESS=true
+    restart: unless-stopped

@@ -1,0 +1,44 @@
+# Local development stack for the Meta Ads Intelligence Engine.
+# Phase 1 intentionally has no Redis, no Celery, no Kubernetes.
+#
+# Start Postgres only:    docker compose up -d postgres
+# Start everything:       docker compose up --build
+#
+# The app container is optional; you can also run the app/benchmarks
+# from your host venv against the `postgres` container.
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: meta_ads_intelligence_pg
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: meta_ads_intelligence
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d meta_ads_intelligence"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build: .
+    container_name: meta_ads_intelligence_api
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://postgres:postgres@postgres:5432/meta_ads_intelligence
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command: >
+      sh -c "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port 8000"
+
+volumes:
+  pgdata:

@@ -1,0 +1,7114 @@
+{
+  "count": 1013,
+  "nodes": [
+    {
+      "ref": "e0",
+      "role": "RootWebArea",
+      "name": "Ad Library",
+      "depth": 0,
+      "focused": true,
+      "nodeId": 3
+    },
+    {
+      "ref": "e1",
+      "role": "heading",
+      "name": ">50,000 results",
+      "depth": 23,
+      "nodeId": 5278
+    },
+    {
+      "ref": "e2",
+      "role": "button",
+      "name": "See summary details",
+      "depth": 21,
+      "nodeId": 5386
+    },
+    {
+      "ref": "e3",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 5391
+    },
+    {
+      "ref": "e4",
+      "role": "link",
+      "name": "Why sellers choose Square. Learn More",
+      "depth": 28,
+      "nodeId": 5420
+    },
+    {
+      "ref": "e5",
+      "role": "button",
+      "name": "See summary details",
+      "depth": 21,
+      "nodeId": 5513
+    },
+    {
+      "ref": "e6",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 5518
+    },
+    {
+      "ref": "e7",
+      "role": "link",
+      "name": "HTTPS://WWW.FRANKANDEILEEN.COM NEW COLORS Shop Now",
+      "depth": 28,
+      "nodeId": 5546
+    },
+    {
+      "ref": "e8",
+      "role": "button",
+      "name": "See summary details",
+      "depth": 21,
+      "nodeId": 5615
+    },
+    {
+      "ref": "e9",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 5620
+    },
+    {
+      "ref": "e10",
+      "role": "button",
+      "name": "See ad details",
+      "depth": 21,
+      "nodeId": 5723
+    },
+    {
+      "ref": "e11",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 5728
+    },
+    {
+      "ref": "e12",
+      "role": "link",
+      "name": "PRIVATILY.COM \ud83c\udfe2 Unlock Global Opportunities Learn more",
+      "depth": 28,
+      "nodeId": 5894
+    },
+    {
+      "ref": "e13",
+      "role": "button",
+      "name": "See ad details",
+      "depth": 21,
+      "nodeId": 5952
+    },
+    {
+      "ref": "e14",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 5957
+    },
+    {
+      "ref": "e15",
+      "role": "button",
+      "name": "See ad details",
+      "depth": 21,
+      "nodeId": 6122
+    },
+    {
+      "ref": "e16",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 6127
+    },
+    {
+      "ref": "e17",
+      "role": "button",
+      "name": "See summary details",
+      "depth": 21,
+      "nodeId": 6540
+    },
+    {
+      "ref": "e18",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 6545
+    },
+    {
+      "ref": "e19",
+      "role": "button",
+      "name": "See summary details",
+      "depth": 21,
+      "nodeId": 6646
+    },
+    {
+      "ref": "e20",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 6651
+    },
+    {
+      "ref": "e21",
+      "role": "link",
+      "name": "",
+      "depth": 27,
+      "nodeId": 6678
+    },
+    {
+      "ref": "e22",
+      "role": "button",
+      "name": "See ad details",
+      "depth": 21,
+      "nodeId": 6728
+    },
+    {
+      "ref": "e23",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 6733
+    },
+    {
+      "ref": "e24",
+      "role": "link",
+      "name": "SQUAREUP.COM Why sellers choose Square. Square provides every business owner with the right solution to take credit card payments in person, online or both. Square also goes beyond, offering flexible business solutions that include hardware, payroll, marketing, an online store builder, appointments, invoices, inventory management, and ban... Learn more",
+      "depth": 27,
+      "nodeId": 6760
+    },
+    {
+      "ref": "e25",
+      "role": "button",
+      "name": "See ad details",
+      "depth": 21,
+      "nodeId": 6841
+    },
+    {
+      "ref": "e26",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 6846
+    },
+    {
+      "ref": "e27",
+      "role": "link",
+      "name": "Kindle Scribe Learn More",
+      "depth": 29,
+      "nodeId": 7013
+    },
+    {
+      "ref": "e28",
+      "role": "button",
+      "name": "See ad details",
+      "depth": 21,
+      "nodeId": 7105
+    },
+    {
+      "ref": "e29",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 7110
+    },
+    {
+      "ref": "e30",
+      "role": "link",
+      "name": "Start Your Business in 1 Click Apply Now",
+      "depth": 28,
+      "nodeId": 7151
+    },
+    {
+      "ref": "e31",
+      "role": "button",
+      "name": "See ad details",
+      "depth": 21,
+      "nodeId": 7236
+    },
+    {
+      "ref": "e32",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 7241
+    },
+    {
+      "ref": "e33",
+      "role": "link",
+      "name": "PRIVATILY.COM Your LLC is one click away! Form your company from anywhereJoin the thousands of entrepreneurs using our platform to incorporate their companies and unlock premium payment & banking options. 2300 Clients 2800 Companies formed 150 Countries served 6 Years of experienceWhy Privatily?We know how to take the complexity out of form... Apply now",
+      "depth": 27,
+      "nodeId": 7268
+    },
+    {
+      "ref": "e34",
+      "role": "button",
+      "name": "See summary details",
+      "depth": 21,
+      "nodeId": 7348
+    },
+    {
+      "ref": "e35",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 7353
+    },
+    {
+      "ref": "e36",
+      "role": "link",
+      "name": "",
+      "depth": 28,
+      "nodeId": 7526
+    },
+    {
+      "ref": "e37",
+      "role": "button",
+      "name": "See ad details",
+      "depth": 21,
+      "nodeId": 7571
+    },
+    {
+      "ref": "e38",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 7576
+    },
+    {
+      "ref": "e39",
+      "role": "link",
+      "name": "FIRSTBASE.IO Firstbase Learn more",
+      "depth": 27,
+      "nodeId": 7603
+    },
+    {
+      "ref": "e40",
+      "role": "button",
+      "name": "See ad details",
+      "depth": 21,
+      "nodeId": 7674
+    },
+    {
+      "ref": "e41",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 7679
+    },
+    {
+      "ref": "e42",
+      "role": "button",
+      "name": "See ad details",
+      "depth": 21,
+      "nodeId": 7881
+    },
+    {
+      "ref": "e43",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 7886
+    },
+    {
+      "ref": "e44",
+      "role": "link",
+      "name": "INCALLIANCE.ORG Listen to the NET patients. Early diagnosis saves lives. NET Cancer Day \u00a0November 10 2025 Easily missed.Take a closer look at neuroendocrine cancer #LetsTalkAboutNETs \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 #NETCancerDay Patient & Healthcare Professional Stories NET Cancer Day is about raising awareness of neuroendocrine tumours (NETs) around the world. This year we have conti... Learn more",
+      "depth": 27,
+      "nodeId": 7913
+    },
+    {
+      "ref": "e45",
+      "role": "button",
+      "name": "See ad details",
+      "depth": 21,
+      "nodeId": 7986
+    },
+    {
+      "ref": "e46",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 7991
+    },
+    {
+      "ref": "e47",
+      "role": "button",
+      "name": "See summary details",
+      "depth": 21,
+      "nodeId": 8122
+    },
+    {
+      "ref": "e48",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 8127
+    },
+    {
+      "ref": "e49",
+      "role": "link",
+      "name": "Start automating your work today Try Zapier and OpenAI for free Sign Up",
+      "depth": 29,
+      "nodeId": 8294
+    },
+    {
+      "ref": "e50",
+      "role": "button",
+      "name": "See ad details",
+      "depth": 21,
+      "nodeId": 8386
+    },
+    {
+      "ref": "e51",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 8391
+    },
+    {
+      "ref": "e52",
+      "role": "link",
+      "name": "Your LLC is one click away! Apply Now",
+      "depth": 28,
+      "nodeId": 8420
+    },
+    {
+      "ref": "e53",
+      "role": "button",
+      "name": "See ad details",
+      "depth": 21,
+      "nodeId": 8485
+    },
+    {
+      "ref": "e54",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 8490
+    },
+    {
+      "ref": "e55",
+      "role": "link",
+      "name": "WWW.STARBURST.COM Starburst Shop now",
+      "depth": 28,
+      "nodeId": 8655
+    },
+    {
+      "ref": "e56",
+      "role": "button",
+      "name": "See ad details",
+      "depth": 21,
+      "nodeId": 8741
+    },
+    {
+      "ref": "e57",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 8746
+    },
+    {
+      "ref": "e58",
+      "role": "link",
+      "name": "WWW.ALU210.COM 5/5 \u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0favis Google Get Quote",
+      "depth": 28,
+      "nodeId": 8775
+    },
+    {
+      "ref": "e59",
+      "role": "button",
+      "name": "See ad details",
+      "depth": 21,
+      "nodeId": 8849
+    },
+    {
+      "ref": "e60",
+      "role": "separator",
+      "name": "",
+      "depth": 21,
+      "nodeId": 8854
+    },
+    {
+      "ref": "e61",
+      "role": "button",
+      "name": "See more",
+      "depth": 17,
+      "nodeId": 9101
+    },
+    {
+      "ref": "e62",
+      "role": "list",
+      "name": "",
+      "depth": 19,
+      "nodeId": 9124
+    },
+    {
+      "ref": "e63",
+      "role": "link",
+      "name": "Meta Ad Library",
+      "depth": 19,
+      "nodeId": 517
+    },
+    {
+      "ref": "e64",
+      "role": "combobox",
+      "name": "All",
+      "depth": 21,
+      "value": "All \u200b",
+      "nodeId": 549
+    },
+    {
+      "ref": "e65",
+      "role": "combobox",
+      "name": "All ads",
+      "depth": 21,
+      "value": "\u200b \u200b All ads \u200b",
+      "nodeId": 5088
+    },
+    {
+      "ref": "e66",
+      "role": "StaticText",
+      "name": ">50,000 results",
+      "depth": 24,
+      "nodeId": 9523
+    },
+    {
+      "ref": "e67",
+      "role": "StaticText",
+      "name": "These results include ads that match your ",
+      "depth": 24,
+      "nodeId": 9524
+    },
+    {
+      "ref": "e68",
+      "role": "strong",
+      "name": "",
+      "depth": 24,
+      "nodeId": 5281
+    },
+    {
+      "ref": "e69",
+      "role": "button",
+      "name": "Filters",
+      "depth": 25,
+      "nodeId": 5295
+    },
+    {
+      "ref": "e70",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9530
+    },
+    {
+      "ref": "e71",
+      "role": "StaticText",
+      "name": "Active",
+      "depth": 28,
+      "nodeId": 9531
+    },
+    {
+      "ref": "e72",
+      "role": "StaticText",
+      "name": "Started running on 17 Apr 2025",
+      "depth": 26,
+      "nodeId": 9533
+    },
+    {
+      "ref": "e73",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 9534
+    },
+    {
+      "ref": "e74",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9535
+    },
+    {
+      "ref": "e75",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9536
+    },
+    {
+      "ref": "e76",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9537
+    },
+    {
+      "ref": "e77",
+      "role": "StaticText",
+      "name": "This ad has multiple versions",
+      "depth": 27,
+      "nodeId": 9538
+    },
+    {
+      "ref": "e78",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9539
+    },
+    {
+      "ref": "e79",
+      "role": "strong",
+      "name": "",
+      "depth": 26,
+      "nodeId": 5377
+    },
+    {
+      "ref": "e80",
+      "role": "StaticText",
+      "name": " use this creative and text",
+      "depth": 26,
+      "nodeId": 9541
+    },
+    {
+      "ref": "e81",
+      "role": "image",
+      "name": "Square",
+      "depth": 29,
+      "nodeId": 71
+    },
+    {
+      "ref": "e82",
+      "role": "link",
+      "name": "Square",
+      "depth": 31,
+      "nodeId": 5402
+    },
+    {
+      "ref": "e83",
+      "role": "button",
+      "name": "Square makes it easy to grow and connect with customers, no matter how you sell \u2014 in store, online, or on the go.",
+      "depth": 29,
+      "nodeId": 5416
+    },
+    {
+      "ref": "e84",
+      "role": "button",
+      "name": "",
+      "depth": 32,
+      "nodeId": 5425
+    },
+    {
+      "ref": "e85",
+      "role": "button",
+      "name": "Why sellers choose Square.",
+      "depth": 32,
+      "nodeId": 5428
+    },
+    {
+      "ref": "e86",
+      "role": "button",
+      "name": "",
+      "depth": 32,
+      "nodeId": 5431
+    },
+    {
+      "ref": "e87",
+      "role": "button",
+      "name": "",
+      "depth": 32,
+      "nodeId": 5434
+    },
+    {
+      "ref": "e88",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9550
+    },
+    {
+      "ref": "e89",
+      "role": "StaticText",
+      "name": "Inactive",
+      "depth": 28,
+      "nodeId": 9551
+    },
+    {
+      "ref": "e90",
+      "role": "StaticText",
+      "name": "23 Jul 2025 - 3 Sep 2025",
+      "depth": 26,
+      "nodeId": 9553
+    },
+    {
+      "ref": "e91",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 9554
+    },
+    {
+      "ref": "e92",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9555
+    },
+    {
+      "ref": "e93",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9556
+    },
+    {
+      "ref": "e94",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9557
+    },
+    {
+      "ref": "e95",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9558
+    },
+    {
+      "ref": "e96",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9559
+    },
+    {
+      "ref": "e97",
+      "role": "StaticText",
+      "name": "This ad has multiple versions",
+      "depth": 27,
+      "nodeId": 9560
+    },
+    {
+      "ref": "e98",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9561
+    },
+    {
+      "ref": "e99",
+      "role": "strong",
+      "name": "",
+      "depth": 26,
+      "nodeId": 5504
+    },
+    {
+      "ref": "e100",
+      "role": "StaticText",
+      "name": " use this creative and text",
+      "depth": 26,
+      "nodeId": 9563
+    },
+    {
+      "ref": "e101",
+      "role": "image",
+      "name": "Frank & Eileen",
+      "depth": 29,
+      "nodeId": 80
+    },
+    {
+      "ref": "e102",
+      "role": "link",
+      "name": "Frank & Eileen",
+      "depth": 31,
+      "nodeId": 5529
+    },
+    {
+      "ref": "e103",
+      "role": "button",
+      "name": "Meet Bella, the ultra-soft, high-waisted jogger designed for all-day comfort and effortless style.",
+      "depth": 29,
+      "nodeId": 5542
+    },
+    {
+      "ref": "e104",
+      "role": "button",
+      "name": "HTTPS://WWW.FRANKANDEILEEN.COM",
+      "depth": 32,
+      "nodeId": 5551
+    },
+    {
+      "ref": "e105",
+      "role": "button",
+      "name": "NEW COLORS",
+      "depth": 32,
+      "nodeId": 5554
+    },
+    {
+      "ref": "e106",
+      "role": "button",
+      "name": "",
+      "depth": 32,
+      "nodeId": 5557
+    },
+    {
+      "ref": "e107",
+      "role": "button",
+      "name": "",
+      "depth": 32,
+      "nodeId": 5560
+    },
+    {
+      "ref": "e108",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9573
+    },
+    {
+      "ref": "e109",
+      "role": "StaticText",
+      "name": "Inactive",
+      "depth": 28,
+      "nodeId": 9574
+    },
+    {
+      "ref": "e110",
+      "role": "StaticText",
+      "name": "21 May 2021 - 28 May 2021",
+      "depth": 26,
+      "nodeId": 9576
+    },
+    {
+      "ref": "e111",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 9577
+    },
+    {
+      "ref": "e112",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9578
+    },
+    {
+      "ref": "e113",
+      "role": "StaticText",
+      "name": "Categories",
+      "depth": 26,
+      "nodeId": 9579
+    },
+    {
+      "ref": "e114",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 9580
+    },
+    {
+      "ref": "e115",
+      "role": "strong",
+      "name": "",
+      "depth": 26,
+      "nodeId": 5606
+    },
+    {
+      "ref": "e116",
+      "role": "StaticText",
+      "name": " use this creative and text",
+      "depth": 26,
+      "nodeId": 9582
+    },
+    {
+      "ref": "e117",
+      "role": "image",
+      "name": "Walmart",
+      "depth": 28,
+      "nodeId": 85
+    },
+    {
+      "ref": "e118",
+      "role": "link",
+      "name": "Walmart",
+      "depth": 30,
+      "nodeId": 5630
+    },
+    {
+      "ref": "e119",
+      "role": "button",
+      "name": "Shop LIVE with The Pioneer Woman - Ree Drummond on May 27!",
+      "depth": 28,
+      "nodeId": 5646
+    },
+    {
+      "ref": "e120",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9594
+    },
+    {
+      "ref": "e121",
+      "role": "StaticText",
+      "name": "Inactive",
+      "depth": 28,
+      "nodeId": 9595
+    },
+    {
+      "ref": "e122",
+      "role": "StaticText",
+      "name": "12 Feb 2025 - 28 Jul 2025",
+      "depth": 26,
+      "nodeId": 9597
+    },
+    {
+      "ref": "e123",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 9598
+    },
+    {
+      "ref": "e124",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9599
+    },
+    {
+      "ref": "e125",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9600
+    },
+    {
+      "ref": "e126",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9601
+    },
+    {
+      "ref": "e127",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9602
+    },
+    {
+      "ref": "e128",
+      "role": "StaticText",
+      "name": "EU transparency",
+      "depth": 27,
+      "nodeId": 9603
+    },
+    {
+      "ref": "e129",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9604
+    },
+    {
+      "ref": "e130",
+      "role": "image",
+      "name": "Privatily",
+      "depth": 28,
+      "nodeId": 93
+    },
+    {
+      "ref": "e131",
+      "role": "link",
+      "name": "Privatily",
+      "depth": 30,
+      "nodeId": 5738
+    },
+    {
+      "ref": "e132",
+      "role": "button",
+      "name": "\ud83d\udcb3 Get your US Stripe with Privatily! US Stripe & company creation services, helping your business thrive globally. \ud83c\udf0d\ud83d\ude80",
+      "depth": 28,
+      "nodeId": 5751
+    },
+    {
+      "ref": "e133",
+      "role": "button",
+      "name": "PRIVATILY.COM",
+      "depth": 32,
+      "nodeId": 5898
+    },
+    {
+      "ref": "e134",
+      "role": "button",
+      "name": "\ud83c\udfe2 Unlock Global Opportunities",
+      "depth": 32,
+      "nodeId": 5901
+    },
+    {
+      "ref": "e135",
+      "role": "button",
+      "name": "",
+      "depth": 32,
+      "nodeId": 5904
+    },
+    {
+      "ref": "e136",
+      "role": "button",
+      "name": "",
+      "depth": 32,
+      "nodeId": 5907
+    },
+    {
+      "ref": "e137",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9618
+    },
+    {
+      "ref": "e138",
+      "role": "StaticText",
+      "name": "Active",
+      "depth": 28,
+      "nodeId": 9619
+    },
+    {
+      "ref": "e139",
+      "role": "StaticText",
+      "name": "Started running on 1 Jun 2025",
+      "depth": 26,
+      "nodeId": 9621
+    },
+    {
+      "ref": "e140",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 9622
+    },
+    {
+      "ref": "e141",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9623
+    },
+    {
+      "ref": "e142",
+      "role": "image",
+      "name": "chargeblastbr",
+      "depth": 29,
+      "nodeId": 103
+    },
+    {
+      "ref": "e143",
+      "role": "link",
+      "name": "chargeblastbr",
+      "depth": 31,
+      "nodeId": 5968
+    },
+    {
+      "ref": "e144",
+      "role": "button",
+      "name": "\ud83d\udca1 Chega de perder vendas por disputas injustas! \u2705 98% menos disputas \ud83d\udcc8 12x mais ROI \ud83d\udcb3 5% mais aprova\u00e7\u00f5es nas transa\u00e7\u00f5es \ud83d\udd10 Protegemos mais de R$20 bilh\u00f5es em volume anual. \ud83d\ude80 Ativa\u00e7\u00e3o r\u00e1pida, cobertura total de bandeiras e garantia de resultados. A Chargeblast \u00e9 a solu\u00e7\u00e3o que o seu neg\u00f3cio estava esperando. #chargebacks #lojaonline #pagamentoseguro #empresadigital #negociosbrasil #ecommerce",
+      "depth": 29,
+      "nodeId": 5982
+    },
+    {
+      "ref": "e145",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9643
+    },
+    {
+      "ref": "e146",
+      "role": "StaticText",
+      "name": "Inactive",
+      "depth": 28,
+      "nodeId": 9644
+    },
+    {
+      "ref": "e147",
+      "role": "StaticText",
+      "name": "18 Aug 2025 - 29 Aug 2025",
+      "depth": 26,
+      "nodeId": 9646
+    },
+    {
+      "ref": "e148",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 9647
+    },
+    {
+      "ref": "e149",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9648
+    },
+    {
+      "ref": "e150",
+      "role": "StaticText",
+      "name": "EU transparency",
+      "depth": 27,
+      "nodeId": 9649
+    },
+    {
+      "ref": "e151",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9650
+    },
+    {
+      "ref": "e152",
+      "role": "image",
+      "name": "Sabyasachi",
+      "depth": 29,
+      "nodeId": 110
+    },
+    {
+      "ref": "e153",
+      "role": "link",
+      "name": "Sabyasachi",
+      "depth": 31,
+      "nodeId": 6138
+    },
+    {
+      "ref": "e154",
+      "role": "button",
+      "name": "SABYASACHI X TATA CLIQ LUXURY \u201cI\u2019m proud to introduce Sabyasachi Fine Jewellery on Tata CLiQ Luxury. This collection is crafted with the same soul, the same uncompromising standards, and the same extraordinary value for which the brand has always been loved. Our pricing isn\u2019t aspirational; it\u2019s grounded. Yet this jewellery remains everything you\u2019d expect from the House of Sabyasachi: refined, rooted, timeless. In India, we talk a lot about price, less often about value. I believe that when you give people integrity and excellence, they begin to see the difference.\u201d Available at TATA CLiQ Luxury from 21st August. From Rs 55,000 onwards. @tatacliqluxury #SabyasachiXTataCliqLuxury @thebadlydrawnboy @sandhyashekar @miteshrajani @ananikani #Sabyasachi #TheWorldOfSabyasachi #SabyasachiJewellery",
+      "depth": 29,
+      "nodeId": 6152
+    },
+    {
+      "ref": "e155",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9702
+    },
+    {
+      "ref": "e156",
+      "role": "StaticText",
+      "name": "Inactive",
+      "depth": 28,
+      "nodeId": 9703
+    },
+    {
+      "ref": "e157",
+      "role": "StaticText",
+      "name": "17 Mar 2026 - 19 Mar 2026 \u00b7 Total active time 1 hr",
+      "depth": 26,
+      "nodeId": 9705
+    },
+    {
+      "ref": "e158",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 9706
+    },
+    {
+      "ref": "e159",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9707
+    },
+    {
+      "ref": "e160",
+      "role": "strong",
+      "name": "",
+      "depth": 26,
+      "nodeId": 6531
+    },
+    {
+      "ref": "e161",
+      "role": "StaticText",
+      "name": " use this creative and text",
+      "depth": 26,
+      "nodeId": 9709
+    },
+    {
+      "ref": "e162",
+      "role": "image",
+      "name": "POCO",
+      "depth": 28,
+      "nodeId": 124
+    },
+    {
+      "ref": "e163",
+      "role": "link",
+      "name": "POCO",
+      "depth": 30,
+      "nodeId": 6555
+    },
+    {
+      "ref": "e164",
+      "role": "button",
+      "name": "Join the POCO X8 Pro Series Global Launch Event now! #SpeedToTheMax",
+      "depth": 28,
+      "nodeId": 6568
+    },
+    {
+      "ref": "e165",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9718
+    },
+    {
+      "ref": "e166",
+      "role": "StaticText",
+      "name": "Active",
+      "depth": 28,
+      "nodeId": 9719
+    },
+    {
+      "ref": "e167",
+      "role": "StaticText",
+      "name": "Started running on 12 Oct 2025",
+      "depth": 26,
+      "nodeId": 9721
+    },
+    {
+      "ref": "e168",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 9722
+    },
+    {
+      "ref": "e169",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9723
+    },
+    {
+      "ref": "e170",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9724
+    },
+    {
+      "ref": "e171",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9725
+    },
+    {
+      "ref": "e172",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9726
+    },
+    {
+      "ref": "e173",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9727
+    },
+    {
+      "ref": "e174",
+      "role": "strong",
+      "name": "",
+      "depth": 26,
+      "nodeId": 6637
+    },
+    {
+      "ref": "e175",
+      "role": "StaticText",
+      "name": " use this creative and text",
+      "depth": 26,
+      "nodeId": 9729
+    },
+    {
+      "ref": "e176",
+      "role": "image",
+      "name": "Firstbase",
+      "depth": 28,
+      "nodeId": 132
+    },
+    {
+      "ref": "e177",
+      "role": "link",
+      "name": "Firstbase",
+      "depth": 30,
+      "nodeId": 6661
+    },
+    {
+      "ref": "e178",
+      "role": "button",
+      "name": "Incorporate today \u2014 get Stripe and US banking. Firstbase handles your entire back office. Trusted by 50K+ founders globally.",
+      "depth": 28,
+      "nodeId": 6674
+    },
+    {
+      "ref": "e179",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9736
+    },
+    {
+      "ref": "e180",
+      "role": "StaticText",
+      "name": "Active",
+      "depth": 28,
+      "nodeId": 9737
+    },
+    {
+      "ref": "e181",
+      "role": "StaticText",
+      "name": "Started running on 5 Nov 2025",
+      "depth": 26,
+      "nodeId": 9739
+    },
+    {
+      "ref": "e182",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 9740
+    },
+    {
+      "ref": "e183",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9741
+    },
+    {
+      "ref": "e184",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9742
+    },
+    {
+      "ref": "e185",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9743
+    },
+    {
+      "ref": "e186",
+      "role": "image",
+      "name": "Square",
+      "depth": 28,
+      "nodeId": 138
+    },
+    {
+      "ref": "e187",
+      "role": "link",
+      "name": "Square",
+      "depth": 30,
+      "nodeId": 6743
+    },
+    {
+      "ref": "e188",
+      "role": "button",
+      "name": "Square brings payments, hardware, and cloud-based Point of Sale software together into one seamless set of business tools.",
+      "depth": 28,
+      "nodeId": 6756
+    },
+    {
+      "ref": "e189",
+      "role": "button",
+      "name": "SQUAREUP.COM",
+      "depth": 31,
+      "nodeId": 6765
+    },
+    {
+      "ref": "e190",
+      "role": "button",
+      "name": "Why sellers choose Square.",
+      "depth": 31,
+      "nodeId": 6768
+    },
+    {
+      "ref": "e191",
+      "role": "button",
+      "name": "Square provides every business owner with the right solution to take credit card payments in person, online or both. Square also goes beyond, offering flexible business solutions that include hardware, payroll, marketing, an online store builder, appointments, invoices, inventory management, and ban...",
+      "depth": 31,
+      "nodeId": 6771
+    },
+    {
+      "ref": "e192",
+      "role": "button",
+      "name": "",
+      "depth": 31,
+      "nodeId": 6774
+    },
+    {
+      "ref": "e193",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9754
+    },
+    {
+      "ref": "e194",
+      "role": "StaticText",
+      "name": "Inactive",
+      "depth": 28,
+      "nodeId": 9755
+    },
+    {
+      "ref": "e195",
+      "role": "StaticText",
+      "name": "1 Sep 2025 - 27 Sep 2025",
+      "depth": 26,
+      "nodeId": 9757
+    },
+    {
+      "ref": "e196",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 9758
+    },
+    {
+      "ref": "e197",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9759
+    },
+    {
+      "ref": "e198",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9760
+    },
+    {
+      "ref": "e199",
+      "role": "StaticText",
+      "name": "This ad has multiple versions",
+      "depth": 27,
+      "nodeId": 9761
+    },
+    {
+      "ref": "e200",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9762
+    },
+    {
+      "ref": "e201",
+      "role": "StaticText",
+      "name": "EU transparency",
+      "depth": 27,
+      "nodeId": 9763
+    },
+    {
+      "ref": "e202",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9764
+    },
+    {
+      "ref": "e203",
+      "role": "image",
+      "name": "Amazon Kindle",
+      "depth": 29,
+      "nodeId": 145
+    },
+    {
+      "ref": "e204",
+      "role": "link",
+      "name": "Amazon Kindle",
+      "depth": 31,
+      "nodeId": 6857
+    },
+    {
+      "ref": "e205",
+      "role": "button",
+      "name": "Kindle Scribe | Ein Kindle, und gleichzeitig noch ein Notizbuch.",
+      "depth": 29,
+      "nodeId": 6871
+    },
+    {
+      "ref": "e206",
+      "role": "button",
+      "name": "",
+      "depth": 33,
+      "nodeId": 7017
+    },
+    {
+      "ref": "e207",
+      "role": "button",
+      "name": "Kindle Scribe",
+      "depth": 33,
+      "nodeId": 7020
+    },
+    {
+      "ref": "e208",
+      "role": "button",
+      "name": "",
+      "depth": 33,
+      "nodeId": 7023
+    },
+    {
+      "ref": "e209",
+      "role": "button",
+      "name": "",
+      "depth": 33,
+      "nodeId": 7026
+    },
+    {
+      "ref": "e210",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9776
+    },
+    {
+      "ref": "e211",
+      "role": "StaticText",
+      "name": "Inactive",
+      "depth": 28,
+      "nodeId": 9777
+    },
+    {
+      "ref": "e212",
+      "role": "StaticText",
+      "name": "12 Feb 2025 - 27 Mar 2026",
+      "depth": 26,
+      "nodeId": 9779
+    },
+    {
+      "ref": "e213",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 9780
+    },
+    {
+      "ref": "e214",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9781
+    },
+    {
+      "ref": "e215",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9782
+    },
+    {
+      "ref": "e216",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9783
+    },
+    {
+      "ref": "e217",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9784
+    },
+    {
+      "ref": "e218",
+      "role": "StaticText",
+      "name": "This ad has multiple versions",
+      "depth": 27,
+      "nodeId": 9785
+    },
+    {
+      "ref": "e219",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9786
+    },
+    {
+      "ref": "e220",
+      "role": "StaticText",
+      "name": "EU transparency",
+      "depth": 27,
+      "nodeId": 9787
+    },
+    {
+      "ref": "e221",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9788
+    },
+    {
+      "ref": "e222",
+      "role": "image",
+      "name": "Privatily",
+      "depth": 29,
+      "nodeId": 160
+    },
+    {
+      "ref": "e223",
+      "role": "link",
+      "name": "Privatily",
+      "depth": 31,
+      "nodeId": 7121
+    },
+    {
+      "ref": "e224",
+      "role": "button",
+      "name": "\ud83c\uddfa\ud83c\uddf8 US Company + \ud83d\udcb3 Stripe + \ud83c\udfe6 Banking + \u2696\ufe0f Taxes \ud835\udc34\ud835\udc59\ud835\udc60\ud835\udc5c \ud835\udc56\ud835\udc5b\ud835\udc50\ud835\udc59\ud835\udc62\ud835\udc51\ud835\udc52\ud835\udc60: \ud83d\udccd Business address \ud83c\udf10 Business website \ud83c\udfa8 Custom Business Logo Design \ud83d\udcde Business phone number \u2709\ufe0f Business email \ud83d\udcca Tax consultation \ud83c\udf0d Free .com domain \ud83d\udc68\u200d\ud83d\udcbc Dedicated account manager \ud83c\udfa8 Custom Business Logo Design \ud83d\udcca Tax consultation",
+      "depth": 29,
+      "nodeId": 7135
+    },
+    {
+      "ref": "e225",
+      "role": "button",
+      "name": "",
+      "depth": 32,
+      "nodeId": 7156
+    },
+    {
+      "ref": "e226",
+      "role": "button",
+      "name": "Start Your Business in 1 Click",
+      "depth": 32,
+      "nodeId": 7159
+    },
+    {
+      "ref": "e227",
+      "role": "button",
+      "name": "",
+      "depth": 32,
+      "nodeId": 7162
+    },
+    {
+      "ref": "e228",
+      "role": "button",
+      "name": "",
+      "depth": 32,
+      "nodeId": 7165
+    },
+    {
+      "ref": "e229",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9808
+    },
+    {
+      "ref": "e230",
+      "role": "StaticText",
+      "name": "Inactive",
+      "depth": 28,
+      "nodeId": 9809
+    },
+    {
+      "ref": "e231",
+      "role": "StaticText",
+      "name": "4 Mar 2025 - 17 Dec 2025",
+      "depth": 26,
+      "nodeId": 9811
+    },
+    {
+      "ref": "e232",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 9812
+    },
+    {
+      "ref": "e233",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9813
+    },
+    {
+      "ref": "e234",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9814
+    },
+    {
+      "ref": "e235",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9815
+    },
+    {
+      "ref": "e236",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9816
+    },
+    {
+      "ref": "e237",
+      "role": "StaticText",
+      "name": "EU transparency",
+      "depth": 27,
+      "nodeId": 9817
+    },
+    {
+      "ref": "e238",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9818
+    },
+    {
+      "ref": "e239",
+      "role": "image",
+      "name": "Privatily",
+      "depth": 28,
+      "nodeId": 168
+    },
+    {
+      "ref": "e240",
+      "role": "link",
+      "name": "Privatily",
+      "depth": 30,
+      "nodeId": 7251
+    },
+    {
+      "ref": "e241",
+      "role": "button",
+      "name": "Get your LLC, EIN, Stripe, Taxes and much more from just $229 including all fees \ud83d\udcbc Go for it today, get it tomorrow \ud83d\ude80",
+      "depth": 28,
+      "nodeId": 7264
+    },
+    {
+      "ref": "e242",
+      "role": "button",
+      "name": "PRIVATILY.COM",
+      "depth": 31,
+      "nodeId": 7273
+    },
+    {
+      "ref": "e243",
+      "role": "button",
+      "name": "Your LLC is one click away!",
+      "depth": 31,
+      "nodeId": 7276
+    },
+    {
+      "ref": "e244",
+      "role": "button",
+      "name": "Form your company from anywhereJoin the thousands of entrepreneurs using our platform to incorporate their companies and unlock premium payment & banking options. 2300 Clients 2800 Companies formed 150 Countries served 6 Years of experienceWhy Privatily?We know how to take the complexity out of form...",
+      "depth": 31,
+      "nodeId": 7279
+    },
+    {
+      "ref": "e245",
+      "role": "button",
+      "name": "",
+      "depth": 31,
+      "nodeId": 7282
+    },
+    {
+      "ref": "e246",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9829
+    },
+    {
+      "ref": "e247",
+      "role": "StaticText",
+      "name": "Inactive",
+      "depth": 28,
+      "nodeId": 9830
+    },
+    {
+      "ref": "e248",
+      "role": "StaticText",
+      "name": "30 Jun 2025 - 17 Jan 2026",
+      "depth": 26,
+      "nodeId": 9832
+    },
+    {
+      "ref": "e249",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 9833
+    },
+    {
+      "ref": "e250",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9834
+    },
+    {
+      "ref": "e251",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9835
+    },
+    {
+      "ref": "e252",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9836
+    },
+    {
+      "ref": "e253",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9837
+    },
+    {
+      "ref": "e254",
+      "role": "strong",
+      "name": "",
+      "depth": 26,
+      "nodeId": 7339
+    },
+    {
+      "ref": "e255",
+      "role": "StaticText",
+      "name": " use this creative and text",
+      "depth": 26,
+      "nodeId": 9839
+    },
+    {
+      "ref": "e256",
+      "role": "image",
+      "name": "Compaytence",
+      "depth": 28,
+      "nodeId": 175
+    },
+    {
+      "ref": "e257",
+      "role": "link",
+      "name": "Compaytence",
+      "depth": 30,
+      "nodeId": 7363
+    },
+    {
+      "ref": "e258",
+      "role": "button",
+      "name": "Funds tied up in PayPal, Stripe, or Shopify Payments? We\u2019re the one-stop solution for reserve recovery, processing restoration, and cash flow protection. Certified risk assessments. Strategic escalation. Proven results. Don\u2019t let frozen funds stall your growth \u2014 talk to us. #ReserveRecovery #StripeReserves #PayPalHolds #ShopifyPayments #CashFlowSolutions #PaymentRisk #Compaytence #MerchantSupport #EcommerceCompliance",
+      "depth": 28,
+      "nodeId": 7376
+    },
+    {
+      "ref": "e259",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9853
+    },
+    {
+      "ref": "e260",
+      "role": "StaticText",
+      "name": "Inactive",
+      "depth": 28,
+      "nodeId": 9854
+    },
+    {
+      "ref": "e261",
+      "role": "StaticText",
+      "name": "24 Jun 2025 - 11 Aug 2025",
+      "depth": 26,
+      "nodeId": 9856
+    },
+    {
+      "ref": "e262",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 9857
+    },
+    {
+      "ref": "e263",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9858
+    },
+    {
+      "ref": "e264",
+      "role": "StaticText",
+      "name": "EU transparency",
+      "depth": 27,
+      "nodeId": 9859
+    },
+    {
+      "ref": "e265",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9860
+    },
+    {
+      "ref": "e266",
+      "role": "image",
+      "name": "Firstbase",
+      "depth": 28,
+      "nodeId": 186
+    },
+    {
+      "ref": "e267",
+      "role": "link",
+      "name": "Firstbase",
+      "depth": 30,
+      "nodeId": 7586
+    },
+    {
+      "ref": "e268",
+      "role": "button",
+      "name": "Incorporate today \u2014 get Stripe and US banking. Firstbase handles your entire back office. Trusted by 50K+ founders globally.",
+      "depth": 28,
+      "nodeId": 7599
+    },
+    {
+      "ref": "e269",
+      "role": "button",
+      "name": "FIRSTBASE.IO",
+      "depth": 31,
+      "nodeId": 7608
+    },
+    {
+      "ref": "e270",
+      "role": "button",
+      "name": "Firstbase",
+      "depth": 31,
+      "nodeId": 7611
+    },
+    {
+      "ref": "e271",
+      "role": "button",
+      "name": "",
+      "depth": 31,
+      "nodeId": 7614
+    },
+    {
+      "ref": "e272",
+      "role": "button",
+      "name": "",
+      "depth": 31,
+      "nodeId": 7617
+    },
+    {
+      "ref": "e273",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9870
+    },
+    {
+      "ref": "e274",
+      "role": "StaticText",
+      "name": "Active",
+      "depth": 28,
+      "nodeId": 9871
+    },
+    {
+      "ref": "e275",
+      "role": "StaticText",
+      "name": "Started running on 5 Feb 2021",
+      "depth": 26,
+      "nodeId": 9873
+    },
+    {
+      "ref": "e276",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 9874
+    },
+    {
+      "ref": "e277",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9875
+    },
+    {
+      "ref": "e278",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9876
+    },
+    {
+      "ref": "e279",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9877
+    },
+    {
+      "ref": "e280",
+      "role": "image",
+      "name": "WeSneaker",
+      "depth": 29,
+      "nodeId": 192
+    },
+    {
+      "ref": "e281",
+      "role": "link",
+      "name": "WeSneaker",
+      "depth": 31,
+      "nodeId": 7690
+    },
+    {
+      "ref": "e282",
+      "role": "button",
+      "name": "\u3010VANS\u3011Old Skool - Black \u0e01\u0e32\u0e23\u0e31\u0e19\u0e15\u0e35\u0e02\u0e2d\u0e07\u0e41\u0e17\u0e49 100% by WeSneaker : VANS Thailand Authorized Dealer \u0e40\u0e1b\u0e34\u0e14\u0e21\u0e32\u0e19\u0e32\u0e19\u0e01\u0e27\u0e48\u0e329\u0e1b\u0e35!! \u0e16\u0e32\u0e21-\u0e15\u0e2d\u0e1a\u0e41\u0e0a\u0e47\u0e17\u0e23\u0e27\u0e14\u0e40\u0e23\u0e47\u0e27\u0e27\u0e48\u0e2d\u0e07\u0e44\u0e27\u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e193\u0e19\u0e32\u0e17\u0e35 \u0e43\u0e2a\u0e48\u0e44\u0e21\u0e48\u0e1e\u0e2d\u0e14\u0e35\u0e40\u0e17\u0e49\u0e32\u0e2a\u0e32\u0e21\u0e32\u0e23\u0e16\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e44\u0e0b\u0e2a\u0e4c\u0e44\u0e14\u0e49\u0e43\u0e19 7 \u0e27\u0e31\u0e19 ...\u0e44\u0e21\u0e48\u0e21\u0e35\u0e40\u0e2b\u0e15\u0e38\u0e1c\u0e25\u0e43\u0e14\u0e40\u0e25\u0e22\u0e17\u0e35\u0e48\u0e04\u0e38\u0e13\u0e08\u0e30\u0e44\u0e21\u0e48\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e23\u0e49\u0e32\u0e19\u0e19\u0e35\u0e49 \u0e25\u0e2d\u0e07\u0e2d\u0e48\u0e32\u0e19\u0e04\u0e33\u0e27\u0e34\u0e08\u0e32\u0e23\u0e13\u0e4c\u0e08\u0e32\u0e01\u0e25\u0e39\u0e01\u0e04\u0e49\u0e32\u0e43\u0e19\u0e41\u0e17\u0e47\u0e1a\u0e02\u0e2d\u0e07\u0e41\u0e1f\u0e19\u0e40\u0e1e\u0e08\u0e44\u0e14\u0e49\u0e40\u0e25\u0e22\u0e04\u0e23\u0e31\u0e1a . \u3010\u0e23\u0e32\u0e04\u0e32 : 2,300.-\u3011 \u3010Available Size\u30115us(36-37) 23cm | 6us(38) 24cm | 7us(39) 25cm | 8us(40-41) 26cm | 9us(42) 27cm | 10us(43) 28cm | 11us(44-45) 29cm | 12us(46) 30cm . \u0e23\u0e31\u0e1a\u0e0a\u0e21 Video Review by WeSneaker \u0e44\u0e14\u0e49\u0e15\u0e32\u0e21\u0e25\u0e34\u0e49\u0e07\u0e04\u0e4c\u0e19\u0e35\u0e49\u0e40\u0e25\u0e22\u0e19\u0e30\u0e04\u0e23\u0e31\u0e1a : https://www.facebook.com/WeSneakerVans/videos/1518056938404799 . Most Simply With No.1 And Great Skateboarder Shoe In The World Since 1977 by Paul Van Doren @California, USA ...VANS \"Old Skool - Black\" : Price 2,300.- by WeSneaker.com . \u0e01\u0e25\u0e31\u0e1a\u0e21\u0e32\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07\u0e01\u0e31\u0e1a\u0e01\u0e32\u0e23 ReStock \u0e43\u0e2b\u0e21\u0e48\u0e41\u0e1a\u0e1a\u0e44\u0e0b\u0e2a\u0e4c\u0e04\u0e23\u0e1a\u0e46 5us - 12us (36 - 46) \u0e40\u0e25\u0e22\u0e04\u0e23\u0e31\u0e1a\u0e1c\u0e21 \u0e2a\u0e27\u0e22\u0e04\u0e23\u0e1a\u0e2a\u0e39\u0e15\u0e23\u0e17\u0e38\u0e01\u0e21\u0e38\u0e21\u0e21\u0e2d\u0e07 \u0e42\u0e14\u0e14\u0e40\u0e14\u0e48\u0e19\u0e01\u0e31\u0e1a Side Stripe \"\u0e2b\u0e19\u0e2d\u0e19\u0e02\u0e32\u0e27\" ...\u0e04\u0e25\u0e32\u0e2a\u0e2a\u0e34\u0e04\u0e2a\u0e38\u0e14\u0e46\u0e40\u0e25\u0e22\u0e04\u0e23\u0e31\u0e1a\u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e15\u0e31\u0e27\u0e19\u0e35\u0e49 \u0e01\u0e32\u0e23\u0e31\u0e19\u0e15\u0e35\u0e14\u0e49\u0e27\u0e22\u0e04\u0e27\u0e32\u0e21\u0e02\u0e25\u0e31\u0e07\u0e15\u0e25\u0e2d\u0e14\u0e23\u0e30\u0e22\u0e30\u0e40\u0e27\u0e25\u0e32 40 \u0e1b\u0e35\u0e40\u0e25\u0e22\u0e17\u0e35\u0e40\u0e14\u0e35\u0e22\u0e27 . \u0e14\u0e49\u0e27\u0e22\u0e04\u0e27\u0e32\u0e21\u0e02\u0e25\u0e31\u0e07\u0e41\u0e25\u0e30\u0e40\u0e01\u0e4b\u0e32\u0e23\u0e38\u0e48\u0e19\u0e1e\u0e48\u0e2d\u0e17\u0e35\u0e48\u0e40\u0e23\u0e34\u0e48\u0e21\u0e1c\u0e25\u0e34\u0e15\u0e41\u0e25\u0e30\u0e27\u0e32\u0e07\u0e08\u0e33\u0e2b\u0e19\u0e48\u0e32\u0e22\u0e21\u0e32\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e22\u0e32\u0e27\u0e19\u0e32\u0e19\u0e01\u0e27\u0e48\u0e32 40 \u0e1b\u0e35 \u0e2b\u0e23\u0e37\u0e2d\u0e15\u0e31\u0e49\u0e07\u0e41\u0e15\u0e48\u0e04.\u0e28. 1977 \u0e40\u0e1b\u0e47\u0e19\u0e15\u0e49\u0e19\u0e21\u0e32 \u0e08\u0e36\u0e07\u0e17\u0e33\u0e43\u0e2b\u0e49\u0e40\u0e08\u0e49\u0e32 Vans Old Skool \u0e15\u0e31\u0e27\u0e19\u0e35\u0e49\u0e16\u0e39\u0e01\u0e1a\u0e48\u0e21\u0e40\u0e1e\u0e32\u0e30\u0e1e\u0e31\u0e12\u0e19\u0e32\u0e41\u0e25\u0e30\u0e1b\u0e23\u0e31\u0e1a\u0e1b\u0e23\u0e38\u0e07\u0e27\u0e31\u0e2a\u0e14\u0e38 Material \u0e15\u0e48\u0e32\u0e07\u0e46\u0e08\u0e19\u0e08\u0e38\u0e15\u0e34\u0e40\u0e1b\u0e47\u0e19 VANS Off The Wall \"Old Skool - Black\" \u0e15\u0e31\u0e27\u0e1b\u0e31\u0e08\u0e08\u0e38\u0e1a\u0e31\u0e19\u0e19\u0e35\u0e49\u0e17\u0e35\u0e48\u0e04\u0e38\u0e13\u0e20\u0e32\u0e1e\u0e08\u0e31\u0e14\u0e2d\u0e22\u0e39\u0e48\u0e43\u0e19\u0e23\u0e30\u0e14\u0e31\u0e1a\u0e02\u0e31\u0e49\u0e19\u0e40\u0e17\u0e1e\u0e40\u0e25\u0e22\u0e17\u0e35\u0e40\u0e14\u0e35\u0e22\u0e27 \u0e04\u0e37\u0e2d\u2026 \u201c\u0e1c\u0e49\u0e32\u0e14\u0e35 \u0e2b\u0e19\u0e31\u0e07\u0e40\u0e22\u0e35\u0e48\u0e22\u0e21 \u0e22\u0e32\u0e07\u0e22\u0e2d\u0e14\u201d \u0e14\u0e49\u0e27\u0e22\u0e17\u0e31\u0e49\u0e073\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e19\u0e35\u0e49\u0e21\u0e31\u0e19\u0e08\u0e36\u0e07\u0e40\u0e1b\u0e47\u0e19\u0e2d\u0e07\u0e04\u0e4c\u0e1b\u0e23\u0e30\u0e01\u0e2d\u0e1a\u0e17\u0e35\u0e48\u0e17\u0e33\u0e43\u0e2b\u0e49\u0e1e\u0e23\u0e30\u0e40\u0e2d\u0e01\u0e43\u0e19\u0e04\u0e23\u0e32\u0e1a\u0e0a\u0e38\u0e14\u0e14\u0e33\u0e15\u0e31\u0e27\u0e19\u0e35\u0e49\u0e14\u0e39\u0e14\u0e35\u0e2a\u0e27\u0e22\u0e40\u0e14\u0e48\u0e19\u0e40\u0e1e\u0e35\u0e22\u0e07\u0e40\u0e2b\u0e47\u0e19\u0e44\u0e01\u0e25\u0e46\u0e01\u0e47\u0e23\u0e39\u0e49\u0e17\u0e31\u0e19\u0e17\u0e35\u0e40\u0e25\u0e22\u0e27\u0e48\u0e32 \u201cVANS\u201d \u0e41\u0e19\u0e48\u0e19\u0e2d\u0e19 . \u0e41\u0e25\u0e30\u0e14\u0e49\u0e27\u0e22\u0e23\u0e39\u0e1b\u0e17\u0e23\u0e07\u0e17\u0e35\u0e48\u0e02\u0e36\u0e49\u0e19\u0e23\u0e39\u0e1b\u0e44\u0e14\u0e49\u0e42\u0e04\u0e49\u0e07\u0e21\u0e19\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e25\u0e07\u0e15\u0e31\u0e27\u0e43\u0e19\u0e41\u0e1a\u0e1a Sneaker Classic Core \u0e1c\u0e19\u0e27\u0e01\u0e01\u0e31\u0e1a Side Stripe \u0e2a\u0e35\u0e02\u0e32\u0e27\u0e2b\u0e23\u0e37\u0e2d\u0e17\u0e35\u0e48\u0e04\u0e19\u0e23\u0e31\u0e01\u0e41\u0e27\u0e19\u0e2a\u0e4c\u0e17\u0e31\u0e48\u0e27\u0e44\u0e1b\u0e21\u0e31\u0e01\u0e08\u0e30\u0e40\u0e23\u0e35\u0e22\u0e01\u0e27\u0e48\u0e32 \u201c\u0e2b\u0e19\u0e2d\u0e19\u0e02\u0e32\u0e27\u201d \u0e17\u0e35\u0e48\u0e27\u0e32\u0e07\u0e1e\u0e32\u0e14\u0e1c\u0e48\u0e32\u0e19\u0e14\u0e49\u0e32\u0e19\u0e02\u0e49\u0e32\u0e07\u0e02\u0e2d\u0e07\u0e15\u0e31\u0e27\u0e23\u0e2d\u0e07\u0e40\u0e17\u0e49\u0e32\u0e44\u0e14\u0e49\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e25\u0e07\u0e15\u0e31\u0e27\u0e40\u0e2b\u0e21\u0e32\u0e30\u0e40\u0e08\u0e32\u0e30 \u0e08\u0e36\u0e07\u0e17\u0e33\u0e43\u0e2b\u0e49\u0e21\u0e31\u0e19\u0e1a\u0e31\u0e07\u0e40\u0e01\u0e34\u0e14\u0e40\u0e1b\u0e47\u0e19\u0e25\u0e32\u0e22\u0e1e\u0e32\u0e14\u0e01\u0e2d\u0e19\u0e17\u0e35\u0e48\u0e40\u0e02\u0e49\u0e32\u0e23\u0e39\u0e1b\u0e41\u0e25\u0e30\u0e14\u0e39\u0e14\u0e35\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e40\u0e23\u0e35\u0e22\u0e1a\u0e2b\u0e23\u0e39\u0e43\u0e19\u0e42\u0e17\u0e19\u0e2a\u0e35\u0e14\u0e33\u0e15\u0e31\u0e14\u0e02\u0e32\u0e27\u0e19\u0e31\u0e48\u0e19\u0e40\u0e2d\u0e07\u0e04\u0e23\u0e31\u0e1a \u0e43\u0e19\u0e2a\u0e48\u0e27\u0e19\u0e02\u0e2d\u0e07\u0e02\u0e25\u0e34\u0e1a\u0e14\u0e49\u0e32\u0e22\u0e17\u0e35\u0e48\u0e16\u0e31\u0e01\u0e17\u0e2d\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e22\u0e47\u0e1a\u0e23\u0e2d\u0e22\u0e15\u0e48\u0e2d\u0e02\u0e2d\u0e07\u0e23\u0e2d\u0e07\u0e40\u0e17\u0e49\u0e32\u0e19\u0e31\u0e49\u0e19\u0e01\u0e47\u0e17\u0e33\u0e44\u0e14\u0e49\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e14\u0e35\u0e44\u0e21\u0e48\u0e21\u0e35\u0e17\u0e35\u0e48\u0e15\u0e34\u0e40\u0e25\u0e22\u0e41\u0e21\u0e49\u0e41\u0e15\u0e48\u0e19\u0e49\u0e2d\u0e22 \u0e2d\u0e35\u0e01\u0e17\u0e31\u0e49\u0e07\u0e43\u0e19\u0e14\u0e49\u0e32\u0e19\u0e40\u0e2a\u0e49\u0e19\u0e02\u0e2d\u0e1a\u0e22\u0e32\u0e07\u0e2a\u0e35\u0e14\u0e33\u0e17\u0e35\u0e48\u0e02\u0e2d\u0e1a\u0e23\u0e2d\u0e1a\u0e23\u0e2d\u0e07\u0e40\u0e17\u0e49\u0e32\u0e2b\u0e23\u0e37\u0e2d Foxing Line \u0e01\u0e47\u0e22\u0e31\u0e07\u0e16\u0e39\u0e01\u0e08\u0e31\u0e14\u0e27\u0e32\u0e07\u0e44\u0e14\u0e49\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e16\u0e39\u0e01\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e41\u0e25\u0e30\u0e40\u0e02\u0e49\u0e32\u0e23\u0e39\u0e1b\u0e44\u0e14\u0e49\u0e40\u0e1b\u0e47\u0e19\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e14\u0e35\u0e2d\u0e35\u0e01\u0e14\u0e49\u0e27\u0e22 . \u0e14\u0e49\u0e27\u0e22\u0e40\u0e2b\u0e15\u0e38\u0e19\u0e35\u0e49\u0e40\u0e2d\u0e07\u0e08\u0e36\u0e07\u0e17\u0e33\u0e43\u0e2b\u0e49 VANS Old Skool Black \u0e15\u0e31\u0e27\u0e19\u0e35\u0e49\u0e16\u0e39\u0e01\u0e2b\u0e22\u0e34\u0e1a\u0e22\u0e37\u0e21\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e27\u0e22\u0e07\u0e32\u0e21\u0e02\u0e2d\u0e07\u0e42\u0e04\u0e23\u0e07\u0e2a\u0e23\u0e49\u0e32\u0e07\u0e44\u0e1b\u0e1c\u0e25\u0e34\u0e15\u0e1c\u0e25\u0e07\u0e32\u0e21\u0e0a\u0e38\u0e14 Limited \u0e15\u0e48\u0e32\u0e07\u0e46\u0e17\u0e35\u0e48\u0e2d\u0e2d\u0e01\u0e27\u0e32\u0e07\u0e08\u0e33\u0e2b\u0e19\u0e48\u0e32\u0e22\u0e15\u0e32\u0e21\u0e21\u0e32\u0e43\u0e19\u0e20\u0e32\u0e22\u0e2b\u0e25\u0e31\u0e07 \u0e40\u0e0a\u0e48\u0e19 Jeff Grosso, Syndicate, 92 PRO \u0e41\u0e25\u0e30 TNT \u0e2b\u0e23\u0e37\u0e2d Black Ball \u0e40\u0e1b\u0e47\u0e19\u0e15\u0e49\u0e19\u0e04\u0e23\u0e31\u0e1a . \u0e41\u0e25\u0e30\u0e19\u0e35\u0e48\u0e08\u0e36\u0e07\u0e40\u0e1b\u0e47\u0e19\u0e40\u0e2b\u0e15\u0e38\u0e1c\u0e25\u0e17\u0e35\u0e48\u0e27\u0e48\u0e32\u0e17\u0e33\u0e44\u0e21\u0e40\u0e08\u0e49\u0e32 \u201cVANS Old Skool - Black\u201d \u0e15\u0e31\u0e27\u0e19\u0e35\u0e49\u0e16\u0e36\u0e07\u0e02\u0e32\u0e22\u0e14\u0e35\u0e40\u0e1b\u0e47\u0e19\u0e40\u0e17\u0e19\u0e49\u0e33\u0e40\u0e17\u0e17\u0e48\u0e32 \u0e2d\u0e35\u0e01\u0e17\u0e31\u0e49\u0e07\u0e14\u0e32\u0e23\u0e32\u0e19\u0e31\u0e01\u0e23\u0e49\u0e2d\u0e07\u0e04\u0e19\u0e14\u0e31\u0e07\u0e2b\u0e25\u0e32\u0e22\u0e46\u0e04\u0e19\u0e17\u0e31\u0e49\u0e07\u0e43\u0e19\u0e41\u0e25\u0e30\u0e15\u0e48\u0e32\u0e07\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e01\u0e47\u0e22\u0e31\u0e07\u0e2a\u0e27\u0e21\u0e43\u0e2a\u0e48\u0e01\u0e31\u0e19\u0e40\u0e1b\u0e47\u0e19\u0e08\u0e33\u0e19\u0e27\u0e19\u0e21\u0e32\u0e01\u0e2d\u0e35\u0e01\u0e14\u0e49\u0e27\u0e22 \u0e2a\u0e38\u0e14\u0e17\u0e49\u0e32\u0e22\u0e19\u0e35\u0e49\u0e1c\u0e21\u0e08\u0e36\u0e07\u0e21\u0e35\u0e04\u0e33\u0e16\u0e32\u0e21\u0e21\u0e32\u0e16\u0e32\u0e21\u0e04\u0e38\u0e13\u0e07\u0e48\u0e32\u0e22\u0e46\u0e2a\u0e31\u0e49\u0e19\u0e46\u0e01\u0e48\u0e2d\u0e19\u0e08\u0e30\u0e08\u0e1a\u0e23\u0e35\u0e27\u0e34\u0e27\u0e23\u0e2d\u0e07\u0e40\u0e17\u0e49\u0e32\u0e15\u0e31\u0e27\u0e19\u0e35\u0e49\u0e44\u0e1b\u0e27\u0e48\u0e32 \u2026\u0e27\u0e31\u0e19\u0e19\u0e35\u0e49\u0e04\u0e38\u0e13\u0e43\u0e2a\u0e48 Old Skool \u0e41\u0e25\u0e49\u0e27\u0e2b\u0e23\u0e37\u0e2d\u0e22\u0e31\u0e07\u0e04\u0e23\u0e31\u0e1a? . \u3010VANS \u0e41\u0e17\u0e49\u0e14\u0e39\u0e22\u0e31\u0e07\u0e44\u0e07? \u0e40\u0e21\u0e14\u0e2d\u0e34\u0e19\u0e2d\u0e30\u0e44\u0e23? \u0e41\u0e25\u0e30\u0e04\u0e27\u0e23\u0e0b\u0e37\u0e49\u0e2d\u0e01\u0e31\u0e1a\u0e43\u0e04\u0e23?\u3011 https://www.facebook.com/pg/WeSneakerVans/photos/?tab=album&album_id=1010449869082260 . ***\u0e04\u0e25\u0e34\u0e4a\u0e01\u0e17\u0e35\u0e48\u0e25\u0e34\u0e49\u0e07\u0e04\u0e4c\u0e14\u0e49\u0e32\u0e19\u0e25\u0e48\u0e32\u0e07\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e0a\u0e21 VANS \u0e17\u0e35\u0e48\u0e21\u0e35\u0e01\u0e27\u0e48\u0e32 200 \u0e23\u0e38\u0e48\u0e19!!! \u0e0a\u0e21\u0e2d\u0e31\u0e25\u0e1a\u0e31\u0e49\u0e21\u0e40\u0e15\u0e47\u0e21\u0e46\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e30\u0e14\u0e27\u0e01\u0e15\u0e48\u0e2d\u0e01\u0e32\u0e23\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e14\u0e39\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e0b\u0e37\u0e49\u0e2d\u0e44\u0e14\u0e49\u0e40\u0e25\u0e22 [Size & \u0e23\u0e32\u0e04\u0e32 \u0e25\u0e07\u0e41\u0e08\u0e49\u0e07\u0e44\u0e27\u0e49\u0e17\u0e35\u0e48\u0e23\u0e39\u0e1b\u0e17\u0e38\u0e01\u0e15\u0e31\u0e27\u0e04\u0e23\u0e31\u0e1a] \u0e01\u0e14\u0e40\u0e25\u0e22!! >>> https://www.facebook.com/WeSneakerVans/photos/ \u3010\u0e2a\u0e31\u0e48\u0e07\u0e0b\u0e37\u0e49\u0e2d\u3011\u0e15\u0e2d\u0e1a\u0e44\u0e27\u0e17\u0e38\u0e01\u0e0a\u0e48\u0e2d\u0e07\u0e17\u0e32\u0e07!! - \u0e2a\u0e48\u0e07\u0e02\u0e49\u0e2d\u0e04\u0e27\u0e32\u0e21\u0e17\u0e32\u0e07 Inbox \u0e02\u0e2d\u0e07\u0e40\u0e1e\u0e08 : m.me/WeSneakerVans - Line : @wesneaker - Call : 0898929329 ----------------------------- . #vans #vansoffthewall #vansthailand #vansoldskool #vans\u0e41\u0e17\u0e49 #\u0e23\u0e2d\u0e07\u0e40\u0e17\u0e49\u0e32 #\u0e23\u0e2d\u0e07\u0e40\u0e17\u0e49\u0e32vans #\u0e23\u0e2d\u0e07\u0e40\u0e17\u0e49\u0e32\u0e41\u0e27\u0e19 #vans\u0e41\u0e17\u0e49 #\u0e23\u0e2d\u0e07\u0e40\u0e17\u0e49\u0e32\u0e1c\u0e49\u0e32\u0e43\u0e1a #wesneaker",
+      "depth": 29,
+      "nodeId": 7704
+    },
+    {
+      "ref": "e283",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9917
+    },
+    {
+      "ref": "e284",
+      "role": "StaticText",
+      "name": "Inactive",
+      "depth": 28,
+      "nodeId": 9918
+    },
+    {
+      "ref": "e285",
+      "role": "StaticText",
+      "name": "16 Oct 2025 - 10 Nov 2025",
+      "depth": 26,
+      "nodeId": 9920
+    },
+    {
+      "ref": "e286",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 9921
+    },
+    {
+      "ref": "e287",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9922
+    },
+    {
+      "ref": "e288",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9923
+    },
+    {
+      "ref": "e289",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9924
+    },
+    {
+      "ref": "e290",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9925
+    },
+    {
+      "ref": "e291",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9926
+    },
+    {
+      "ref": "e292",
+      "role": "StaticText",
+      "name": "EU transparency",
+      "depth": 27,
+      "nodeId": 9927
+    },
+    {
+      "ref": "e293",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9928
+    },
+    {
+      "ref": "e294",
+      "role": "image",
+      "name": "NET Cancer Day",
+      "depth": 28,
+      "nodeId": 209
+    },
+    {
+      "ref": "e295",
+      "role": "link",
+      "name": "NET Cancer Day",
+      "depth": 30,
+      "nodeId": 7896
+    },
+    {
+      "ref": "e296",
+      "role": "button",
+      "name": "NET Cancer Day on November 10th is about uniting the voices of the global NET community to raise awareness of neuroendocrine cancer. Listen to the stories of NET patients to find out that early diagnosis is crucial. Join us and share NET information to help raise awareness.",
+      "depth": 28,
+      "nodeId": 7909
+    },
+    {
+      "ref": "e297",
+      "role": "button",
+      "name": "INCALLIANCE.ORG",
+      "depth": 31,
+      "nodeId": 7918
+    },
+    {
+      "ref": "e298",
+      "role": "button",
+      "name": "Listen to the NET patients. Early diagnosis saves lives.",
+      "depth": 31,
+      "nodeId": 7921
+    },
+    {
+      "ref": "e299",
+      "role": "button",
+      "name": "NET Cancer Day \u00a0November 10 2025 Easily missed.Take a closer look at neuroendocrine cancer #LetsTalkAboutNETs \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 #NETCancerDay Patient & Healthcare Professional Stories NET Cancer Day is about raising awareness of neuroendocrine tumours (NETs) around the world. This year we have conti...",
+      "depth": 31,
+      "nodeId": 7924
+    },
+    {
+      "ref": "e300",
+      "role": "button",
+      "name": "",
+      "depth": 31,
+      "nodeId": 7927
+    },
+    {
+      "ref": "e301",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9939
+    },
+    {
+      "ref": "e302",
+      "role": "StaticText",
+      "name": "Inactive",
+      "depth": 28,
+      "nodeId": 9940
+    },
+    {
+      "ref": "e303",
+      "role": "StaticText",
+      "name": "30 Jan 2026 - 20 Feb 2026",
+      "depth": 26,
+      "nodeId": 9942
+    },
+    {
+      "ref": "e304",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 9943
+    },
+    {
+      "ref": "e305",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9944
+    },
+    {
+      "ref": "e306",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9945
+    },
+    {
+      "ref": "e307",
+      "role": "StaticText",
+      "name": "EU transparency",
+      "depth": 27,
+      "nodeId": 9946
+    },
+    {
+      "ref": "e308",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9947
+    },
+    {
+      "ref": "e309",
+      "role": "image",
+      "name": "MultiOpticas",
+      "depth": 29,
+      "nodeId": 215
+    },
+    {
+      "ref": "e310",
+      "role": "link",
+      "name": "MultiOpticas",
+      "depth": 31,
+      "nodeId": 8002
+    },
+    {
+      "ref": "e311",
+      "role": "button",
+      "name": "Inspirada nos desportos universit\u00e1rios da Ivy League, os \u00d3culos de Sol Rugby Stripe da Polo combinam tradi\u00e7\u00e3o e movimento. Visite a MultiOpticas e descubra a cole\u00e7\u00e7\u00e3o.\ud83d\udc99",
+      "depth": 29,
+      "nodeId": 8016
+    },
+    {
+      "ref": "e312",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9957
+    },
+    {
+      "ref": "e313",
+      "role": "StaticText",
+      "name": "Active",
+      "depth": 28,
+      "nodeId": 9958
+    },
+    {
+      "ref": "e314",
+      "role": "StaticText",
+      "name": "Started running on 19 Nov 2024",
+      "depth": 26,
+      "nodeId": 9960
+    },
+    {
+      "ref": "e315",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 9961
+    },
+    {
+      "ref": "e316",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9962
+    },
+    {
+      "ref": "e317",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9963
+    },
+    {
+      "ref": "e318",
+      "role": "StaticText",
+      "name": "This ad has multiple versions",
+      "depth": 27,
+      "nodeId": 9964
+    },
+    {
+      "ref": "e319",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9965
+    },
+    {
+      "ref": "e320",
+      "role": "strong",
+      "name": "",
+      "depth": 26,
+      "nodeId": 8113
+    },
+    {
+      "ref": "e321",
+      "role": "StaticText",
+      "name": " use this creative and text",
+      "depth": 26,
+      "nodeId": 9967
+    },
+    {
+      "ref": "e322",
+      "role": "image",
+      "name": "Zapier",
+      "depth": 29,
+      "nodeId": 222
+    },
+    {
+      "ref": "e323",
+      "role": "link",
+      "name": "Zapier",
+      "depth": 31,
+      "nodeId": 8138
+    },
+    {
+      "ref": "e324",
+      "role": "button",
+      "name": "Stop worrying about your to-do list. Automate it with Zapier.",
+      "depth": 29,
+      "nodeId": 8152
+    },
+    {
+      "ref": "e325",
+      "role": "button",
+      "name": "",
+      "depth": 33,
+      "nodeId": 8298
+    },
+    {
+      "ref": "e326",
+      "role": "button",
+      "name": "Start automating your work today",
+      "depth": 33,
+      "nodeId": 8301
+    },
+    {
+      "ref": "e327",
+      "role": "button",
+      "name": "Try Zapier and OpenAI for free",
+      "depth": 33,
+      "nodeId": 8304
+    },
+    {
+      "ref": "e328",
+      "role": "button",
+      "name": "",
+      "depth": 33,
+      "nodeId": 8307
+    },
+    {
+      "ref": "e329",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9980
+    },
+    {
+      "ref": "e330",
+      "role": "StaticText",
+      "name": "Inactive",
+      "depth": 28,
+      "nodeId": 9981
+    },
+    {
+      "ref": "e331",
+      "role": "StaticText",
+      "name": "4 Mar 2025 - 17 Feb 2026",
+      "depth": 26,
+      "nodeId": 9983
+    },
+    {
+      "ref": "e332",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 9984
+    },
+    {
+      "ref": "e333",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9985
+    },
+    {
+      "ref": "e334",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9986
+    },
+    {
+      "ref": "e335",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9987
+    },
+    {
+      "ref": "e336",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 9988
+    },
+    {
+      "ref": "e337",
+      "role": "StaticText",
+      "name": "This ad has multiple versions",
+      "depth": 27,
+      "nodeId": 9989
+    },
+    {
+      "ref": "e338",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9990
+    },
+    {
+      "ref": "e339",
+      "role": "StaticText",
+      "name": "EU transparency",
+      "depth": 27,
+      "nodeId": 9991
+    },
+    {
+      "ref": "e340",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 9992
+    },
+    {
+      "ref": "e341",
+      "role": "image",
+      "name": "Privatily",
+      "depth": 29,
+      "nodeId": 237
+    },
+    {
+      "ref": "e342",
+      "role": "link",
+      "name": "Privatily",
+      "depth": 31,
+      "nodeId": 8402
+    },
+    {
+      "ref": "e343",
+      "role": "button",
+      "name": "Get your LLC, EIN, Stripe, Taxes and much more from just $229 including all fees \ud83d\udcbc Go for it today, get it tomorrow \ud83d\ude80",
+      "depth": 29,
+      "nodeId": 8416
+    },
+    {
+      "ref": "e344",
+      "role": "button",
+      "name": "",
+      "depth": 32,
+      "nodeId": 8425
+    },
+    {
+      "ref": "e345",
+      "role": "button",
+      "name": "Your LLC is one click away!",
+      "depth": 32,
+      "nodeId": 8428
+    },
+    {
+      "ref": "e346",
+      "role": "button",
+      "name": "",
+      "depth": 32,
+      "nodeId": 8431
+    },
+    {
+      "ref": "e347",
+      "role": "button",
+      "name": "",
+      "depth": 32,
+      "nodeId": 8434
+    },
+    {
+      "ref": "e348",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 10001
+    },
+    {
+      "ref": "e349",
+      "role": "StaticText",
+      "name": "Active",
+      "depth": 28,
+      "nodeId": 10002
+    },
+    {
+      "ref": "e350",
+      "role": "StaticText",
+      "name": "Started running on 2 Feb 2026",
+      "depth": 26,
+      "nodeId": 10004
+    },
+    {
+      "ref": "e351",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 10005
+    },
+    {
+      "ref": "e352",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 10006
+    },
+    {
+      "ref": "e353",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 10007
+    },
+    {
+      "ref": "e354",
+      "role": "image",
+      "name": "Starburst",
+      "depth": 28,
+      "nodeId": 242
+    },
+    {
+      "ref": "e355",
+      "role": "link",
+      "name": "Starburst",
+      "depth": 30,
+      "nodeId": 8500
+    },
+    {
+      "ref": "e356",
+      "role": "button",
+      "name": "#STARBURST_Partner Which @Starburst Sour Chew flavor do you wanna try the most?! \ud83c\udf53\ud83c\udf4f\ud83c\udf49\ud83d\udc99",
+      "depth": 28,
+      "nodeId": 8513
+    },
+    {
+      "ref": "e357",
+      "role": "button",
+      "name": "WWW.STARBURST.COM",
+      "depth": 32,
+      "nodeId": 8659
+    },
+    {
+      "ref": "e358",
+      "role": "button",
+      "name": "Starburst",
+      "depth": 32,
+      "nodeId": 8662
+    },
+    {
+      "ref": "e359",
+      "role": "button",
+      "name": "",
+      "depth": 32,
+      "nodeId": 8665
+    },
+    {
+      "ref": "e360",
+      "role": "button",
+      "name": "",
+      "depth": 32,
+      "nodeId": 8668
+    },
+    {
+      "ref": "e361",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 10020
+    },
+    {
+      "ref": "e362",
+      "role": "StaticText",
+      "name": "Inactive",
+      "depth": 28,
+      "nodeId": 10021
+    },
+    {
+      "ref": "e363",
+      "role": "StaticText",
+      "name": "30 Aug 2025 - 12 Jan 2026",
+      "depth": 26,
+      "nodeId": 10023
+    },
+    {
+      "ref": "e364",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 10024
+    },
+    {
+      "ref": "e365",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 10025
+    },
+    {
+      "ref": "e366",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 10026
+    },
+    {
+      "ref": "e367",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 10027
+    },
+    {
+      "ref": "e368",
+      "role": "StaticText",
+      "name": "This ad has multiple versions",
+      "depth": 27,
+      "nodeId": 10028
+    },
+    {
+      "ref": "e369",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 10029
+    },
+    {
+      "ref": "e370",
+      "role": "StaticText",
+      "name": "EU transparency",
+      "depth": 27,
+      "nodeId": 10030
+    },
+    {
+      "ref": "e371",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 10031
+    },
+    {
+      "ref": "e372",
+      "role": "image",
+      "name": "Alu210",
+      "depth": 29,
+      "nodeId": 256
+    },
+    {
+      "ref": "e373",
+      "role": "link",
+      "name": "Alu210",
+      "depth": 31,
+      "nodeId": 8757
+    },
+    {
+      "ref": "e374",
+      "role": "button",
+      "name": "D\u00e9stockage exceptionnel - Motorisation offerte",
+      "depth": 29,
+      "nodeId": 8771
+    },
+    {
+      "ref": "e375",
+      "role": "button",
+      "name": "WWW.ALU210.COM",
+      "depth": 32,
+      "nodeId": 8780
+    },
+    {
+      "ref": "e376",
+      "role": "button",
+      "name": "5/5 \u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0favis Google",
+      "depth": 32,
+      "nodeId": 8783
+    },
+    {
+      "ref": "e377",
+      "role": "button",
+      "name": "",
+      "depth": 32,
+      "nodeId": 8786
+    },
+    {
+      "ref": "e378",
+      "role": "button",
+      "name": "",
+      "depth": 32,
+      "nodeId": 8789
+    },
+    {
+      "ref": "e379",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 29,
+      "nodeId": 10041
+    },
+    {
+      "ref": "e380",
+      "role": "StaticText",
+      "name": "Active",
+      "depth": 28,
+      "nodeId": 10042
+    },
+    {
+      "ref": "e381",
+      "role": "StaticText",
+      "name": "Started running on 7 Dec 2023",
+      "depth": 26,
+      "nodeId": 10044
+    },
+    {
+      "ref": "e382",
+      "role": "StaticText",
+      "name": "Platforms",
+      "depth": 26,
+      "nodeId": 10045
+    },
+    {
+      "ref": "e383",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 10046
+    },
+    {
+      "ref": "e384",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 10047
+    },
+    {
+      "ref": "e385",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 30,
+      "nodeId": 10048
+    },
+    {
+      "ref": "e386",
+      "role": "image",
+      "name": "Qashida Apparels",
+      "depth": 29,
+      "nodeId": 8863
+    },
+    {
+      "ref": "e387",
+      "role": "link",
+      "name": "Qashida Apparels",
+      "depth": 31,
+      "nodeId": 8866
+    },
+    {
+      "ref": "e388",
+      "role": "button",
+      "name": "Buy Cotton Stripe Pant from Qashida at Just Rs 649 & Get Free & Fast Shipping at Your Doorstep. COD Available.",
+      "depth": 29,
+      "nodeId": 8880
+    },
+    {
+      "ref": "e389",
+      "role": "StaticText",
+      "name": "See more",
+      "depth": 19,
+      "nodeId": 10085
+    },
+    {
+      "ref": "e390",
+      "role": "listitem",
+      "name": "",
+      "depth": 20,
+      "nodeId": 9125
+    },
+    {
+      "ref": "e391",
+      "role": "listitem",
+      "name": "",
+      "depth": 20,
+      "nodeId": 9128
+    },
+    {
+      "ref": "e392",
+      "role": "listitem",
+      "name": "",
+      "depth": 20,
+      "nodeId": 9131
+    },
+    {
+      "ref": "e393",
+      "role": "listitem",
+      "name": "",
+      "depth": 20,
+      "nodeId": 9134
+    },
+    {
+      "ref": "e394",
+      "role": "listitem",
+      "name": "",
+      "depth": 20,
+      "nodeId": 9137
+    },
+    {
+      "ref": "e395",
+      "role": "heading",
+      "name": "Meta \u00a9 2026 | English (UK)",
+      "depth": 20,
+      "nodeId": 9141
+    },
+    {
+      "ref": "e396",
+      "role": "StaticText",
+      "name": "Ad Library",
+      "depth": 19,
+      "nodeId": 9242
+    },
+    {
+      "ref": "e397",
+      "role": "menuitem",
+      "name": "Ad Library report",
+      "depth": 18,
+      "nodeId": 523
+    },
+    {
+      "ref": "e398",
+      "role": "menuitem",
+      "name": "Ad Library API",
+      "depth": 18,
+      "nodeId": 527
+    },
+    {
+      "ref": "e399",
+      "role": "menuitem",
+      "name": "Branded content",
+      "depth": 18,
+      "nodeId": 531
+    },
+    {
+      "ref": "e400",
+      "role": "menuitem",
+      "name": "Open navigation panel",
+      "depth": 18,
+      "nodeId": 535
+    },
+    {
+      "ref": "e401",
+      "role": "LabelText",
+      "name": "",
+      "depth": 30,
+      "nodeId": 5186
+    },
+    {
+      "ref": "e402",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 35,
+      "nodeId": 9508
+    },
+    {
+      "ref": "e403",
+      "role": "searchbox",
+      "name": "Search by keyword or advertiser",
+      "depth": 34,
+      "value": "Stripe",
+      "nodeId": 23
+    },
+    {
+      "ref": "e404",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 33,
+      "nodeId": 9510
+    },
+    {
+      "ref": "e405",
+      "role": "button",
+      "name": "Clear",
+      "depth": 33,
+      "nodeId": 5208
+    },
+    {
+      "ref": "e406",
+      "role": "StaticText",
+      "name": "keyword search.",
+      "depth": 25,
+      "nodeId": 9525
+    },
+    {
+      "ref": "e407",
+      "role": "StaticText",
+      "name": "2 ads",
+      "depth": 27,
+      "nodeId": 9540
+    },
+    {
+      "ref": "e408",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 5379
+    },
+    {
+      "ref": "e409",
+      "role": "StaticText",
+      "name": "See summary details",
+      "depth": 26,
+      "nodeId": 9544
+    },
+    {
+      "ref": "e410",
+      "role": "StaticText",
+      "name": "Square",
+      "depth": 32,
+      "nodeId": 9545
+    },
+    {
+      "ref": "e411",
+      "role": "button",
+      "name": "Learn More",
+      "depth": 31,
+      "nodeId": 5438
+    },
+    {
+      "ref": "e412",
+      "role": "StaticText",
+      "name": "3 ads",
+      "depth": 27,
+      "nodeId": 9562
+    },
+    {
+      "ref": "e413",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 5506
+    },
+    {
+      "ref": "e414",
+      "role": "StaticText",
+      "name": "See summary details",
+      "depth": 26,
+      "nodeId": 9566
+    },
+    {
+      "ref": "e415",
+      "role": "StaticText",
+      "name": "Frank & Eileen",
+      "depth": 32,
+      "nodeId": 9567
+    },
+    {
+      "ref": "e416",
+      "role": "button",
+      "name": "Shop Now",
+      "depth": 31,
+      "nodeId": 5564
+    },
+    {
+      "ref": "e417",
+      "role": "StaticText",
+      "name": "20 ads",
+      "depth": 27,
+      "nodeId": 9581
+    },
+    {
+      "ref": "e418",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 5608
+    },
+    {
+      "ref": "e419",
+      "role": "StaticText",
+      "name": "See summary details",
+      "depth": 26,
+      "nodeId": 9585
+    },
+    {
+      "ref": "e420",
+      "role": "StaticText",
+      "name": "Walmart",
+      "depth": 31,
+      "nodeId": 9586
+    },
+    {
+      "ref": "e421",
+      "role": "StaticText",
+      "name": "Sorry, we're having trouble with playing this video.",
+      "depth": 35,
+      "nodeId": 9592
+    },
+    {
+      "ref": "e422",
+      "role": "link",
+      "name": "Learn more about video playback issues",
+      "depth": 35,
+      "nodeId": 5660
+    },
+    {
+      "ref": "e423",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 5716
+    },
+    {
+      "ref": "e424",
+      "role": "StaticText",
+      "name": "See ad details",
+      "depth": 26,
+      "nodeId": 9607
+    },
+    {
+      "ref": "e425",
+      "role": "StaticText",
+      "name": "Privatily",
+      "depth": 31,
+      "nodeId": 9608
+    },
+    {
+      "ref": "e426",
+      "role": "button",
+      "name": "Learn more",
+      "depth": 31,
+      "nodeId": 5911
+    },
+    {
+      "ref": "e427",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 5945
+    },
+    {
+      "ref": "e428",
+      "role": "StaticText",
+      "name": "See ad details",
+      "depth": 26,
+      "nodeId": 9626
+    },
+    {
+      "ref": "e429",
+      "role": "StaticText",
+      "name": "chargeblastbr",
+      "depth": 32,
+      "nodeId": 9627
+    },
+    {
+      "ref": "e430",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 6115
+    },
+    {
+      "ref": "e431",
+      "role": "StaticText",
+      "name": "See ad details",
+      "depth": 26,
+      "nodeId": 9653
+    },
+    {
+      "ref": "e432",
+      "role": "StaticText",
+      "name": "Sabyasachi",
+      "depth": 32,
+      "nodeId": 9654
+    },
+    {
+      "ref": "e433",
+      "role": "StaticText",
+      "name": "2 ads",
+      "depth": 27,
+      "nodeId": 9708
+    },
+    {
+      "ref": "e434",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 6533
+    },
+    {
+      "ref": "e435",
+      "role": "StaticText",
+      "name": "See summary details",
+      "depth": 26,
+      "nodeId": 9712
+    },
+    {
+      "ref": "e436",
+      "role": "StaticText",
+      "name": "POCO",
+      "depth": 31,
+      "nodeId": 9713
+    },
+    {
+      "ref": "e437",
+      "role": "StaticText",
+      "name": "Sorry, we're having trouble with playing this video.",
+      "depth": 35,
+      "nodeId": 9716
+    },
+    {
+      "ref": "e438",
+      "role": "link",
+      "name": "Learn more about video playback issues",
+      "depth": 35,
+      "nodeId": 6582
+    },
+    {
+      "ref": "e439",
+      "role": "StaticText",
+      "name": "16 ads",
+      "depth": 27,
+      "nodeId": 9728
+    },
+    {
+      "ref": "e440",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 6639
+    },
+    {
+      "ref": "e441",
+      "role": "StaticText",
+      "name": "See summary details",
+      "depth": 26,
+      "nodeId": 9732
+    },
+    {
+      "ref": "e442",
+      "role": "StaticText",
+      "name": "Firstbase",
+      "depth": 31,
+      "nodeId": 9733
+    },
+    {
+      "ref": "e443",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 6721
+    },
+    {
+      "ref": "e444",
+      "role": "StaticText",
+      "name": "See ad details",
+      "depth": 26,
+      "nodeId": 9746
+    },
+    {
+      "ref": "e445",
+      "role": "StaticText",
+      "name": "Square",
+      "depth": 31,
+      "nodeId": 9747
+    },
+    {
+      "ref": "e446",
+      "role": "button",
+      "name": "Learn more",
+      "depth": 30,
+      "nodeId": 6778
+    },
+    {
+      "ref": "e447",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 6834
+    },
+    {
+      "ref": "e448",
+      "role": "StaticText",
+      "name": "See ad details",
+      "depth": 26,
+      "nodeId": 9767
+    },
+    {
+      "ref": "e449",
+      "role": "StaticText",
+      "name": "Amazon Kindle",
+      "depth": 32,
+      "nodeId": 9768
+    },
+    {
+      "ref": "e450",
+      "role": "button",
+      "name": "Learn More",
+      "depth": 32,
+      "nodeId": 7030
+    },
+    {
+      "ref": "e451",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 7098
+    },
+    {
+      "ref": "e452",
+      "role": "StaticText",
+      "name": "See ad details",
+      "depth": 26,
+      "nodeId": 9791
+    },
+    {
+      "ref": "e453",
+      "role": "StaticText",
+      "name": "Privatily",
+      "depth": 32,
+      "nodeId": 9792
+    },
+    {
+      "ref": "e454",
+      "role": "button",
+      "name": "Apply Now",
+      "depth": 31,
+      "nodeId": 7169
+    },
+    {
+      "ref": "e455",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 7229
+    },
+    {
+      "ref": "e456",
+      "role": "StaticText",
+      "name": "See ad details",
+      "depth": 26,
+      "nodeId": 9821
+    },
+    {
+      "ref": "e457",
+      "role": "StaticText",
+      "name": "Privatily",
+      "depth": 31,
+      "nodeId": 9822
+    },
+    {
+      "ref": "e458",
+      "role": "button",
+      "name": "Apply now",
+      "depth": 30,
+      "nodeId": 7286
+    },
+    {
+      "ref": "e459",
+      "role": "StaticText",
+      "name": "6 ads",
+      "depth": 27,
+      "nodeId": 9838
+    },
+    {
+      "ref": "e460",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 7341
+    },
+    {
+      "ref": "e461",
+      "role": "StaticText",
+      "name": "See summary details",
+      "depth": 26,
+      "nodeId": 9842
+    },
+    {
+      "ref": "e462",
+      "role": "StaticText",
+      "name": "Compaytence",
+      "depth": 31,
+      "nodeId": 9843
+    },
+    {
+      "ref": "e463",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 7564
+    },
+    {
+      "ref": "e464",
+      "role": "StaticText",
+      "name": "See ad details",
+      "depth": 26,
+      "nodeId": 9863
+    },
+    {
+      "ref": "e465",
+      "role": "StaticText",
+      "name": "Firstbase",
+      "depth": 31,
+      "nodeId": 9864
+    },
+    {
+      "ref": "e466",
+      "role": "button",
+      "name": "Learn more",
+      "depth": 30,
+      "nodeId": 7621
+    },
+    {
+      "ref": "e467",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 7667
+    },
+    {
+      "ref": "e468",
+      "role": "StaticText",
+      "name": "See ad details",
+      "depth": 26,
+      "nodeId": 9880
+    },
+    {
+      "ref": "e469",
+      "role": "StaticText",
+      "name": "WeSneaker",
+      "depth": 32,
+      "nodeId": 9881
+    },
+    {
+      "ref": "e470",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 7874
+    },
+    {
+      "ref": "e471",
+      "role": "StaticText",
+      "name": "See ad details",
+      "depth": 26,
+      "nodeId": 9931
+    },
+    {
+      "ref": "e472",
+      "role": "StaticText",
+      "name": "NET Cancer Day",
+      "depth": 31,
+      "nodeId": 9932
+    },
+    {
+      "ref": "e473",
+      "role": "button",
+      "name": "Learn more",
+      "depth": 30,
+      "nodeId": 7931
+    },
+    {
+      "ref": "e474",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 7979
+    },
+    {
+      "ref": "e475",
+      "role": "StaticText",
+      "name": "See ad details",
+      "depth": 26,
+      "nodeId": 9950
+    },
+    {
+      "ref": "e476",
+      "role": "StaticText",
+      "name": "MultiOpticas",
+      "depth": 32,
+      "nodeId": 9951
+    },
+    {
+      "ref": "e477",
+      "role": "StaticText",
+      "name": "2 ads",
+      "depth": 27,
+      "nodeId": 9966
+    },
+    {
+      "ref": "e478",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 8115
+    },
+    {
+      "ref": "e479",
+      "role": "StaticText",
+      "name": "See summary details",
+      "depth": 26,
+      "nodeId": 9970
+    },
+    {
+      "ref": "e480",
+      "role": "StaticText",
+      "name": "Zapier",
+      "depth": 32,
+      "nodeId": 9971
+    },
+    {
+      "ref": "e481",
+      "role": "button",
+      "name": "Sign Up",
+      "depth": 32,
+      "nodeId": 8311
+    },
+    {
+      "ref": "e482",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 8379
+    },
+    {
+      "ref": "e483",
+      "role": "StaticText",
+      "name": "See ad details",
+      "depth": 26,
+      "nodeId": 9995
+    },
+    {
+      "ref": "e484",
+      "role": "StaticText",
+      "name": "Privatily",
+      "depth": 32,
+      "nodeId": 9996
+    },
+    {
+      "ref": "e485",
+      "role": "button",
+      "name": "Apply Now",
+      "depth": 31,
+      "nodeId": 8438
+    },
+    {
+      "ref": "e486",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 8478
+    },
+    {
+      "ref": "e487",
+      "role": "StaticText",
+      "name": "See ad details",
+      "depth": 26,
+      "nodeId": 10010
+    },
+    {
+      "ref": "e488",
+      "role": "StaticText",
+      "name": "Starburst",
+      "depth": 31,
+      "nodeId": 10011
+    },
+    {
+      "ref": "e489",
+      "role": "button",
+      "name": "Shop now",
+      "depth": 31,
+      "nodeId": 8672
+    },
+    {
+      "ref": "e490",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 8734
+    },
+    {
+      "ref": "e491",
+      "role": "StaticText",
+      "name": "See ad details",
+      "depth": 26,
+      "nodeId": 10034
+    },
+    {
+      "ref": "e492",
+      "role": "StaticText",
+      "name": "Alu210",
+      "depth": 32,
+      "nodeId": 10035
+    },
+    {
+      "ref": "e493",
+      "role": "button",
+      "name": "Get Quote",
+      "depth": 31,
+      "disabled": true,
+      "nodeId": 8793
+    },
+    {
+      "ref": "e494",
+      "role": "button",
+      "name": "Open Drop-down \u200b",
+      "depth": 24,
+      "nodeId": 8842
+    },
+    {
+      "ref": "e495",
+      "role": "StaticText",
+      "name": "See ad details",
+      "depth": 26,
+      "nodeId": 10051
+    },
+    {
+      "ref": "e496",
+      "role": "StaticText",
+      "name": "Qashida Apparels",
+      "depth": 32,
+      "nodeId": 10052
+    },
+    {
+      "ref": "e497",
+      "role": "StaticText",
+      "name": "System status",
+      "depth": 24,
+      "nodeId": 10086
+    },
+    {
+      "ref": "e498",
+      "role": "heading",
+      "name": "Ad Library API",
+      "depth": 21,
+      "nodeId": 9126
+    },
+    {
+      "ref": "e499",
+      "role": "heading",
+      "name": "About ads and data use",
+      "depth": 21,
+      "nodeId": 9129
+    },
+    {
+      "ref": "e500",
+      "role": "heading",
+      "name": "Privacy",
+      "depth": 21,
+      "nodeId": 9132
+    },
+    {
+      "ref": "e501",
+      "role": "heading",
+      "name": "Terms",
+      "depth": 21,
+      "nodeId": 9135
+    },
+    {
+      "ref": "e502",
+      "role": "heading",
+      "name": "Cookies",
+      "depth": 21,
+      "nodeId": 9138
+    },
+    {
+      "ref": "e503",
+      "role": "StaticText",
+      "name": "Meta \u00a9 2026",
+      "depth": 21,
+      "nodeId": 10092
+    },
+    {
+      "ref": "e504",
+      "role": "StaticText",
+      "name": " ",
+      "depth": 21,
+      "nodeId": 10093
+    },
+    {
+      "ref": "e505",
+      "role": "StaticText",
+      "name": "|",
+      "depth": 21,
+      "nodeId": 10094
+    },
+    {
+      "ref": "e506",
+      "role": "StaticText",
+      "name": " ",
+      "depth": 21,
+      "nodeId": 10095
+    },
+    {
+      "ref": "e507",
+      "role": "link",
+      "name": "English (UK)",
+      "depth": 21,
+      "nodeId": 9142
+    },
+    {
+      "ref": "e508",
+      "role": "StaticText",
+      "name": "Ad Library report",
+      "depth": 20,
+      "nodeId": 9243
+    },
+    {
+      "ref": "e509",
+      "role": "StaticText",
+      "name": "Ad Library API",
+      "depth": 20,
+      "nodeId": 9244
+    },
+    {
+      "ref": "e510",
+      "role": "StaticText",
+      "name": "Branded content",
+      "depth": 20,
+      "nodeId": 9245
+    },
+    {
+      "ref": "e511",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 21,
+      "nodeId": 9246
+    },
+    {
+      "ref": "e512",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 26,
+      "nodeId": 9248
+    },
+    {
+      "ref": "e513",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 9500
+    },
+    {
+      "ref": "e514",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 26,
+      "nodeId": 9503
+    },
+    {
+      "ref": "e515",
+      "role": "StaticText",
+      "name": "Search by keyword or advertiser",
+      "depth": 31,
+      "nodeId": 9507
+    },
+    {
+      "ref": "e516",
+      "role": "StaticText",
+      "name": "Filters",
+      "depth": 30,
+      "nodeId": 9526
+    },
+    {
+      "ref": "e517",
+      "role": "LabelText",
+      "name": "",
+      "depth": 31,
+      "nodeId": 5307
+    },
+    {
+      "ref": "e518",
+      "role": "combobox",
+      "name": "Sort",
+      "depth": 31,
+      "value": "\u200b Sort by",
+      "nodeId": 5314
+    },
+    {
+      "ref": "e519",
+      "role": "StaticText",
+      "name": "Library ID: 2859389427572934",
+      "depth": 27,
+      "nodeId": 9532
+    },
+    {
+      "ref": "e520",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 9543
+    },
+    {
+      "ref": "e521",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 5409
+    },
+    {
+      "ref": "e522",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 5411
+    },
+    {
+      "ref": "e523",
+      "role": "StaticText",
+      "name": "Square makes it easy to grow and connect with customers, no matter how you sell \u2014 in store, online, or on the go.",
+      "depth": 32,
+      "nodeId": 9547
+    },
+    {
+      "ref": "e524",
+      "role": "StaticText",
+      "name": "Why sellers choose Square.",
+      "depth": 34,
+      "nodeId": 9548
+    },
+    {
+      "ref": "e525",
+      "role": "StaticText",
+      "name": "Library ID: 1514552093259447",
+      "depth": 27,
+      "nodeId": 9552
+    },
+    {
+      "ref": "e526",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 9565
+    },
+    {
+      "ref": "e527",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 5535
+    },
+    {
+      "ref": "e528",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 5537
+    },
+    {
+      "ref": "e529",
+      "role": "StaticText",
+      "name": "Meet Bella, the ultra-soft, high-waisted jogger designed for all-day comfort and effortless style.",
+      "depth": 32,
+      "nodeId": 9569
+    },
+    {
+      "ref": "e530",
+      "role": "StaticText",
+      "name": "HTTPS://WWW.FRANKANDEILEEN.COM",
+      "depth": 34,
+      "nodeId": 9570
+    },
+    {
+      "ref": "e531",
+      "role": "StaticText",
+      "name": "NEW COLORS",
+      "depth": 34,
+      "nodeId": 9571
+    },
+    {
+      "ref": "e532",
+      "role": "StaticText",
+      "name": "Library ID: 268845908305362",
+      "depth": 27,
+      "nodeId": 9575
+    },
+    {
+      "ref": "e533",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 9584
+    },
+    {
+      "ref": "e534",
+      "role": "strong",
+      "name": "",
+      "depth": 33,
+      "nodeId": 5637
+    },
+    {
+      "ref": "e535",
+      "role": "StaticText",
+      "name": " \u2022 ",
+      "depth": 33,
+      "nodeId": 9588
+    },
+    {
+      "ref": "e536",
+      "role": "StaticText",
+      "name": "Paid for by ",
+      "depth": 33,
+      "nodeId": 9589
+    },
+    {
+      "ref": "e537",
+      "role": "strong",
+      "name": "",
+      "depth": 33,
+      "nodeId": 5640
+    },
+    {
+      "ref": "e538",
+      "role": "strong",
+      "name": "",
+      "depth": 33,
+      "nodeId": 5642
+    },
+    {
+      "ref": "e539",
+      "role": "StaticText",
+      "name": "Shop LIVE with The Pioneer Woman - Ree Drummond on May 27!",
+      "depth": 31,
+      "nodeId": 9591
+    },
+    {
+      "ref": "e540",
+      "role": "StaticText",
+      "name": "Learn more",
+      "depth": 36,
+      "nodeId": 9593
+    },
+    {
+      "ref": "e541",
+      "role": "StaticText",
+      "name": "Library ID: 1345001746847947",
+      "depth": 27,
+      "nodeId": 9596
+    },
+    {
+      "ref": "e542",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 9606
+    },
+    {
+      "ref": "e543",
+      "role": "strong",
+      "name": "",
+      "depth": 33,
+      "nodeId": 5745
+    },
+    {
+      "ref": "e544",
+      "role": "strong",
+      "name": "",
+      "depth": 33,
+      "nodeId": 5747
+    },
+    {
+      "ref": "e545",
+      "role": "StaticText",
+      "name": "\ud83d\udcb3 Get your US Stripe with Privatily!",
+      "depth": 31,
+      "nodeId": 9610
+    },
+    {
+      "ref": "e546",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 31,
+      "nodeId": 5755
+    },
+    {
+      "ref": "e547",
+      "role": "StaticText",
+      "name": "US Stripe & company creation services, helping your business thrive globally. \ud83c\udf0d\ud83d\ude80",
+      "depth": 31,
+      "nodeId": 9611
+    },
+    {
+      "ref": "e548",
+      "role": "StaticText",
+      "name": "PRIVATILY.COM",
+      "depth": 34,
+      "nodeId": 9615
+    },
+    {
+      "ref": "e549",
+      "role": "StaticText",
+      "name": "\ud83c\udfe2 Unlock Global Opportunities",
+      "depth": 34,
+      "nodeId": 9616
+    },
+    {
+      "ref": "e550",
+      "role": "StaticText",
+      "name": "Library ID: 1374996177126084",
+      "depth": 27,
+      "nodeId": 9620
+    },
+    {
+      "ref": "e551",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 9625
+    },
+    {
+      "ref": "e552",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 5975
+    },
+    {
+      "ref": "e553",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 5977
+    },
+    {
+      "ref": "e554",
+      "role": "button",
+      "name": "Next items",
+      "depth": 29,
+      "nodeId": 6074
+    },
+    {
+      "ref": "e555",
+      "role": "StaticText",
+      "name": "Library ID: 2094831800926038",
+      "depth": 27,
+      "nodeId": 9645
+    },
+    {
+      "ref": "e556",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 9652
+    },
+    {
+      "ref": "e557",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 6145
+    },
+    {
+      "ref": "e558",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 6147
+    },
+    {
+      "ref": "e559",
+      "role": "button",
+      "name": "Next items",
+      "depth": 29,
+      "nodeId": 6497
+    },
+    {
+      "ref": "e560",
+      "role": "StaticText",
+      "name": "Library ID: 2196851884460313",
+      "depth": 27,
+      "nodeId": 9704
+    },
+    {
+      "ref": "e561",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 9711
+    },
+    {
+      "ref": "e562",
+      "role": "strong",
+      "name": "",
+      "depth": 33,
+      "nodeId": 6562
+    },
+    {
+      "ref": "e563",
+      "role": "strong",
+      "name": "",
+      "depth": 33,
+      "nodeId": 6564
+    },
+    {
+      "ref": "e564",
+      "role": "StaticText",
+      "name": "Join the POCO X8 Pro Series Global Launch Event now! #SpeedToTheMax",
+      "depth": 31,
+      "nodeId": 9715
+    },
+    {
+      "ref": "e565",
+      "role": "StaticText",
+      "name": "Learn more",
+      "depth": 36,
+      "nodeId": 9717
+    },
+    {
+      "ref": "e566",
+      "role": "StaticText",
+      "name": "Library ID: 1566167384372294",
+      "depth": 27,
+      "nodeId": 9720
+    },
+    {
+      "ref": "e567",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 9731
+    },
+    {
+      "ref": "e568",
+      "role": "strong",
+      "name": "",
+      "depth": 33,
+      "nodeId": 6668
+    },
+    {
+      "ref": "e569",
+      "role": "strong",
+      "name": "",
+      "depth": 33,
+      "nodeId": 6670
+    },
+    {
+      "ref": "e570",
+      "role": "StaticText",
+      "name": "Incorporate today \u2014 get Stripe and US banking. Firstbase handles your entire back office. Trusted by 50K+ founders globally.",
+      "depth": 31,
+      "nodeId": 9735
+    },
+    {
+      "ref": "e571",
+      "role": "StaticText",
+      "name": "Library ID: 3234168900074035",
+      "depth": 27,
+      "nodeId": 9738
+    },
+    {
+      "ref": "e572",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 9745
+    },
+    {
+      "ref": "e573",
+      "role": "strong",
+      "name": "",
+      "depth": 33,
+      "nodeId": 6750
+    },
+    {
+      "ref": "e574",
+      "role": "strong",
+      "name": "",
+      "depth": 33,
+      "nodeId": 6752
+    },
+    {
+      "ref": "e575",
+      "role": "StaticText",
+      "name": "Square brings payments, hardware, and cloud-based Point of Sale software together into one seamless set of business tools.",
+      "depth": 31,
+      "nodeId": 9749
+    },
+    {
+      "ref": "e576",
+      "role": "StaticText",
+      "name": "SQUAREUP.COM",
+      "depth": 33,
+      "nodeId": 9750
+    },
+    {
+      "ref": "e577",
+      "role": "StaticText",
+      "name": "Why sellers choose Square.",
+      "depth": 33,
+      "nodeId": 9751
+    },
+    {
+      "ref": "e578",
+      "role": "StaticText",
+      "name": "Square provides every business owner with the right solution to take credit card payments in person, online or both. Square also goes beyond, offering flexible business solutions that include hardware, payroll, marketing, an online store builder, appointments, invoices, inventory management, and ban...",
+      "depth": 33,
+      "nodeId": 9752
+    },
+    {
+      "ref": "e579",
+      "role": "StaticText",
+      "name": "Library ID: 1782202345746316",
+      "depth": 27,
+      "nodeId": 9756
+    },
+    {
+      "ref": "e580",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 9766
+    },
+    {
+      "ref": "e581",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 6864
+    },
+    {
+      "ref": "e582",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 6866
+    },
+    {
+      "ref": "e583",
+      "role": "StaticText",
+      "name": "Kindle Scribe | Ein Kindle, und gleichzeitig noch ein Notizbuch.",
+      "depth": 32,
+      "nodeId": 9770
+    },
+    {
+      "ref": "e584",
+      "role": "StaticText",
+      "name": "Kindle Scribe",
+      "depth": 35,
+      "nodeId": 9774
+    },
+    {
+      "ref": "e585",
+      "role": "StaticText",
+      "name": "Library ID: 1206986141039714",
+      "depth": 27,
+      "nodeId": 9778
+    },
+    {
+      "ref": "e586",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 9790
+    },
+    {
+      "ref": "e587",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 7128
+    },
+    {
+      "ref": "e588",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 7130
+    },
+    {
+      "ref": "e589",
+      "role": "StaticText",
+      "name": "Start Your Business in 1 Click",
+      "depth": 34,
+      "nodeId": 9806
+    },
+    {
+      "ref": "e590",
+      "role": "StaticText",
+      "name": "Library ID: 504918835729293",
+      "depth": 27,
+      "nodeId": 9810
+    },
+    {
+      "ref": "e591",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 9820
+    },
+    {
+      "ref": "e592",
+      "role": "strong",
+      "name": "",
+      "depth": 33,
+      "nodeId": 7258
+    },
+    {
+      "ref": "e593",
+      "role": "strong",
+      "name": "",
+      "depth": 33,
+      "nodeId": 7260
+    },
+    {
+      "ref": "e594",
+      "role": "StaticText",
+      "name": "Get your LLC, EIN, Stripe, Taxes and much more from just $229 including all fees \ud83d\udcbc  Go for it today, get it tomorrow \ud83d\ude80",
+      "depth": 31,
+      "nodeId": 9824
+    },
+    {
+      "ref": "e595",
+      "role": "StaticText",
+      "name": "PRIVATILY.COM",
+      "depth": 33,
+      "nodeId": 9825
+    },
+    {
+      "ref": "e596",
+      "role": "StaticText",
+      "name": "Your LLC is one click away!",
+      "depth": 33,
+      "nodeId": 9826
+    },
+    {
+      "ref": "e597",
+      "role": "StaticText",
+      "name": "Form your company from anywhereJoin the thousands of entrepreneurs using our platform to incorporate their companies and unlock premium payment & banking options. 2300 Clients 2800 Companies formed 150 Countries served 6 Years of experienceWhy Privatily?We know how to take the complexity out of form...",
+      "depth": 33,
+      "nodeId": 9827
+    },
+    {
+      "ref": "e598",
+      "role": "StaticText",
+      "name": "Library ID: 1355656802195843",
+      "depth": 27,
+      "nodeId": 9831
+    },
+    {
+      "ref": "e599",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 9841
+    },
+    {
+      "ref": "e600",
+      "role": "strong",
+      "name": "",
+      "depth": 33,
+      "nodeId": 7370
+    },
+    {
+      "ref": "e601",
+      "role": "strong",
+      "name": "",
+      "depth": 33,
+      "nodeId": 7372
+    },
+    {
+      "ref": "e602",
+      "role": "StaticText",
+      "name": "Library ID: 1467756524381403",
+      "depth": 27,
+      "nodeId": 9855
+    },
+    {
+      "ref": "e603",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 9862
+    },
+    {
+      "ref": "e604",
+      "role": "strong",
+      "name": "",
+      "depth": 33,
+      "nodeId": 7593
+    },
+    {
+      "ref": "e605",
+      "role": "strong",
+      "name": "",
+      "depth": 33,
+      "nodeId": 7595
+    },
+    {
+      "ref": "e606",
+      "role": "StaticText",
+      "name": "Incorporate today \u2014 get Stripe and US banking. Firstbase handles your entire back office. Trusted by 50K+ founders globally.",
+      "depth": 31,
+      "nodeId": 9866
+    },
+    {
+      "ref": "e607",
+      "role": "StaticText",
+      "name": "FIRSTBASE.IO",
+      "depth": 33,
+      "nodeId": 9867
+    },
+    {
+      "ref": "e608",
+      "role": "StaticText",
+      "name": "Firstbase",
+      "depth": 33,
+      "nodeId": 9868
+    },
+    {
+      "ref": "e609",
+      "role": "StaticText",
+      "name": "Library ID: 252243519744370",
+      "depth": 27,
+      "nodeId": 9872
+    },
+    {
+      "ref": "e610",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 9879
+    },
+    {
+      "ref": "e611",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 7697
+    },
+    {
+      "ref": "e612",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 7699
+    },
+    {
+      "ref": "e613",
+      "role": "button",
+      "name": "Next items",
+      "depth": 29,
+      "nodeId": 7809
+    },
+    {
+      "ref": "e614",
+      "role": "StaticText",
+      "name": "Library ID: 1146393923635491",
+      "depth": 27,
+      "nodeId": 9919
+    },
+    {
+      "ref": "e615",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 9930
+    },
+    {
+      "ref": "e616",
+      "role": "strong",
+      "name": "",
+      "depth": 33,
+      "nodeId": 7903
+    },
+    {
+      "ref": "e617",
+      "role": "strong",
+      "name": "",
+      "depth": 33,
+      "nodeId": 7905
+    },
+    {
+      "ref": "e618",
+      "role": "StaticText",
+      "name": "NET Cancer Day on November 10th  is about uniting the voices of the global NET community to raise awareness of neuroendocrine cancer. Listen to the stories of NET patients to find out that early diagnosis is crucial. Join us and share NET information to help raise awareness.",
+      "depth": 31,
+      "nodeId": 9934
+    },
+    {
+      "ref": "e619",
+      "role": "StaticText",
+      "name": "INCALLIANCE.ORG",
+      "depth": 33,
+      "nodeId": 9935
+    },
+    {
+      "ref": "e620",
+      "role": "StaticText",
+      "name": "Listen to the NET patients. Early diagnosis saves lives.",
+      "depth": 33,
+      "nodeId": 9936
+    },
+    {
+      "ref": "e621",
+      "role": "StaticText",
+      "name": "NET Cancer Day \u00a0November 10 2025 Easily missed.Take a closer look at neuroendocrine cancer #LetsTalkAboutNETs \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 #NETCancerDay Patient & Healthcare Professional Stories NET Cancer Day is about raising awareness of neuroendocrine tumours (NETs) around the world. This year we have conti...",
+      "depth": 33,
+      "nodeId": 9937
+    },
+    {
+      "ref": "e622",
+      "role": "StaticText",
+      "name": "Library ID: 1547637689625850",
+      "depth": 27,
+      "nodeId": 9941
+    },
+    {
+      "ref": "e623",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 9949
+    },
+    {
+      "ref": "e624",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 8009
+    },
+    {
+      "ref": "e625",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 8011
+    },
+    {
+      "ref": "e626",
+      "role": "StaticText",
+      "name": "Inspirada nos desportos universit\u00e1rios da Ivy League, os \u00d3culos   de Sol Rugby Stripe da Polo combinam tradi\u00e7\u00e3o e movimento. Visite a MultiOpticas e descubra a cole\u00e7\u00e7\u00e3o.\ud83d\udc99",
+      "depth": 32,
+      "nodeId": 9953
+    },
+    {
+      "ref": "e627",
+      "role": "StaticText",
+      "name": "Library ID: 1340736147105501",
+      "depth": 27,
+      "nodeId": 9959
+    },
+    {
+      "ref": "e628",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 9969
+    },
+    {
+      "ref": "e629",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 8145
+    },
+    {
+      "ref": "e630",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 8147
+    },
+    {
+      "ref": "e631",
+      "role": "StaticText",
+      "name": "Stop worrying about your to-do list. Automate it with Zapier.",
+      "depth": 32,
+      "nodeId": 9973
+    },
+    {
+      "ref": "e632",
+      "role": "StaticText",
+      "name": "Start automating your work today",
+      "depth": 35,
+      "nodeId": 9977
+    },
+    {
+      "ref": "e633",
+      "role": "StaticText",
+      "name": "Try Zapier and OpenAI for free",
+      "depth": 35,
+      "nodeId": 9978
+    },
+    {
+      "ref": "e634",
+      "role": "StaticText",
+      "name": "Library ID: 1066542831947173",
+      "depth": 27,
+      "nodeId": 9982
+    },
+    {
+      "ref": "e635",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 9994
+    },
+    {
+      "ref": "e636",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 8409
+    },
+    {
+      "ref": "e637",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 8411
+    },
+    {
+      "ref": "e638",
+      "role": "StaticText",
+      "name": "Get your LLC, EIN, Stripe, Taxes and much more from just $229 including all fees \ud83d\udcbc  Go for it today, get it tomorrow \ud83d\ude80",
+      "depth": 32,
+      "nodeId": 9998
+    },
+    {
+      "ref": "e639",
+      "role": "StaticText",
+      "name": "Your LLC is one click away!",
+      "depth": 34,
+      "nodeId": 9999
+    },
+    {
+      "ref": "e640",
+      "role": "StaticText",
+      "name": "Library ID: 1455888626190982",
+      "depth": 27,
+      "nodeId": 10003
+    },
+    {
+      "ref": "e641",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 10009
+    },
+    {
+      "ref": "e642",
+      "role": "strong",
+      "name": "",
+      "depth": 33,
+      "nodeId": 8507
+    },
+    {
+      "ref": "e643",
+      "role": "strong",
+      "name": "",
+      "depth": 33,
+      "nodeId": 8509
+    },
+    {
+      "ref": "e644",
+      "role": "StaticText",
+      "name": "#STARBURST_Partner Which @Starburst Sour Chew flavor do you wanna try the most?! \ud83c\udf53\ud83c\udf4f\ud83c\udf49\ud83d\udc99",
+      "depth": 31,
+      "nodeId": 10013
+    },
+    {
+      "ref": "e645",
+      "role": "StaticText",
+      "name": "WWW.STARBURST.COM",
+      "depth": 34,
+      "nodeId": 10017
+    },
+    {
+      "ref": "e646",
+      "role": "StaticText",
+      "name": "Starburst",
+      "depth": 34,
+      "nodeId": 10018
+    },
+    {
+      "ref": "e647",
+      "role": "StaticText",
+      "name": "Library ID: 4133516130261500",
+      "depth": 27,
+      "nodeId": 10022
+    },
+    {
+      "ref": "e648",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 10033
+    },
+    {
+      "ref": "e649",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 8764
+    },
+    {
+      "ref": "e650",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 8766
+    },
+    {
+      "ref": "e651",
+      "role": "StaticText",
+      "name": "D\u00e9stockage exceptionnel - Motorisation offerte",
+      "depth": 32,
+      "nodeId": 10037
+    },
+    {
+      "ref": "e652",
+      "role": "StaticText",
+      "name": "WWW.ALU210.COM",
+      "depth": 34,
+      "nodeId": 10038
+    },
+    {
+      "ref": "e653",
+      "role": "StaticText",
+      "name": "5/5 \u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0favis Google",
+      "depth": 34,
+      "nodeId": 10039
+    },
+    {
+      "ref": "e654",
+      "role": "StaticText",
+      "name": "Library ID: 1078538806920109",
+      "depth": 27,
+      "nodeId": 10043
+    },
+    {
+      "ref": "e655",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 28,
+      "nodeId": 10050
+    },
+    {
+      "ref": "e656",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 8873
+    },
+    {
+      "ref": "e657",
+      "role": "strong",
+      "name": "",
+      "depth": 34,
+      "nodeId": 8875
+    },
+    {
+      "ref": "e658",
+      "role": "StaticText",
+      "name": "Buy Cotton Stripe Pant from Qashida at Just Rs 649 & Get Free & Fast Shipping at Your Doorstep. COD Available.",
+      "depth": 32,
+      "nodeId": 10054
+    },
+    {
+      "ref": "e659",
+      "role": "button",
+      "name": "Next items",
+      "depth": 29,
+      "nodeId": 9095
+    },
+    {
+      "ref": "e660",
+      "role": "link",
+      "name": "Ad Library API",
+      "depth": 22,
+      "nodeId": 9127
+    },
+    {
+      "ref": "e661",
+      "role": "link",
+      "name": "About ads and data use",
+      "depth": 22,
+      "nodeId": 9130
+    },
+    {
+      "ref": "e662",
+      "role": "link",
+      "name": "Privacy",
+      "depth": 22,
+      "nodeId": 9133
+    },
+    {
+      "ref": "e663",
+      "role": "link",
+      "name": "Terms",
+      "depth": 22,
+      "nodeId": 9136
+    },
+    {
+      "ref": "e664",
+      "role": "link",
+      "name": "Cookies",
+      "depth": 22,
+      "nodeId": 9139
+    },
+    {
+      "ref": "e665",
+      "role": "StaticText",
+      "name": "English (UK)",
+      "depth": 22,
+      "nodeId": 10096
+    },
+    {
+      "ref": "e666",
+      "role": "StaticText",
+      "name": "Meta Ad Library",
+      "depth": 22,
+      "nodeId": 9241
+    },
+    {
+      "ref": "e667",
+      "role": "StaticText",
+      "name": "All",
+      "depth": 29,
+      "nodeId": 9247
+    },
+    {
+      "ref": "e668",
+      "role": "StaticText",
+      "name": "All ads",
+      "depth": 29,
+      "nodeId": 9502
+    },
+    {
+      "ref": "e669",
+      "role": "StaticText",
+      "name": "Stripe",
+      "depth": 37,
+      "nodeId": 9509
+    },
+    {
+      "ref": "e670",
+      "role": "StaticText",
+      "name": "Sort",
+      "depth": 32,
+      "nodeId": 9527
+    },
+    {
+      "ref": "e671",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 37,
+      "nodeId": 9528
+    },
+    {
+      "ref": "e672",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 9542
+    },
+    {
+      "ref": "e673",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 35,
+      "nodeId": 9546
+    },
+    {
+      "ref": "e674",
+      "role": "StaticText",
+      "name": "Learn More",
+      "depth": 36,
+      "nodeId": 9549
+    },
+    {
+      "ref": "e675",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 9564
+    },
+    {
+      "ref": "e676",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 35,
+      "nodeId": 9568
+    },
+    {
+      "ref": "e677",
+      "role": "StaticText",
+      "name": "Shop Now",
+      "depth": 36,
+      "nodeId": 9572
+    },
+    {
+      "ref": "e678",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 9583
+    },
+    {
+      "ref": "e679",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 34,
+      "nodeId": 9587
+    },
+    {
+      "ref": "e680",
+      "role": "StaticText",
+      "name": "WALMART INC.",
+      "depth": 34,
+      "nodeId": 9590
+    },
+    {
+      "ref": "e681",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 9605
+    },
+    {
+      "ref": "e682",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 34,
+      "nodeId": 9609
+    },
+    {
+      "ref": "e683",
+      "role": "Video",
+      "name": "",
+      "depth": 35,
+      "nodeId": 94
+    },
+    {
+      "ref": "e684",
+      "role": "StaticText",
+      "name": "Learn more",
+      "depth": 36,
+      "nodeId": 9617
+    },
+    {
+      "ref": "e685",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 9624
+    },
+    {
+      "ref": "e686",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 35,
+      "nodeId": 9628
+    },
+    {
+      "ref": "e687",
+      "role": "StaticText",
+      "name": "\ud83d\udca1 Chega de perder vendas por disputas injustas!",
+      "depth": 32,
+      "nodeId": 9629
+    },
+    {
+      "ref": "e688",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 5986
+    },
+    {
+      "ref": "e689",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 5987
+    },
+    {
+      "ref": "e690",
+      "role": "StaticText",
+      "name": "\u2705 98% menos disputas",
+      "depth": 32,
+      "nodeId": 9630
+    },
+    {
+      "ref": "e691",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 5988
+    },
+    {
+      "ref": "e692",
+      "role": "StaticText",
+      "name": "\ud83d\udcc8 12x mais ROI",
+      "depth": 32,
+      "nodeId": 9631
+    },
+    {
+      "ref": "e693",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 5989
+    },
+    {
+      "ref": "e694",
+      "role": "StaticText",
+      "name": "\ud83d\udcb3 5% mais aprova\u00e7\u00f5es nas transa\u00e7\u00f5es",
+      "depth": 32,
+      "nodeId": 9632
+    },
+    {
+      "ref": "e695",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 5990
+    },
+    {
+      "ref": "e696",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 5991
+    },
+    {
+      "ref": "e697",
+      "role": "StaticText",
+      "name": "\ud83d\udd10 Protegemos mais de R$20 bilh\u00f5es em volume anual.",
+      "depth": 32,
+      "nodeId": 9633
+    },
+    {
+      "ref": "e698",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 5992
+    },
+    {
+      "ref": "e699",
+      "role": "StaticText",
+      "name": "\ud83d\ude80 Ativa\u00e7\u00e3o r\u00e1pida, cobertura total de bandeiras e garantia de resultados.",
+      "depth": 32,
+      "nodeId": 9634
+    },
+    {
+      "ref": "e700",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 5993
+    },
+    {
+      "ref": "e701",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 5994
+    },
+    {
+      "ref": "e702",
+      "role": "StaticText",
+      "name": "A Chargeblast \u00e9 a solu\u00e7\u00e3o que o seu neg\u00f3cio estava esperando.",
+      "depth": 32,
+      "nodeId": 9635
+    },
+    {
+      "ref": "e703",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 5995
+    },
+    {
+      "ref": "e704",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 5996
+    },
+    {
+      "ref": "e705",
+      "role": "StaticText",
+      "name": "#chargebacks #lojaonline #pagamentoseguro #empresadigital #negociosbrasil #ecommerce",
+      "depth": 32,
+      "nodeId": 9636
+    },
+    {
+      "ref": "e706",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 9651
+    },
+    {
+      "ref": "e707",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 35,
+      "nodeId": 9655
+    },
+    {
+      "ref": "e708",
+      "role": "StaticText",
+      "name": "SABYASACHI X TATA CLIQ LUXURY",
+      "depth": 32,
+      "nodeId": 9656
+    },
+    {
+      "ref": "e709",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 6156
+    },
+    {
+      "ref": "e710",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 6157
+    },
+    {
+      "ref": "e711",
+      "role": "StaticText",
+      "name": "\u201cI\u2019m proud to introduce Sabyasachi Fine Jewellery on Tata CLiQ Luxury. This collection is crafted with the same soul, the same uncompromising standards, and the same extraordinary value for which the brand has always been loved. Our pricing isn\u2019t aspirational; it\u2019s grounded. Yet this jewellery remains everything you\u2019d expect from the House of Sabyasachi: refined, rooted, timeless. In India, we talk a lot about price, less often about value. I believe that when you give people integrity and excellence, they begin to see the difference.\u201d",
+      "depth": 32,
+      "nodeId": 9657
+    },
+    {
+      "ref": "e712",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 6158
+    },
+    {
+      "ref": "e713",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 6159
+    },
+    {
+      "ref": "e714",
+      "role": "StaticText",
+      "name": "Available at TATA CLiQ Luxury from 21st August.",
+      "depth": 32,
+      "nodeId": 9658
+    },
+    {
+      "ref": "e715",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 6160
+    },
+    {
+      "ref": "e716",
+      "role": "StaticText",
+      "name": "From Rs 55,000 onwards.",
+      "depth": 32,
+      "nodeId": 9659
+    },
+    {
+      "ref": "e717",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 6161
+    },
+    {
+      "ref": "e718",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 6162
+    },
+    {
+      "ref": "e719",
+      "role": "StaticText",
+      "name": "@tatacliqluxury #SabyasachiXTataCliqLuxury",
+      "depth": 32,
+      "nodeId": 9660
+    },
+    {
+      "ref": "e720",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 6163
+    },
+    {
+      "ref": "e721",
+      "role": "StaticText",
+      "name": "@thebadlydrawnboy @sandhyashekar @miteshrajani @ananikani #Sabyasachi #TheWorldOfSabyasachi #SabyasachiJewellery",
+      "depth": 32,
+      "nodeId": 9661
+    },
+    {
+      "ref": "e722",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 9710
+    },
+    {
+      "ref": "e723",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 34,
+      "nodeId": 9714
+    },
+    {
+      "ref": "e724",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 9730
+    },
+    {
+      "ref": "e725",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 34,
+      "nodeId": 9734
+    },
+    {
+      "ref": "e726",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 9744
+    },
+    {
+      "ref": "e727",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 34,
+      "nodeId": 9748
+    },
+    {
+      "ref": "e728",
+      "role": "StaticText",
+      "name": "Learn more",
+      "depth": 35,
+      "nodeId": 9753
+    },
+    {
+      "ref": "e729",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 9765
+    },
+    {
+      "ref": "e730",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 35,
+      "nodeId": 9769
+    },
+    {
+      "ref": "e731",
+      "role": "Video",
+      "name": "",
+      "depth": 36,
+      "nodeId": 146
+    },
+    {
+      "ref": "e732",
+      "role": "StaticText",
+      "name": "Learn More",
+      "depth": 37,
+      "nodeId": 9775
+    },
+    {
+      "ref": "e733",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 9789
+    },
+    {
+      "ref": "e734",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 35,
+      "nodeId": 9793
+    },
+    {
+      "ref": "e735",
+      "role": "StaticText",
+      "name": "\ud83c\uddfa\ud83c\uddf8 US Company + \ud83d\udcb3 Stripe + \ud83c\udfe6 Banking + \u2696\ufe0f Taxes",
+      "depth": 32,
+      "nodeId": 9794
+    },
+    {
+      "ref": "e736",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7139
+    },
+    {
+      "ref": "e737",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7140
+    },
+    {
+      "ref": "e738",
+      "role": "StaticText",
+      "name": "\ud835\udc34\ud835\udc59\ud835\udc60\ud835\udc5c \ud835\udc56\ud835\udc5b\ud835\udc50\ud835\udc59\ud835\udc62\ud835\udc51\ud835\udc52\ud835\udc60:",
+      "depth": 32,
+      "nodeId": 9795
+    },
+    {
+      "ref": "e739",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7141
+    },
+    {
+      "ref": "e740",
+      "role": "StaticText",
+      "name": "\ud83d\udccd Business address",
+      "depth": 32,
+      "nodeId": 9796
+    },
+    {
+      "ref": "e741",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7142
+    },
+    {
+      "ref": "e742",
+      "role": "StaticText",
+      "name": "\ud83c\udf10 Business website",
+      "depth": 32,
+      "nodeId": 9797
+    },
+    {
+      "ref": "e743",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7143
+    },
+    {
+      "ref": "e744",
+      "role": "StaticText",
+      "name": "\ud83c\udfa8 Custom Business Logo Design",
+      "depth": 32,
+      "nodeId": 9798
+    },
+    {
+      "ref": "e745",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7144
+    },
+    {
+      "ref": "e746",
+      "role": "StaticText",
+      "name": "\ud83d\udcde Business phone number",
+      "depth": 32,
+      "nodeId": 9799
+    },
+    {
+      "ref": "e747",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7145
+    },
+    {
+      "ref": "e748",
+      "role": "StaticText",
+      "name": "\u2709\ufe0f Business email",
+      "depth": 32,
+      "nodeId": 9800
+    },
+    {
+      "ref": "e749",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7146
+    },
+    {
+      "ref": "e750",
+      "role": "StaticText",
+      "name": "\ud83d\udcca Tax consultation",
+      "depth": 32,
+      "nodeId": 9801
+    },
+    {
+      "ref": "e751",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7147
+    },
+    {
+      "ref": "e752",
+      "role": "StaticText",
+      "name": "\ud83c\udf0d Free .com domain",
+      "depth": 32,
+      "nodeId": 9802
+    },
+    {
+      "ref": "e753",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7148
+    },
+    {
+      "ref": "e754",
+      "role": "StaticText",
+      "name": "\ud83d\udc68\u200d\ud83d\udcbc Dedicated account manager",
+      "depth": 32,
+      "nodeId": 9803
+    },
+    {
+      "ref": "e755",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7149
+    },
+    {
+      "ref": "e756",
+      "role": "StaticText",
+      "name": "\ud83c\udfa8 Custom Business Logo Design",
+      "depth": 32,
+      "nodeId": 9804
+    },
+    {
+      "ref": "e757",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7150
+    },
+    {
+      "ref": "e758",
+      "role": "StaticText",
+      "name": "\ud83d\udcca Tax consultation",
+      "depth": 32,
+      "nodeId": 9805
+    },
+    {
+      "ref": "e759",
+      "role": "StaticText",
+      "name": "Apply Now",
+      "depth": 36,
+      "nodeId": 9807
+    },
+    {
+      "ref": "e760",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 9819
+    },
+    {
+      "ref": "e761",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 34,
+      "nodeId": 9823
+    },
+    {
+      "ref": "e762",
+      "role": "StaticText",
+      "name": "Apply now",
+      "depth": 35,
+      "nodeId": 9828
+    },
+    {
+      "ref": "e763",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 9840
+    },
+    {
+      "ref": "e764",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 34,
+      "nodeId": 9844
+    },
+    {
+      "ref": "e765",
+      "role": "StaticText",
+      "name": "Funds tied up in PayPal, Stripe, or Shopify Payments?",
+      "depth": 31,
+      "nodeId": 9845
+    },
+    {
+      "ref": "e766",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 31,
+      "nodeId": 7380
+    },
+    {
+      "ref": "e767",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 31,
+      "nodeId": 7381
+    },
+    {
+      "ref": "e768",
+      "role": "StaticText",
+      "name": "We\u2019re the one-stop solution for reserve recovery, processing restoration, and cash flow protection.",
+      "depth": 31,
+      "nodeId": 9846
+    },
+    {
+      "ref": "e769",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 31,
+      "nodeId": 7382
+    },
+    {
+      "ref": "e770",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 31,
+      "nodeId": 7383
+    },
+    {
+      "ref": "e771",
+      "role": "StaticText",
+      "name": "Certified risk assessments. Strategic escalation. Proven results.",
+      "depth": 31,
+      "nodeId": 9847
+    },
+    {
+      "ref": "e772",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 31,
+      "nodeId": 7384
+    },
+    {
+      "ref": "e773",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 31,
+      "nodeId": 7385
+    },
+    {
+      "ref": "e774",
+      "role": "StaticText",
+      "name": "Don\u2019t let frozen funds stall your growth \u2014 talk to us.",
+      "depth": 31,
+      "nodeId": 9848
+    },
+    {
+      "ref": "e775",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 31,
+      "nodeId": 7386
+    },
+    {
+      "ref": "e776",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 31,
+      "nodeId": 7387
+    },
+    {
+      "ref": "e777",
+      "role": "StaticText",
+      "name": "#ReserveRecovery #StripeReserves #PayPalHolds #ShopifyPayments #CashFlowSolutions #PaymentRisk #Compaytence #MerchantSupport #EcommerceCompliance",
+      "depth": 31,
+      "nodeId": 9849
+    },
+    {
+      "ref": "e778",
+      "role": "Video",
+      "name": "",
+      "depth": 35,
+      "nodeId": 176
+    },
+    {
+      "ref": "e779",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 9861
+    },
+    {
+      "ref": "e780",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 34,
+      "nodeId": 9865
+    },
+    {
+      "ref": "e781",
+      "role": "StaticText",
+      "name": "Learn more",
+      "depth": 35,
+      "nodeId": 9869
+    },
+    {
+      "ref": "e782",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 9878
+    },
+    {
+      "ref": "e783",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 35,
+      "nodeId": 9882
+    },
+    {
+      "ref": "e784",
+      "role": "StaticText",
+      "name": "\u3010VANS\u3011Old Skool - Black \u0e01\u0e32\u0e23\u0e31\u0e19\u0e15\u0e35\u0e02\u0e2d\u0e07\u0e41\u0e17\u0e49 100% by WeSneaker : VANS Thailand Authorized Dealer \u0e40\u0e1b\u0e34\u0e14\u0e21\u0e32\u0e19\u0e32\u0e19\u0e01\u0e27\u0e48\u0e329\u0e1b\u0e35!!",
+      "depth": 32,
+      "nodeId": 9883
+    },
+    {
+      "ref": "e785",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7708
+    },
+    {
+      "ref": "e786",
+      "role": "StaticText",
+      "name": "\u0e16\u0e32\u0e21-\u0e15\u0e2d\u0e1a\u0e41\u0e0a\u0e47\u0e17\u0e23\u0e27\u0e14\u0e40\u0e23\u0e47\u0e27\u0e27\u0e48\u0e2d\u0e07\u0e44\u0e27\u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e193\u0e19\u0e32\u0e17\u0e35 \u0e43\u0e2a\u0e48\u0e44\u0e21\u0e48\u0e1e\u0e2d\u0e14\u0e35\u0e40\u0e17\u0e49\u0e32\u0e2a\u0e32\u0e21\u0e32\u0e23\u0e16\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e44\u0e0b\u0e2a\u0e4c\u0e44\u0e14\u0e49\u0e43\u0e19 7 \u0e27\u0e31\u0e19 ...\u0e44\u0e21\u0e48\u0e21\u0e35\u0e40\u0e2b\u0e15\u0e38\u0e1c\u0e25\u0e43\u0e14\u0e40\u0e25\u0e22\u0e17\u0e35\u0e48\u0e04\u0e38\u0e13\u0e08\u0e30\u0e44\u0e21\u0e48\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e23\u0e49\u0e32\u0e19\u0e19\u0e35\u0e49 \u0e25\u0e2d\u0e07\u0e2d\u0e48\u0e32\u0e19\u0e04\u0e33\u0e27\u0e34\u0e08\u0e32\u0e23\u0e13\u0e4c\u0e08\u0e32\u0e01\u0e25\u0e39\u0e01\u0e04\u0e49\u0e32\u0e43\u0e19\u0e41\u0e17\u0e47\u0e1a\u0e02\u0e2d\u0e07\u0e41\u0e1f\u0e19\u0e40\u0e1e\u0e08\u0e44\u0e14\u0e49\u0e40\u0e25\u0e22\u0e04\u0e23\u0e31\u0e1a",
+      "depth": 32,
+      "nodeId": 9884
+    },
+    {
+      "ref": "e787",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7709
+    },
+    {
+      "ref": "e788",
+      "role": "StaticText",
+      "name": ".",
+      "depth": 32,
+      "nodeId": 9885
+    },
+    {
+      "ref": "e789",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7710
+    },
+    {
+      "ref": "e790",
+      "role": "StaticText",
+      "name": "\u3010\u0e23\u0e32\u0e04\u0e32 : 2,300.-\u3011",
+      "depth": 32,
+      "nodeId": 9886
+    },
+    {
+      "ref": "e791",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7711
+    },
+    {
+      "ref": "e792",
+      "role": "StaticText",
+      "name": "\u3010Available Size\u30115us(36-37) 23cm | 6us(38) 24cm | 7us(39) 25cm | 8us(40-41) 26cm | 9us(42) 27cm | 10us(43) 28cm | 11us(44-45) 29cm | 12us(46) 30cm",
+      "depth": 32,
+      "nodeId": 9887
+    },
+    {
+      "ref": "e793",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7712
+    },
+    {
+      "ref": "e794",
+      "role": "StaticText",
+      "name": ".",
+      "depth": 32,
+      "nodeId": 9888
+    },
+    {
+      "ref": "e795",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7713
+    },
+    {
+      "ref": "e796",
+      "role": "StaticText",
+      "name": "\u0e23\u0e31\u0e1a\u0e0a\u0e21 Video Review by WeSneaker \u0e44\u0e14\u0e49\u0e15\u0e32\u0e21\u0e25\u0e34\u0e49\u0e07\u0e04\u0e4c\u0e19\u0e35\u0e49\u0e40\u0e25\u0e22\u0e19\u0e30\u0e04\u0e23\u0e31\u0e1a : ",
+      "depth": 32,
+      "nodeId": 9889
+    },
+    {
+      "ref": "e797",
+      "role": "link",
+      "name": "https://www.facebook.com/WeSneakerVans/videos/1518056938404799",
+      "depth": 32,
+      "nodeId": 7714
+    },
+    {
+      "ref": "e798",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7715
+    },
+    {
+      "ref": "e799",
+      "role": "StaticText",
+      "name": ".",
+      "depth": 32,
+      "nodeId": 9891
+    },
+    {
+      "ref": "e800",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7716
+    },
+    {
+      "ref": "e801",
+      "role": "StaticText",
+      "name": "Most Simply With No.1 And Great Skateboarder Shoe In The World Since 1977 by Paul Van Doren @California, USA ...VANS \"Old Skool - Black\" : Price 2,300.- by WeSneaker.com",
+      "depth": 32,
+      "nodeId": 9892
+    },
+    {
+      "ref": "e802",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7717
+    },
+    {
+      "ref": "e803",
+      "role": "StaticText",
+      "name": ".",
+      "depth": 32,
+      "nodeId": 9893
+    },
+    {
+      "ref": "e804",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7718
+    },
+    {
+      "ref": "e805",
+      "role": "StaticText",
+      "name": "\u0e01\u0e25\u0e31\u0e1a\u0e21\u0e32\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07\u0e01\u0e31\u0e1a\u0e01\u0e32\u0e23 ReStock \u0e43\u0e2b\u0e21\u0e48\u0e41\u0e1a\u0e1a\u0e44\u0e0b\u0e2a\u0e4c\u0e04\u0e23\u0e1a\u0e46 5us - 12us (36 - 46) \u0e40\u0e25\u0e22\u0e04\u0e23\u0e31\u0e1a\u0e1c\u0e21 \u0e2a\u0e27\u0e22\u0e04\u0e23\u0e1a\u0e2a\u0e39\u0e15\u0e23\u0e17\u0e38\u0e01\u0e21\u0e38\u0e21\u0e21\u0e2d\u0e07 \u0e42\u0e14\u0e14\u0e40\u0e14\u0e48\u0e19\u0e01\u0e31\u0e1a Side Stripe \"\u0e2b\u0e19\u0e2d\u0e19\u0e02\u0e32\u0e27\" ...\u0e04\u0e25\u0e32\u0e2a\u0e2a\u0e34\u0e04\u0e2a\u0e38\u0e14\u0e46\u0e40\u0e25\u0e22\u0e04\u0e23\u0e31\u0e1a\u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e15\u0e31\u0e27\u0e19\u0e35\u0e49 \u0e01\u0e32\u0e23\u0e31\u0e19\u0e15\u0e35\u0e14\u0e49\u0e27\u0e22\u0e04\u0e27\u0e32\u0e21\u0e02\u0e25\u0e31\u0e07\u0e15\u0e25\u0e2d\u0e14\u0e23\u0e30\u0e22\u0e30\u0e40\u0e27\u0e25\u0e32 40 \u0e1b\u0e35\u0e40\u0e25\u0e22\u0e17\u0e35\u0e40\u0e14\u0e35\u0e22\u0e27 ",
+      "depth": 32,
+      "nodeId": 9894
+    },
+    {
+      "ref": "e806",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7719
+    },
+    {
+      "ref": "e807",
+      "role": "StaticText",
+      "name": ".",
+      "depth": 32,
+      "nodeId": 9895
+    },
+    {
+      "ref": "e808",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7720
+    },
+    {
+      "ref": "e809",
+      "role": "StaticText",
+      "name": "\u0e14\u0e49\u0e27\u0e22\u0e04\u0e27\u0e32\u0e21\u0e02\u0e25\u0e31\u0e07\u0e41\u0e25\u0e30\u0e40\u0e01\u0e4b\u0e32\u0e23\u0e38\u0e48\u0e19\u0e1e\u0e48\u0e2d\u0e17\u0e35\u0e48\u0e40\u0e23\u0e34\u0e48\u0e21\u0e1c\u0e25\u0e34\u0e15\u0e41\u0e25\u0e30\u0e27\u0e32\u0e07\u0e08\u0e33\u0e2b\u0e19\u0e48\u0e32\u0e22\u0e21\u0e32\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e22\u0e32\u0e27\u0e19\u0e32\u0e19\u0e01\u0e27\u0e48\u0e32 40 \u0e1b\u0e35 \u0e2b\u0e23\u0e37\u0e2d\u0e15\u0e31\u0e49\u0e07\u0e41\u0e15\u0e48\u0e04.\u0e28. 1977 \u0e40\u0e1b\u0e47\u0e19\u0e15\u0e49\u0e19\u0e21\u0e32 \u0e08\u0e36\u0e07\u0e17\u0e33\u0e43\u0e2b\u0e49\u0e40\u0e08\u0e49\u0e32 Vans Old Skool \u0e15\u0e31\u0e27\u0e19\u0e35\u0e49\u0e16\u0e39\u0e01\u0e1a\u0e48\u0e21\u0e40\u0e1e\u0e32\u0e30\u0e1e\u0e31\u0e12\u0e19\u0e32\u0e41\u0e25\u0e30\u0e1b\u0e23\u0e31\u0e1a\u0e1b\u0e23\u0e38\u0e07\u0e27\u0e31\u0e2a\u0e14\u0e38 Material \u0e15\u0e48\u0e32\u0e07\u0e46\u0e08\u0e19\u0e08\u0e38\u0e15\u0e34\u0e40\u0e1b\u0e47\u0e19 VANS Off The Wall \"Old Skool - Black\" \u0e15\u0e31\u0e27\u0e1b\u0e31\u0e08\u0e08\u0e38\u0e1a\u0e31\u0e19\u0e19\u0e35\u0e49\u0e17\u0e35\u0e48\u0e04\u0e38\u0e13\u0e20\u0e32\u0e1e\u0e08\u0e31\u0e14\u0e2d\u0e22\u0e39\u0e48\u0e43\u0e19\u0e23\u0e30\u0e14\u0e31\u0e1a\u0e02\u0e31\u0e49\u0e19\u0e40\u0e17\u0e1e\u0e40\u0e25\u0e22\u0e17\u0e35\u0e40\u0e14\u0e35\u0e22\u0e27 \u0e04\u0e37\u0e2d\u2026 \u201c\u0e1c\u0e49\u0e32\u0e14\u0e35 \u0e2b\u0e19\u0e31\u0e07\u0e40\u0e22\u0e35\u0e48\u0e22\u0e21 \u0e22\u0e32\u0e07\u0e22\u0e2d\u0e14\u201d \u0e14\u0e49\u0e27\u0e22\u0e17\u0e31\u0e49\u0e073\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e19\u0e35\u0e49\u0e21\u0e31\u0e19\u0e08\u0e36\u0e07\u0e40\u0e1b\u0e47\u0e19\u0e2d\u0e07\u0e04\u0e4c\u0e1b\u0e23\u0e30\u0e01\u0e2d\u0e1a\u0e17\u0e35\u0e48\u0e17\u0e33\u0e43\u0e2b\u0e49\u0e1e\u0e23\u0e30\u0e40\u0e2d\u0e01\u0e43\u0e19\u0e04\u0e23\u0e32\u0e1a\u0e0a\u0e38\u0e14\u0e14\u0e33\u0e15\u0e31\u0e27\u0e19\u0e35\u0e49\u0e14\u0e39\u0e14\u0e35\u0e2a\u0e27\u0e22\u0e40\u0e14\u0e48\u0e19\u0e40\u0e1e\u0e35\u0e22\u0e07\u0e40\u0e2b\u0e47\u0e19\u0e44\u0e01\u0e25\u0e46\u0e01\u0e47\u0e23\u0e39\u0e49\u0e17\u0e31\u0e19\u0e17\u0e35\u0e40\u0e25\u0e22\u0e27\u0e48\u0e32 \u201cVANS\u201d \u0e41\u0e19\u0e48\u0e19\u0e2d\u0e19",
+      "depth": 32,
+      "nodeId": 9896
+    },
+    {
+      "ref": "e810",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7721
+    },
+    {
+      "ref": "e811",
+      "role": "StaticText",
+      "name": ".",
+      "depth": 32,
+      "nodeId": 9897
+    },
+    {
+      "ref": "e812",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7722
+    },
+    {
+      "ref": "e813",
+      "role": "StaticText",
+      "name": "\u0e41\u0e25\u0e30\u0e14\u0e49\u0e27\u0e22\u0e23\u0e39\u0e1b\u0e17\u0e23\u0e07\u0e17\u0e35\u0e48\u0e02\u0e36\u0e49\u0e19\u0e23\u0e39\u0e1b\u0e44\u0e14\u0e49\u0e42\u0e04\u0e49\u0e07\u0e21\u0e19\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e25\u0e07\u0e15\u0e31\u0e27\u0e43\u0e19\u0e41\u0e1a\u0e1a Sneaker Classic Core \u0e1c\u0e19\u0e27\u0e01\u0e01\u0e31\u0e1a Side Stripe \u0e2a\u0e35\u0e02\u0e32\u0e27\u0e2b\u0e23\u0e37\u0e2d\u0e17\u0e35\u0e48\u0e04\u0e19\u0e23\u0e31\u0e01\u0e41\u0e27\u0e19\u0e2a\u0e4c\u0e17\u0e31\u0e48\u0e27\u0e44\u0e1b\u0e21\u0e31\u0e01\u0e08\u0e30\u0e40\u0e23\u0e35\u0e22\u0e01\u0e27\u0e48\u0e32 \u201c\u0e2b\u0e19\u0e2d\u0e19\u0e02\u0e32\u0e27\u201d \u0e17\u0e35\u0e48\u0e27\u0e32\u0e07\u0e1e\u0e32\u0e14\u0e1c\u0e48\u0e32\u0e19\u0e14\u0e49\u0e32\u0e19\u0e02\u0e49\u0e32\u0e07\u0e02\u0e2d\u0e07\u0e15\u0e31\u0e27\u0e23\u0e2d\u0e07\u0e40\u0e17\u0e49\u0e32\u0e44\u0e14\u0e49\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e25\u0e07\u0e15\u0e31\u0e27\u0e40\u0e2b\u0e21\u0e32\u0e30\u0e40\u0e08\u0e32\u0e30 \u0e08\u0e36\u0e07\u0e17\u0e33\u0e43\u0e2b\u0e49\u0e21\u0e31\u0e19\u0e1a\u0e31\u0e07\u0e40\u0e01\u0e34\u0e14\u0e40\u0e1b\u0e47\u0e19\u0e25\u0e32\u0e22\u0e1e\u0e32\u0e14\u0e01\u0e2d\u0e19\u0e17\u0e35\u0e48\u0e40\u0e02\u0e49\u0e32\u0e23\u0e39\u0e1b\u0e41\u0e25\u0e30\u0e14\u0e39\u0e14\u0e35\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e40\u0e23\u0e35\u0e22\u0e1a\u0e2b\u0e23\u0e39\u0e43\u0e19\u0e42\u0e17\u0e19\u0e2a\u0e35\u0e14\u0e33\u0e15\u0e31\u0e14\u0e02\u0e32\u0e27\u0e19\u0e31\u0e48\u0e19\u0e40\u0e2d\u0e07\u0e04\u0e23\u0e31\u0e1a \u0e43\u0e19\u0e2a\u0e48\u0e27\u0e19\u0e02\u0e2d\u0e07\u0e02\u0e25\u0e34\u0e1a\u0e14\u0e49\u0e32\u0e22\u0e17\u0e35\u0e48\u0e16\u0e31\u0e01\u0e17\u0e2d\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e22\u0e47\u0e1a\u0e23\u0e2d\u0e22\u0e15\u0e48\u0e2d\u0e02\u0e2d\u0e07\u0e23\u0e2d\u0e07\u0e40\u0e17\u0e49\u0e32\u0e19\u0e31\u0e49\u0e19\u0e01\u0e47\u0e17\u0e33\u0e44\u0e14\u0e49\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e14\u0e35\u0e44\u0e21\u0e48\u0e21\u0e35\u0e17\u0e35\u0e48\u0e15\u0e34\u0e40\u0e25\u0e22\u0e41\u0e21\u0e49\u0e41\u0e15\u0e48\u0e19\u0e49\u0e2d\u0e22 \u0e2d\u0e35\u0e01\u0e17\u0e31\u0e49\u0e07\u0e43\u0e19\u0e14\u0e49\u0e32\u0e19\u0e40\u0e2a\u0e49\u0e19\u0e02\u0e2d\u0e1a\u0e22\u0e32\u0e07\u0e2a\u0e35\u0e14\u0e33\u0e17\u0e35\u0e48\u0e02\u0e2d\u0e1a\u0e23\u0e2d\u0e1a\u0e23\u0e2d\u0e07\u0e40\u0e17\u0e49\u0e32\u0e2b\u0e23\u0e37\u0e2d Foxing Line \u0e01\u0e47\u0e22\u0e31\u0e07\u0e16\u0e39\u0e01\u0e08\u0e31\u0e14\u0e27\u0e32\u0e07\u0e44\u0e14\u0e49\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e16\u0e39\u0e01\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e41\u0e25\u0e30\u0e40\u0e02\u0e49\u0e32\u0e23\u0e39\u0e1b\u0e44\u0e14\u0e49\u0e40\u0e1b\u0e47\u0e19\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e14\u0e35\u0e2d\u0e35\u0e01\u0e14\u0e49\u0e27\u0e22",
+      "depth": 32,
+      "nodeId": 9898
+    },
+    {
+      "ref": "e814",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7723
+    },
+    {
+      "ref": "e815",
+      "role": "StaticText",
+      "name": ".",
+      "depth": 32,
+      "nodeId": 9899
+    },
+    {
+      "ref": "e816",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7724
+    },
+    {
+      "ref": "e817",
+      "role": "StaticText",
+      "name": "\u0e14\u0e49\u0e27\u0e22\u0e40\u0e2b\u0e15\u0e38\u0e19\u0e35\u0e49\u0e40\u0e2d\u0e07\u0e08\u0e36\u0e07\u0e17\u0e33\u0e43\u0e2b\u0e49 VANS Old Skool Black \u0e15\u0e31\u0e27\u0e19\u0e35\u0e49\u0e16\u0e39\u0e01\u0e2b\u0e22\u0e34\u0e1a\u0e22\u0e37\u0e21\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e27\u0e22\u0e07\u0e32\u0e21\u0e02\u0e2d\u0e07\u0e42\u0e04\u0e23\u0e07\u0e2a\u0e23\u0e49\u0e32\u0e07\u0e44\u0e1b\u0e1c\u0e25\u0e34\u0e15\u0e1c\u0e25\u0e07\u0e32\u0e21\u0e0a\u0e38\u0e14 Limited \u0e15\u0e48\u0e32\u0e07\u0e46\u0e17\u0e35\u0e48\u0e2d\u0e2d\u0e01\u0e27\u0e32\u0e07\u0e08\u0e33\u0e2b\u0e19\u0e48\u0e32\u0e22\u0e15\u0e32\u0e21\u0e21\u0e32\u0e43\u0e19\u0e20\u0e32\u0e22\u0e2b\u0e25\u0e31\u0e07 \u0e40\u0e0a\u0e48\u0e19 Jeff Grosso, Syndicate, 92 PRO \u0e41\u0e25\u0e30 TNT \u0e2b\u0e23\u0e37\u0e2d Black Ball \u0e40\u0e1b\u0e47\u0e19\u0e15\u0e49\u0e19\u0e04\u0e23\u0e31\u0e1a",
+      "depth": 32,
+      "nodeId": 9900
+    },
+    {
+      "ref": "e818",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7725
+    },
+    {
+      "ref": "e819",
+      "role": "StaticText",
+      "name": ".",
+      "depth": 32,
+      "nodeId": 9901
+    },
+    {
+      "ref": "e820",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7726
+    },
+    {
+      "ref": "e821",
+      "role": "StaticText",
+      "name": "\u0e41\u0e25\u0e30\u0e19\u0e35\u0e48\u0e08\u0e36\u0e07\u0e40\u0e1b\u0e47\u0e19\u0e40\u0e2b\u0e15\u0e38\u0e1c\u0e25\u0e17\u0e35\u0e48\u0e27\u0e48\u0e32\u0e17\u0e33\u0e44\u0e21\u0e40\u0e08\u0e49\u0e32 \u201cVANS Old Skool - Black\u201d \u0e15\u0e31\u0e27\u0e19\u0e35\u0e49\u0e16\u0e36\u0e07\u0e02\u0e32\u0e22\u0e14\u0e35\u0e40\u0e1b\u0e47\u0e19\u0e40\u0e17\u0e19\u0e49\u0e33\u0e40\u0e17\u0e17\u0e48\u0e32 \u0e2d\u0e35\u0e01\u0e17\u0e31\u0e49\u0e07\u0e14\u0e32\u0e23\u0e32\u0e19\u0e31\u0e01\u0e23\u0e49\u0e2d\u0e07\u0e04\u0e19\u0e14\u0e31\u0e07\u0e2b\u0e25\u0e32\u0e22\u0e46\u0e04\u0e19\u0e17\u0e31\u0e49\u0e07\u0e43\u0e19\u0e41\u0e25\u0e30\u0e15\u0e48\u0e32\u0e07\u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e01\u0e47\u0e22\u0e31\u0e07\u0e2a\u0e27\u0e21\u0e43\u0e2a\u0e48\u0e01\u0e31\u0e19\u0e40\u0e1b\u0e47\u0e19\u0e08\u0e33\u0e19\u0e27\u0e19\u0e21\u0e32\u0e01\u0e2d\u0e35\u0e01\u0e14\u0e49\u0e27\u0e22 \u0e2a\u0e38\u0e14\u0e17\u0e49\u0e32\u0e22\u0e19\u0e35\u0e49\u0e1c\u0e21\u0e08\u0e36\u0e07\u0e21\u0e35\u0e04\u0e33\u0e16\u0e32\u0e21\u0e21\u0e32\u0e16\u0e32\u0e21\u0e04\u0e38\u0e13\u0e07\u0e48\u0e32\u0e22\u0e46\u0e2a\u0e31\u0e49\u0e19\u0e46\u0e01\u0e48\u0e2d\u0e19\u0e08\u0e30\u0e08\u0e1a\u0e23\u0e35\u0e27\u0e34\u0e27\u0e23\u0e2d\u0e07\u0e40\u0e17\u0e49\u0e32\u0e15\u0e31\u0e27\u0e19\u0e35\u0e49\u0e44\u0e1b\u0e27\u0e48\u0e32 \u2026\u0e27\u0e31\u0e19\u0e19\u0e35\u0e49\u0e04\u0e38\u0e13\u0e43\u0e2a\u0e48 Old Skool \u0e41\u0e25\u0e49\u0e27\u0e2b\u0e23\u0e37\u0e2d\u0e22\u0e31\u0e07\u0e04\u0e23\u0e31\u0e1a?",
+      "depth": 32,
+      "nodeId": 9902
+    },
+    {
+      "ref": "e822",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7727
+    },
+    {
+      "ref": "e823",
+      "role": "StaticText",
+      "name": ".",
+      "depth": 32,
+      "nodeId": 9903
+    },
+    {
+      "ref": "e824",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7728
+    },
+    {
+      "ref": "e825",
+      "role": "StaticText",
+      "name": "\u3010VANS \u0e41\u0e17\u0e49\u0e14\u0e39\u0e22\u0e31\u0e07\u0e44\u0e07? \u0e40\u0e21\u0e14\u0e2d\u0e34\u0e19\u0e2d\u0e30\u0e44\u0e23? \u0e41\u0e25\u0e30\u0e04\u0e27\u0e23\u0e0b\u0e37\u0e49\u0e2d\u0e01\u0e31\u0e1a\u0e43\u0e04\u0e23?\u3011",
+      "depth": 32,
+      "nodeId": 9904
+    },
+    {
+      "ref": "e826",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7729
+    },
+    {
+      "ref": "e827",
+      "role": "link",
+      "name": "https://www.facebook.com/pg/WeSneakerVans/photos/?tab=album&album_id=1010449869082260",
+      "depth": 32,
+      "nodeId": 7730
+    },
+    {
+      "ref": "e828",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7731
+    },
+    {
+      "ref": "e829",
+      "role": "StaticText",
+      "name": ".",
+      "depth": 32,
+      "nodeId": 9906
+    },
+    {
+      "ref": "e830",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7732
+    },
+    {
+      "ref": "e831",
+      "role": "StaticText",
+      "name": "***\u0e04\u0e25\u0e34\u0e4a\u0e01\u0e17\u0e35\u0e48\u0e25\u0e34\u0e49\u0e07\u0e04\u0e4c\u0e14\u0e49\u0e32\u0e19\u0e25\u0e48\u0e32\u0e07\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e0a\u0e21 VANS \u0e17\u0e35\u0e48\u0e21\u0e35\u0e01\u0e27\u0e48\u0e32 200 \u0e23\u0e38\u0e48\u0e19!!! \u0e0a\u0e21\u0e2d\u0e31\u0e25\u0e1a\u0e31\u0e49\u0e21\u0e40\u0e15\u0e47\u0e21\u0e46\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e30\u0e14\u0e27\u0e01\u0e15\u0e48\u0e2d\u0e01\u0e32\u0e23\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e14\u0e39\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e0b\u0e37\u0e49\u0e2d\u0e44\u0e14\u0e49\u0e40\u0e25\u0e22 [Size & \u0e23\u0e32\u0e04\u0e32 \u0e25\u0e07\u0e41\u0e08\u0e49\u0e07\u0e44\u0e27\u0e49\u0e17\u0e35\u0e48\u0e23\u0e39\u0e1b\u0e17\u0e38\u0e01\u0e15\u0e31\u0e27\u0e04\u0e23\u0e31\u0e1a] \u0e01\u0e14\u0e40\u0e25\u0e22!! >>> ",
+      "depth": 32,
+      "nodeId": 9907
+    },
+    {
+      "ref": "e832",
+      "role": "link",
+      "name": "https://www.facebook.com/WeSneakerVans/photos/",
+      "depth": 32,
+      "nodeId": 7733
+    },
+    {
+      "ref": "e833",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7734
+    },
+    {
+      "ref": "e834",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7735
+    },
+    {
+      "ref": "e835",
+      "role": "StaticText",
+      "name": "\u3010\u0e2a\u0e31\u0e48\u0e07\u0e0b\u0e37\u0e49\u0e2d\u3011\u0e15\u0e2d\u0e1a\u0e44\u0e27\u0e17\u0e38\u0e01\u0e0a\u0e48\u0e2d\u0e07\u0e17\u0e32\u0e07!!",
+      "depth": 32,
+      "nodeId": 9909
+    },
+    {
+      "ref": "e836",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7736
+    },
+    {
+      "ref": "e837",
+      "role": "StaticText",
+      "name": "- \u0e2a\u0e48\u0e07\u0e02\u0e49\u0e2d\u0e04\u0e27\u0e32\u0e21\u0e17\u0e32\u0e07 Inbox \u0e02\u0e2d\u0e07\u0e40\u0e1e\u0e08 : ",
+      "depth": 32,
+      "nodeId": 9910
+    },
+    {
+      "ref": "e838",
+      "role": "link",
+      "name": "m.me/WeSneakerVans",
+      "depth": 32,
+      "nodeId": 7737
+    },
+    {
+      "ref": "e839",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7738
+    },
+    {
+      "ref": "e840",
+      "role": "StaticText",
+      "name": "- Line : @wesneaker",
+      "depth": 32,
+      "nodeId": 9912
+    },
+    {
+      "ref": "e841",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7739
+    },
+    {
+      "ref": "e842",
+      "role": "StaticText",
+      "name": "- Call : 0898929329",
+      "depth": 32,
+      "nodeId": 9913
+    },
+    {
+      "ref": "e843",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7740
+    },
+    {
+      "ref": "e844",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7741
+    },
+    {
+      "ref": "e845",
+      "role": "StaticText",
+      "name": "-----------------------------",
+      "depth": 32,
+      "nodeId": 9914
+    },
+    {
+      "ref": "e846",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7742
+    },
+    {
+      "ref": "e847",
+      "role": "StaticText",
+      "name": ".",
+      "depth": 32,
+      "nodeId": 9915
+    },
+    {
+      "ref": "e848",
+      "role": "LineBreak",
+      "name": "\n",
+      "depth": 32,
+      "nodeId": 7743
+    },
+    {
+      "ref": "e849",
+      "role": "StaticText",
+      "name": "#vans #vansoffthewall #vansthailand #vansoldskool #vans\u0e41\u0e17\u0e49 #\u0e23\u0e2d\u0e07\u0e40\u0e17\u0e49\u0e32 #\u0e23\u0e2d\u0e07\u0e40\u0e17\u0e49\u0e32vans #\u0e23\u0e2d\u0e07\u0e40\u0e17\u0e49\u0e32\u0e41\u0e27\u0e19 #vans\u0e41\u0e17\u0e49 #\u0e23\u0e2d\u0e07\u0e40\u0e17\u0e49\u0e32\u0e1c\u0e49\u0e32\u0e43\u0e1a #wesneaker",
+      "depth": 32,
+      "nodeId": 9916
+    },
+    {
+      "ref": "e850",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 9929
+    },
+    {
+      "ref": "e851",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 34,
+      "nodeId": 9933
+    },
+    {
+      "ref": "e852",
+      "role": "StaticText",
+      "name": "Learn more",
+      "depth": 35,
+      "nodeId": 9938
+    },
+    {
+      "ref": "e853",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 9948
+    },
+    {
+      "ref": "e854",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 35,
+      "nodeId": 9952
+    },
+    {
+      "ref": "e855",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 9968
+    },
+    {
+      "ref": "e856",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 35,
+      "nodeId": 9972
+    },
+    {
+      "ref": "e857",
+      "role": "Video",
+      "name": "",
+      "depth": 36,
+      "nodeId": 223
+    },
+    {
+      "ref": "e858",
+      "role": "StaticText",
+      "name": "Sign Up",
+      "depth": 37,
+      "nodeId": 9979
+    },
+    {
+      "ref": "e859",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 9993
+    },
+    {
+      "ref": "e860",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 35,
+      "nodeId": 9997
+    },
+    {
+      "ref": "e861",
+      "role": "StaticText",
+      "name": "Apply Now",
+      "depth": 36,
+      "nodeId": 10000
+    },
+    {
+      "ref": "e862",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 10008
+    },
+    {
+      "ref": "e863",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 34,
+      "nodeId": 10012
+    },
+    {
+      "ref": "e864",
+      "role": "Video",
+      "name": "",
+      "depth": 35,
+      "nodeId": 243
+    },
+    {
+      "ref": "e865",
+      "role": "StaticText",
+      "name": "Shop now",
+      "depth": 36,
+      "nodeId": 10019
+    },
+    {
+      "ref": "e866",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 10032
+    },
+    {
+      "ref": "e867",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 35,
+      "nodeId": 10036
+    },
+    {
+      "ref": "e868",
+      "role": "StaticText",
+      "name": "Get Quote",
+      "depth": 36,
+      "nodeId": 10040
+    },
+    {
+      "ref": "e869",
+      "role": "StaticText",
+      "name": "Open Drop-down",
+      "depth": 28,
+      "nodeId": 10049
+    },
+    {
+      "ref": "e870",
+      "role": "StaticText",
+      "name": "Sponsored",
+      "depth": 35,
+      "nodeId": 10053
+    },
+    {
+      "ref": "e871",
+      "role": "StaticText",
+      "name": "Ad Library API",
+      "depth": 23,
+      "nodeId": 10087
+    },
+    {
+      "ref": "e872",
+      "role": "StaticText",
+      "name": "About ads and data use",
+      "depth": 23,
+      "nodeId": 10088
+    },
+    {
+      "ref": "e873",
+      "role": "StaticText",
+      "name": "Privacy",
+      "depth": 23,
+      "nodeId": 10089
+    },
+    {
+      "ref": "e874",
+      "role": "StaticText",
+      "name": "Terms",
+      "depth": 23,
+      "nodeId": 10090
+    },
+    {
+      "ref": "e875",
+      "role": "StaticText",
+      "name": "Cookies",
+      "depth": 23,
+      "nodeId": 10091
+    },
+    {
+      "ref": "e876",
+      "role": "StaticText",
+      "name": "\u200b",
+      "depth": 33,
+      "nodeId": 9501
+    },
+    {
+      "ref": "e877",
+      "role": "StaticText",
+      "name": "Sort by",
+      "depth": 36,
+      "nodeId": 9529
+    },
+    {
+      "ref": "e878",
+      "role": "group",
+      "name": "Video player",
+      "depth": 36,
+      "nodeId": 5844
+    },
+    {
+      "ref": "e879",
+      "role": "link",
+      "name": "CHARGEBLAST.COM Learn More",
+      "depth": 35,
+      "nodeId": 6011
+    },
+    {
+      "ref": "e880",
+      "role": "link",
+      "name": "CHARGEBLAST.COM Learn More",
+      "depth": 35,
+      "nodeId": 6043
+    },
+    {
+      "ref": "e881",
+      "role": "link",
+      "name": "INSTAGRAM.COM Sabyasachi (@sabyasachiofficial) \u2022 Instagram photos and videos Visit Instagram Profile",
+      "depth": 35,
+      "nodeId": 6178
+    },
+    {
+      "ref": "e882",
+      "role": "link",
+      "name": "INSTAGRAM.COM Sabyasachi (@sabyasachiofficial) \u2022 Instagram photos and videos Visit Instagram Profile",
+      "depth": 35,
+      "nodeId": 6210
+    },
+    {
+      "ref": "e883",
+      "role": "group",
+      "name": "Video player",
+      "depth": 37,
+      "nodeId": 6963
+    },
+    {
+      "ref": "e884",
+      "role": "group",
+      "name": "Video player",
+      "depth": 36,
+      "nodeId": 7476
+    },
+    {
+      "ref": "e885",
+      "role": "StaticText",
+      "name": "https://www.facebook.com/WeSneakerVans/videos/1518056938404799",
+      "depth": 33,
+      "nodeId": 9890
+    },
+    {
+      "ref": "e886",
+      "role": "StaticText",
+      "name": "https://www.facebook.com/pg/WeSneakerVans/photos/?tab=album&album_id=1010449869082260",
+      "depth": 33,
+      "nodeId": 9905
+    },
+    {
+      "ref": "e887",
+      "role": "StaticText",
+      "name": "https://www.facebook.com/WeSneakerVans/photos/",
+      "depth": 33,
+      "nodeId": 9908
+    },
+    {
+      "ref": "e888",
+      "role": "StaticText",
+      "name": "m.me/WeSneakerVans",
+      "depth": 33,
+      "nodeId": 9911
+    },
+    {
+      "ref": "e889",
+      "role": "link",
+      "name": "Polo na MultiOpticas Get Directions",
+      "depth": 35,
+      "nodeId": 8034
+    },
+    {
+      "ref": "e890",
+      "role": "group",
+      "name": "Video player",
+      "depth": 37,
+      "nodeId": 8244
+    },
+    {
+      "ref": "e891",
+      "role": "group",
+      "name": "Video player",
+      "depth": 36,
+      "nodeId": 8605
+    },
+    {
+      "ref": "e892",
+      "role": "link",
+      "name": "QASHIDA.COM Cotton Stripe Pant Rs 649 Order Now",
+      "depth": 35,
+      "nodeId": 8898
+    },
+    {
+      "ref": "e893",
+      "role": "link",
+      "name": "QASHIDA.COM Cotton Stripe Pant Rs 649 Order Now",
+      "depth": 35,
+      "nodeId": 8931
+    },
+    {
+      "ref": "e894",
+      "role": "button",
+      "name": "CHARGEBLAST.COM",
+      "depth": 39,
+      "nodeId": 6016
+    },
+    {
+      "ref": "e895",
+      "role": "button",
+      "name": "",
+      "depth": 39,
+      "nodeId": 6019
+    },
+    {
+      "ref": "e896",
+      "role": "button",
+      "name": "",
+      "depth": 39,
+      "nodeId": 6022
+    },
+    {
+      "ref": "e897",
+      "role": "button",
+      "name": "",
+      "depth": 39,
+      "nodeId": 6025
+    },
+    {
+      "ref": "e898",
+      "role": "button",
+      "name": "  ",
+      "depth": 36,
+      "nodeId": 6036
+    },
+    {
+      "ref": "e899",
+      "role": "button",
+      "name": "CHARGEBLAST.COM",
+      "depth": 39,
+      "nodeId": 6048
+    },
+    {
+      "ref": "e900",
+      "role": "button",
+      "name": "",
+      "depth": 39,
+      "nodeId": 6051
+    },
+    {
+      "ref": "e901",
+      "role": "button",
+      "name": "",
+      "depth": 39,
+      "nodeId": 6054
+    },
+    {
+      "ref": "e902",
+      "role": "button",
+      "name": "",
+      "depth": 39,
+      "nodeId": 6057
+    },
+    {
+      "ref": "e903",
+      "role": "button",
+      "name": "  ",
+      "depth": 36,
+      "nodeId": 6068
+    },
+    {
+      "ref": "e904",
+      "role": "button",
+      "name": "INSTAGRAM.COM",
+      "depth": 39,
+      "nodeId": 6183
+    },
+    {
+      "ref": "e905",
+      "role": "button",
+      "name": "Sabyasachi (@sabyasachiofficial) \u2022 Instagram photos and videos",
+      "depth": 39,
+      "nodeId": 6186
+    },
+    {
+      "ref": "e906",
+      "role": "button",
+      "name": "",
+      "depth": 39,
+      "nodeId": 6189
+    },
+    {
+      "ref": "e907",
+      "role": "button",
+      "name": "",
+      "depth": 39,
+      "nodeId": 6192
+    },
+    {
+      "ref": "e908",
+      "role": "button",
+      "name": "  ",
+      "depth": 36,
+      "nodeId": 6203
+    },
+    {
+      "ref": "e909",
+      "role": "button",
+      "name": "INSTAGRAM.COM",
+      "depth": 39,
+      "nodeId": 6215
+    },
+    {
+      "ref": "e910",
+      "role": "button",
+      "name": "Sabyasachi (@sabyasachiofficial) \u2022 Instagram photos and videos",
+      "depth": 39,
+      "nodeId": 6218
+    },
+    {
+      "ref": "e911",
+      "role": "button",
+      "name": "",
+      "depth": 39,
+      "nodeId": 6221
+    },
+    {
+      "ref": "e912",
+      "role": "button",
+      "name": "",
+      "depth": 39,
+      "nodeId": 6224
+    },
+    {
+      "ref": "e913",
+      "role": "button",
+      "name": "  ",
+      "depth": 36,
+      "nodeId": 6235
+    },
+    {
+      "ref": "e914",
+      "role": "button",
+      "name": "",
+      "depth": 39,
+      "nodeId": 8039
+    },
+    {
+      "ref": "e915",
+      "role": "button",
+      "name": "Polo na MultiOpticas",
+      "depth": 39,
+      "nodeId": 8042
+    },
+    {
+      "ref": "e916",
+      "role": "button",
+      "name": "",
+      "depth": 39,
+      "nodeId": 8045
+    },
+    {
+      "ref": "e917",
+      "role": "button",
+      "name": "",
+      "depth": 39,
+      "nodeId": 8048
+    },
+    {
+      "ref": "e918",
+      "role": "button",
+      "name": "  ",
+      "depth": 36,
+      "nodeId": 8059
+    },
+    {
+      "ref": "e919",
+      "role": "button",
+      "name": "QASHIDA.COM",
+      "depth": 39,
+      "nodeId": 8904
+    },
+    {
+      "ref": "e920",
+      "role": "button",
+      "name": "Cotton Stripe Pant",
+      "depth": 39,
+      "nodeId": 8907
+    },
+    {
+      "ref": "e921",
+      "role": "button",
+      "name": "Rs 649",
+      "depth": 39,
+      "nodeId": 8910
+    },
+    {
+      "ref": "e922",
+      "role": "button",
+      "name": "",
+      "depth": 39,
+      "nodeId": 8913
+    },
+    {
+      "ref": "e923",
+      "role": "button",
+      "name": "Rs 649",
+      "depth": 36,
+      "nodeId": 8924
+    },
+    {
+      "ref": "e924",
+      "role": "button",
+      "name": "QASHIDA.COM",
+      "depth": 39,
+      "nodeId": 8937
+    },
+    {
+      "ref": "e925",
+      "role": "button",
+      "name": "Cotton Stripe Pant",
+      "depth": 39,
+      "nodeId": 8940
+    },
+    {
+      "ref": "e926",
+      "role": "button",
+      "name": "Rs 649",
+      "depth": 39,
+      "nodeId": 8943
+    },
+    {
+      "ref": "e927",
+      "role": "button",
+      "name": "",
+      "depth": 39,
+      "nodeId": 8946
+    },
+    {
+      "ref": "e928",
+      "role": "button",
+      "name": "Rs 649",
+      "depth": 36,
+      "nodeId": 8957
+    },
+    {
+      "ref": "e929",
+      "role": "button",
+      "name": "Play Video",
+      "depth": 38,
+      "nodeId": 5850
+    },
+    {
+      "ref": "e930",
+      "role": "button",
+      "name": "Play",
+      "depth": 42,
+      "nodeId": 5857
+    },
+    {
+      "ref": "e931",
+      "role": "button",
+      "name": "Settings",
+      "depth": 43,
+      "nodeId": 5874
+    },
+    {
+      "ref": "e932",
+      "role": "button",
+      "name": "Enter full-screen",
+      "depth": 42,
+      "nodeId": 5879
+    },
+    {
+      "ref": "e933",
+      "role": "button",
+      "name": "Learn More",
+      "depth": 38,
+      "nodeId": 6029
+    },
+    {
+      "ref": "e934",
+      "role": "button",
+      "name": "Learn More",
+      "depth": 38,
+      "nodeId": 6061
+    },
+    {
+      "ref": "e935",
+      "role": "button",
+      "name": "Visit Instagram Profile",
+      "depth": 38,
+      "nodeId": 6196
+    },
+    {
+      "ref": "e936",
+      "role": "button",
+      "name": "Visit Instagram Profile",
+      "depth": 38,
+      "nodeId": 6228
+    },
+    {
+      "ref": "e937",
+      "role": "button",
+      "name": "Play Video",
+      "depth": 39,
+      "nodeId": 6969
+    },
+    {
+      "ref": "e938",
+      "role": "button",
+      "name": "Play",
+      "depth": 43,
+      "nodeId": 6976
+    },
+    {
+      "ref": "e939",
+      "role": "button",
+      "name": "Settings",
+      "depth": 44,
+      "nodeId": 6993
+    },
+    {
+      "ref": "e940",
+      "role": "button",
+      "name": "Enter full-screen",
+      "depth": 43,
+      "nodeId": 6998
+    },
+    {
+      "ref": "e941",
+      "role": "button",
+      "name": "Play Video",
+      "depth": 38,
+      "nodeId": 7482
+    },
+    {
+      "ref": "e942",
+      "role": "button",
+      "name": "Play",
+      "depth": 42,
+      "nodeId": 7489
+    },
+    {
+      "ref": "e943",
+      "role": "button",
+      "name": "Settings",
+      "depth": 43,
+      "nodeId": 7506
+    },
+    {
+      "ref": "e944",
+      "role": "button",
+      "name": "Enter full-screen",
+      "depth": 42,
+      "nodeId": 7511
+    },
+    {
+      "ref": "e945",
+      "role": "button",
+      "name": "Get Directions",
+      "depth": 38,
+      "nodeId": 8052
+    },
+    {
+      "ref": "e946",
+      "role": "button",
+      "name": "Play Video",
+      "depth": 39,
+      "nodeId": 8250
+    },
+    {
+      "ref": "e947",
+      "role": "button",
+      "name": "Play",
+      "depth": 43,
+      "nodeId": 8257
+    },
+    {
+      "ref": "e948",
+      "role": "button",
+      "name": "Settings",
+      "depth": 44,
+      "nodeId": 8274
+    },
+    {
+      "ref": "e949",
+      "role": "button",
+      "name": "Enter full-screen",
+      "depth": 43,
+      "nodeId": 8279
+    },
+    {
+      "ref": "e950",
+      "role": "button",
+      "name": "Play Video",
+      "depth": 38,
+      "nodeId": 8611
+    },
+    {
+      "ref": "e951",
+      "role": "button",
+      "name": "Play",
+      "depth": 42,
+      "nodeId": 8618
+    },
+    {
+      "ref": "e952",
+      "role": "button",
+      "name": "Settings",
+      "depth": 43,
+      "nodeId": 8635
+    },
+    {
+      "ref": "e953",
+      "role": "button",
+      "name": "Enter full-screen",
+      "depth": 42,
+      "nodeId": 8640
+    },
+    {
+      "ref": "e954",
+      "role": "button",
+      "name": "Order Now",
+      "depth": 38,
+      "nodeId": 8917
+    },
+    {
+      "ref": "e955",
+      "role": "button",
+      "name": "Order Now",
+      "depth": 38,
+      "nodeId": 8950
+    },
+    {
+      "ref": "e956",
+      "role": "StaticText",
+      "name": "0:00",
+      "depth": 40,
+      "nodeId": 9612
+    },
+    {
+      "ref": "e957",
+      "role": "StaticText",
+      "name": " / ",
+      "depth": 40,
+      "nodeId": 9613
+    },
+    {
+      "ref": "e958",
+      "role": "StaticText",
+      "name": "0:59",
+      "depth": 40,
+      "nodeId": 9614
+    },
+    {
+      "ref": "e959",
+      "role": "slider",
+      "name": "Change Position",
+      "depth": 40,
+      "value": "0",
+      "nodeId": 5864
+    },
+    {
+      "ref": "e960",
+      "role": "button",
+      "name": "Unmute",
+      "depth": 43,
+      "nodeId": 5892
+    },
+    {
+      "ref": "e961",
+      "role": "StaticText",
+      "name": "CHARGEBLAST.COM",
+      "depth": 41,
+      "nodeId": 9637
+    },
+    {
+      "ref": "e962",
+      "role": "StaticText",
+      "name": " ",
+      "depth": 39,
+      "nodeId": 9639
+    },
+    {
+      "ref": "e963",
+      "role": "StaticText",
+      "name": "CHARGEBLAST.COM",
+      "depth": 41,
+      "nodeId": 9640
+    },
+    {
+      "ref": "e964",
+      "role": "StaticText",
+      "name": " ",
+      "depth": 39,
+      "nodeId": 9642
+    },
+    {
+      "ref": "e965",
+      "role": "StaticText",
+      "name": "INSTAGRAM.COM",
+      "depth": 41,
+      "nodeId": 9662
+    },
+    {
+      "ref": "e966",
+      "role": "StaticText",
+      "name": "Sabyasachi (@sabyasachiofficial) \u2022 Instagram photos and videos",
+      "depth": 41,
+      "nodeId": 9663
+    },
+    {
+      "ref": "e967",
+      "role": "StaticText",
+      "name": " ",
+      "depth": 39,
+      "nodeId": 9665
+    },
+    {
+      "ref": "e968",
+      "role": "StaticText",
+      "name": "INSTAGRAM.COM",
+      "depth": 41,
+      "nodeId": 9666
+    },
+    {
+      "ref": "e969",
+      "role": "StaticText",
+      "name": "Sabyasachi (@sabyasachiofficial) \u2022 Instagram photos and videos",
+      "depth": 41,
+      "nodeId": 9667
+    },
+    {
+      "ref": "e970",
+      "role": "StaticText",
+      "name": " ",
+      "depth": 39,
+      "nodeId": 9669
+    },
+    {
+      "ref": "e971",
+      "role": "StaticText",
+      "name": "0:00",
+      "depth": 41,
+      "nodeId": 9771
+    },
+    {
+      "ref": "e972",
+      "role": "StaticText",
+      "name": " / ",
+      "depth": 41,
+      "nodeId": 9772
+    },
+    {
+      "ref": "e973",
+      "role": "StaticText",
+      "name": "0:37",
+      "depth": 41,
+      "nodeId": 9773
+    },
+    {
+      "ref": "e974",
+      "role": "slider",
+      "name": "Change Position",
+      "depth": 41,
+      "value": "0",
+      "nodeId": 6983
+    },
+    {
+      "ref": "e975",
+      "role": "button",
+      "name": "Unmute",
+      "depth": 44,
+      "nodeId": 7011
+    },
+    {
+      "ref": "e976",
+      "role": "StaticText",
+      "name": "0:00",
+      "depth": 40,
+      "nodeId": 9850
+    },
+    {
+      "ref": "e977",
+      "role": "StaticText",
+      "name": " / ",
+      "depth": 40,
+      "nodeId": 9851
+    },
+    {
+      "ref": "e978",
+      "role": "StaticText",
+      "name": "0:39",
+      "depth": 40,
+      "nodeId": 9852
+    },
+    {
+      "ref": "e979",
+      "role": "slider",
+      "name": "Change Position",
+      "depth": 40,
+      "value": "0",
+      "nodeId": 7496
+    },
+    {
+      "ref": "e980",
+      "role": "button",
+      "name": "Unmute",
+      "depth": 43,
+      "nodeId": 7524
+    },
+    {
+      "ref": "e981",
+      "role": "StaticText",
+      "name": "Polo na MultiOpticas",
+      "depth": 41,
+      "nodeId": 9954
+    },
+    {
+      "ref": "e982",
+      "role": "StaticText",
+      "name": " ",
+      "depth": 39,
+      "nodeId": 9956
+    },
+    {
+      "ref": "e983",
+      "role": "StaticText",
+      "name": "0:00",
+      "depth": 41,
+      "nodeId": 9974
+    },
+    {
+      "ref": "e984",
+      "role": "StaticText",
+      "name": " / ",
+      "depth": 41,
+      "nodeId": 9975
+    },
+    {
+      "ref": "e985",
+      "role": "StaticText",
+      "name": "0:45",
+      "depth": 41,
+      "nodeId": 9976
+    },
+    {
+      "ref": "e986",
+      "role": "slider",
+      "name": "Change Position",
+      "depth": 41,
+      "value": "0",
+      "nodeId": 8264
+    },
+    {
+      "ref": "e987",
+      "role": "button",
+      "name": "Unmute",
+      "depth": 44,
+      "nodeId": 8292
+    },
+    {
+      "ref": "e988",
+      "role": "StaticText",
+      "name": "0:00",
+      "depth": 40,
+      "nodeId": 10014
+    },
+    {
+      "ref": "e989",
+      "role": "StaticText",
+      "name": " / ",
+      "depth": 40,
+      "nodeId": 10015
+    },
+    {
+      "ref": "e990",
+      "role": "StaticText",
+      "name": "0:56",
+      "depth": 40,
+      "nodeId": 10016
+    },
+    {
+      "ref": "e991",
+      "role": "slider",
+      "name": "Change Position",
+      "depth": 40,
+      "value": "0",
+      "nodeId": 8625
+    },
+    {
+      "ref": "e992",
+      "role": "button",
+      "name": "Unmute",
+      "depth": 43,
+      "nodeId": 8653
+    },
+    {
+      "ref": "e993",
+      "role": "StaticText",
+      "name": "QASHIDA.COM",
+      "depth": 41,
+      "nodeId": 10055
+    },
+    {
+      "ref": "e994",
+      "role": "StaticText",
+      "name": "Cotton Stripe Pant",
+      "depth": 41,
+      "nodeId": 10056
+    },
+    {
+      "ref": "e995",
+      "role": "StaticText",
+      "name": "Rs 649",
+      "depth": 41,
+      "nodeId": 10057
+    },
+    {
+      "ref": "e996",
+      "role": "StaticText",
+      "name": "Rs 649",
+      "depth": 39,
+      "nodeId": 10059
+    },
+    {
+      "ref": "e997",
+      "role": "StaticText",
+      "name": "QASHIDA.COM",
+      "depth": 41,
+      "nodeId": 10060
+    },
+    {
+      "ref": "e998",
+      "role": "StaticText",
+      "name": "Cotton Stripe Pant",
+      "depth": 41,
+      "nodeId": 10061
+    },
+    {
+      "ref": "e999",
+      "role": "StaticText",
+      "name": "Rs 649",
+      "depth": 41,
+      "nodeId": 10062
+    },
+    {
+      "ref": "e1000",
+      "role": "StaticText",
+      "name": "Rs 649",
+      "depth": 39,
+      "nodeId": 10064
+    },
+    {
+      "ref": "e1001",
+      "role": "StaticText",
+      "name": "Learn More",
+      "depth": 43,
+      "nodeId": 9638
+    },
+    {
+      "ref": "e1002",
+      "role": "StaticText",
+      "name": "Learn More",
+      "depth": 43,
+      "nodeId": 9641
+    },
+    {
+      "ref": "e1003",
+      "role": "StaticText",
+      "name": "Visit Instagram Profile",
+      "depth": 43,
+      "nodeId": 9664
+    },
+    {
+      "ref": "e1004",
+      "role": "StaticText",
+      "name": "Visit Instagram Profile",
+      "depth": 43,
+      "nodeId": 9668
+    },
+    {
+      "ref": "e1005",
+      "role": "StaticText",
+      "name": "Get Directions",
+      "depth": 43,
+      "nodeId": 9955
+    },
+    {
+      "ref": "e1006",
+      "role": "StaticText",
+      "name": "Order Now",
+      "depth": 43,
+      "nodeId": 10058
+    },
+    {
+      "ref": "e1007",
+      "role": "StaticText",
+      "name": "Order Now",
+      "depth": 43,
+      "nodeId": 10063
+    },
+    {
+      "ref": "e1008",
+      "role": "slider",
+      "name": "Change volume",
+      "depth": 42,
+      "value": "1",
+      "nodeId": 5884
+    },
+    {
+      "ref": "e1009",
+      "role": "slider",
+      "name": "Change volume",
+      "depth": 43,
+      "value": "1",
+      "nodeId": 7003
+    },
+    {
+      "ref": "e1010",
+      "role": "slider",
+      "name": "Change volume",
+      "depth": 42,
+      "value": "1",
+      "nodeId": 7516
+    },
+    {
+      "ref": "e1011",
+      "role": "slider",
+      "name": "Change volume",
+      "depth": 43,
+      "value": "1",
+      "nodeId": 8284
+    },
+    {
+      "ref": "e1012",
+      "role": "slider",
+      "name": "Change volume",
+      "depth": 42,
+      "value": "1",
+      "nodeId": 8645
+    }
+  ],
+  "title": "Ad Library",
+  "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&is_targeted_country=false&media_type=all&q=Stripe&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc"
+}

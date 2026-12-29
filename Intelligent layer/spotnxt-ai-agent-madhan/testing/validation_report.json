@@ -1,0 +1,87 @@
+{
+  "test_summary": {
+    "campaigns_analyzed": 8,
+    "duration_seconds": 87.728412,
+    "status": "SUCCESS"
+  },
+  "final_report": {},
+  "objective_aware_issues": [
+    {
+      "issue": "Account-Wide Conversion Signal Failure: OFFSITE_CONVERSIONS Without a Promoted Object",
+      "campaign": "Account Level",
+      "root_cause": "All ad sets are set to optimize for OFFSITE_CONVERSIONS, but none have a configured promoted_object, pixel, app, page, or conversion event. This means Meta is being asked to find converters without being told what conversion asset or event defines success.",
+      "evidence": "Across every campaign and ad set, optimization_goal is OFFSITE_CONVERSIONS, billing_event is IMPRESSIONS, promoted_object is {type: 'none', summary: 'No promoted object configured'}, attribution_spec is empty, and conversion_specs are empty. The structural_issues list separately flags missing pixel/conversion tracking as critical for all Sales campaign ad sets.",
+      "fix": "In Ads Manager, rebuild or edit each conversion-focused ad set to select the correct Pixel or Dataset under Conversion Location, choose the specific conversion event such as Purchase, Lead, CompleteRegistration, or InitiateCheckout, verify the domain if required, and confirm the event is active in Events Manager. Do not run Sales campaigns until the promoted object and event are visible at ad set level.",
+      "impact": "Meta can begin optimizing toward real business outcomes instead of blind impression delivery, learning quality will improve, and reported ROAS/CPA data will become interpretable.",
+      "severity": "critical"
+    },
+    {
+      "issue": "Objective-Optimization Mismatch Across Traffic, Awareness, and App Promotion Campaigns",
+      "campaign": "TRAFFIC Campaign - Fatigue (2), TRAFFIC Campaign - Average (7), AWARENESS Campaign - Fatigue (6), APP_PROMOTION Campaign - Underperforming (4), APP_PROMOTION Campaign - Fatigue (8)",
+      "root_cause": "Campaign objectives are not aligned with their ad set optimization goal. Traffic, Awareness, and App Promotion campaigns are all configured to optimize for OFFSITE_CONVERSIONS, which conflicts with the intended algorithmic behavior of those objectives.",
+      "evidence": "Traffic campaigns camp_610222946839743 and camp_401964901818023 use objective TRAFFIC but every ad set has optimization_goal OFFSITE_CONVERSIONS. Awareness campaign camp_575609559443652 uses objective AWARENESS but also optimizes for OFFSITE_CONVERSIONS. App Promotion campaigns camp_835149948635230 and camp_432291701879833 use objective APP_PROMOTION but have no app promoted_object and still optimize for OFFSITE_CONVERSIONS.",
+      "fix": "For Traffic campaigns, choose Landing Page Views or Link Clicks only if the true goal is site visits. For Awareness, optimize for Reach, Impressions, or Ad Recall Lift depending on the awareness KPI. For App Promotion, configure the app, SDK/MMP event source, app store destination, and optimize for App Installs or in-app events. If the real goal is purchases/leads, pause these campaigns and rebuild them under Sales or Leads instead.",
+      "impact": "The delivery system will stop chasing the wrong behavioral proxy and will optimize toward the actual intended funnel stage.",
+      "severity": "critical"
+    },
+    {
+      "issue": "Possible Activation Bottleneck: Ads Lack Destination, Creative, CTA, and Tracking Metadata",
+      "campaign": "Account Level",
+      "root_cause": "The ad-level payload shows active ads but with empty destination_url, empty creative_id, unknown CTA, and no tracking or conversion specs. If this reflects the live account rather than an API permission/export limitation, these ads are structurally incapable of sending users to a meaningful destination or recording downstream actions.",
+      "evidence": "All listed ads show call_to_action_type: UNKNOWN, destination_url: '', creative_id: '', creative_name: '', tracking_specs: [], and conversion_specs: []. This pattern appears across all 50 ads, including Sales, Traffic, Awareness, and App Promotion campaigns.",
+      "fix": "Open several ads directly in Ads Manager and confirm whether each has an actual creative, valid destination URL, correct CTA, URL parameters, and pixel/app tracking enabled. If these fields are truly blank, recreate the ads using valid creatives, correct landing pages or app store links, explicit CTAs, and tracking parameters. If the API simply omitted creative fields, update the data pull to include creative, object_story_spec, asset_feed_spec, and tracking fields before diagnosing creative performance.",
+      "impact": "If this is a real configuration problem, fixing it will move the account from nominally active to actually capable of generating traffic, conversions, or app events. If it is only a data visibility issue, it will prevent false diagnosis.",
+      "severity": "critical"
+    },
+    {
+      "issue": "Severe Budget Fragmentation and Manual Budget Locking",
+      "campaign": "Account Level",
+      "root_cause": "The account is split across 8 active campaigns, 20 active ad sets, and roughly 50 active ads, with campaign budget optimization disabled everywhere. This forces spend into many separate learning pools instead of allowing Meta to concentrate budget behind the best combinations.",
+      "evidence": "campaign_budget_optimization is false on every campaign. Ad set daily budgets are manually assigned: several campaigns have 2-3 ad sets each at $20, $40, $80, or $200 per day. Campaigns named Fatigue, Average, and Underperforming are all running simultaneously against the same broad US audience.",
+      "fix": "Consolidate around fewer campaigns by business objective. For example, keep one Sales campaign for acquisition, one retargeting campaign if volume supports it, and one App campaign only if app promotion is truly a goal. Use Advantage Campaign Budget or fewer ad sets with materially different audiences/creative concepts. Pause duplicate ad sets that share the same targeting, placements, optimization, and funnel objective.",
+      "impact": "Spend will exit duplicated learning loops, auction overlap should fall, and the algorithm will get enough event density per ad set to make better optimization decisions.",
+      "severity": "warning"
+    },
+    {
+      "issue": "Duplicate Broad US Ad Sets Creating Auction Overlap, Not True Audience Testing",
+      "campaign": "Account Level",
+      "root_cause": "Most ad sets appear structurally identical: US, age 18-65, all genders, no interests, no custom audiences, no lookalikes, automatic placements, and home location only. Because the targeting is the same, the account is not testing audiences; it is splitting budget across duplicate delivery paths.",
+      "evidence": "Every ad set targeting summary is 'Age 18-65 \u00b7 Countries: US'. interest_count is 0, custom_audiences is empty, has_custom_audience is false, has_lookalike is false, publisher_platforms and placement fields are empty with is_automatic_placement true. This repeats across Sales, Traffic, Awareness, and App campaigns.",
+      "fix": "Do not create multiple ad sets unless each has a distinct role. Use one broad acquisition ad set when the pixel/event setup is healthy, one retargeting ad set for high-intent audiences, and possibly one lookalike or high-intent interest stack if justified. Exclude purchasers/leads from acquisition once tracking is fixed.",
+      "impact": "Testing becomes interpretable, frequency and overlap become easier to control, and budget is less likely to bid against itself.",
+      "severity": "warning"
+    },
+    {
+      "issue": "Misleading 'Fatigue' Diagnosis Without Frequency, CTR, CPM, or Time Data",
+      "campaign": "SALES Campaign - Fatigue (1), TRAFFIC Campaign - Fatigue (2), SALES Campaign - Fatigue (3), AWARENESS Campaign - Fatigue (6), APP_PROMOTION Campaign - Fatigue (8)",
+      "root_cause": "Several campaigns are labeled as fatigue campaigns, but the provided data contains no frequency, impressions, CPM trend, CTR trend, creative-level spend, days running, or conversion-rate decay. The visible architecture suggests structural duplication and tracking failure before creative fatigue can be credibly diagnosed.",
+      "evidence": "days_running is null for all campaigns, aggregated_signals is empty, and no performance metrics are provided. Campaign names include 'Fatigue', but all active ad sets use the same broad US targeting and the same OFFSITE_CONVERSIONS optimization with no promoted object.",
+      "fix": "Pull a 7-day, 14-day, and 30-day breakdown by ad with spend, impressions, reach, frequency, CPM, CTR, CPC, landing page views, conversion events, CPA, ROAS, and first-launch date. Only classify creative fatigue if frequency is rising, CTR is falling, CPM or CPA is rising, and performance decay is concentrated in specific creatives after meaningful spend.",
+      "impact": "Prevents replacing creatives unnecessarily when the deeper issue is campaign architecture and missing optimization signals.",
+      "severity": "info"
+    },
+    {
+      "issue": "Sales Campaigns Cannot Reliably Optimize or Attribute Revenue",
+      "campaign": "SALES Campaign - Fatigue (1), SALES Campaign - Fatigue (3), SALES Campaign - Average (5)",
+      "root_cause": "The Sales campaigns are using the correct high-level objective for purchases or revenue, but their ad sets have no pixel/conversion event configured. The objective is therefore not operationalized at the ad set level.",
+      "evidence": "Sales campaigns camp_876755225695057, camp_601423703157316, and camp_377485728077125 are objective SALES. Their ad sets all show optimization_goal OFFSITE_CONVERSIONS but promoted_object type 'none'. The structural_issues array flags missing pixel/conversion tracking as critical for all 8 Sales ad sets.",
+      "fix": "For each Sales campaign, select Website as the conversion location, attach the correct Pixel/Dataset, select the purchase or lead event, verify Aggregated Event Measurement/domain setup if relevant, and confirm test events fire from the landing page. Then relaunch with fewer ad sets and enough budget per ad set to generate conversion volume.",
+      "impact": "Sales campaigns will become revenue-seeking campaigns rather than broad impression-buying campaigns with a sales label.",
+      "severity": "critical"
+    },
+    {
+      "issue": "App Promotion Campaigns Missing App Infrastructure",
+      "campaign": "APP_PROMOTION Campaign - Underperforming (4), APP_PROMOTION Campaign - Fatigue (8)",
+      "root_cause": "The App Promotion campaigns do not show an app, SDK, MMP, app store URL, or app event promoted object. App campaigns require app-specific infrastructure to optimize for installs or in-app events.",
+      "evidence": "Both App Promotion campaigns have objective APP_PROMOTION, but every app ad set shows destination_type UNKNOWN and promoted_object {type: 'none', summary: 'No promoted object configured'}. Ads also show destination_url blank and call_to_action_type UNKNOWN.",
+      "fix": "Connect the app in Events Manager, verify SDK or MMP integration, configure app events, select the app at ad set level, choose optimization for App Installs or a qualified in-app event, and ensure ads link to the correct app store destination.",
+      "impact": "The campaigns can begin finding users likely to install or complete in-app actions instead of behaving like broken offsite conversion campaigns.",
+      "severity": "critical"
+    }
+  ],
+  "creative_insights": [],
+  "anomalies": [],
+  "trend_analysis": {},
+  "google_quality_score": {},
+  "clarifications": []
+}

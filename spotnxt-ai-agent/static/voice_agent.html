@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpotNXT Voice Agent</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0a0a0f;
+            color: #e0e0e0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        /* Animated background gradient */
+        body::before {
+            content: '';
+            position: fixed;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at 30% 50%, rgba(59, 130, 246, 0.08) 0%, transparent 50%),
+                        radial-gradient(circle at 70% 50%, rgba(139, 92, 246, 0.06) 0%, transparent 50%);
+            animation: bgPulse 8s ease-in-out infinite alternate;
+            z-index: -1;
+        }
+
+        @keyframes bgPulse {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(-5%, 5%) scale(1.1); }
+        }
+
+        .container {
+            text-align: center;
+            max-width: 500px;
+            width: 90%;
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 2.5rem;
+        }
+
+        /* Mic button */
+        .mic-wrapper {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 2rem;
+        }
+
+        .mic-ring {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 2px solid rgba(59, 130, 246, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .mic-ring.active {
+            border-color: rgba(59, 130, 246, 0.6);
+            animation: ringPulse 1.5s ease-in-out infinite;
+        }
+
+        .mic-ring.listening {
+            border-color: rgba(34, 197, 94, 0.6);
+            animation: ringPulse 0.8s ease-in-out infinite;
+        }
+
+        @keyframes ringPulse {
+            0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+            50% { transform: translate(-50%, -50%) scale(1.15); opacity: 0.5; }
+        }
+
+        .mic-btn {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: none;
+            background: linear-gradient(135deg, #1e293b, #334155);
+            color: #94a3b8;
+            font-size: 2.2rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4),
+                        inset 0 1px 0 rgba(255, 255, 255, 0.05);
+        }
+
+        .mic-btn:hover {
+            background: linear-gradient(135deg, #1e3a5f, #3b4f6b);
+            color: #3b82f6;
+            transform: scale(1.05);
+        }
+
+        .mic-btn.active {
+            background: linear-gradient(135deg, #1e40af, #3b82f6);
+            color: #fff;
+            box-shadow: 0 0 40px rgba(59, 130, 246, 0.3);
+        }
+
+        .mic-btn.listening {
+            background: linear-gradient(135deg, #166534, #22c55e);
+            color: #fff;
+        }
+
+        /* Status */
+        .status {
+            font-size: 0.8rem;
+            color: #64748b;
+            margin-bottom: 2rem;
+            min-height: 1.2rem;
+            transition: color 0.3s;
+        }
+
+        .status.connected { color: #22c55e; }
+        .status.error { color: #ef4444; }
+
+        /* Transcript area */
+        .transcript-area {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 16px;
+            padding: 1.2rem;
+            max-height: 300px;
+            overflow-y: auto;
+            text-align: left;
+            backdrop-filter: blur(10px);
+        }
+
+        .transcript-area::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .transcript-area::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 2px;
+        }
+
+        .msg {
+            margin-bottom: 0.8rem;
+            padding: 0.6rem 0.8rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            line-height: 1.4;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(5px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .msg.user {
+            background: rgba(59, 130, 246, 0.1);
+            border-left: 3px solid #3b82f6;
+            color: #93c5fd;
+        }
+
+        .msg.ai {
+            background: rgba(139, 92, 246, 0.1);
+            border-left: 3px solid #8b5cf6;
+            color: #c4b5fd;
+        }
+
+        .msg.system {
+            background: rgba(34, 197, 94, 0.08);
+            border-left: 3px solid #22c55e;
+            color: #86efac;
+            font-size: 0.75rem;
+        }
+
+        .msg .label {
+            font-weight: 600;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.2rem;
+            opacity: 0.7;
+        }
+
+        /* Text input fallback */
+        .text-input-row {
+            display: flex;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .text-input-row input {
+            flex: 1;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 0.7rem 1rem;
+            color: #e0e0e0;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        .text-input-row input:focus {
+            border-color: rgba(59, 130, 246, 0.5);
+        }
+
+        .text-input-row button {
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+            border: none;
+            border-radius: 10px;
+            padding: 0 1.2rem;
+            color: white;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            cursor: pointer;
+            transition: opacity 0.3s;
+        }
+
+        .text-input-row button:hover { opacity: 0.85; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>SpotNXT Voice Agent</h1>
+        <p class="subtitle">Talk to your AI marketing assistant</p>
+
+        <div class="mic-wrapper">
+            <div class="mic-ring" id="micRing"></div>
+            <button class="mic-btn" id="micBtn" onclick="toggleMic()">🎙️</button>
+        </div>
+
+        <p class="status" id="status">Click the mic to connect</p>
+
+        <div class="transcript-area" id="transcript"></div>
+
+        <div class="text-input-row">
+            <input type="text" id="textInput" placeholder="Or type a message..." onkeydown="if(event.key==='Enter')sendText()">
+            <button onclick="sendText()">Send</button>
+        </div>
+    </div>
+
+    <script>
+        const WS_URL = `ws://${location.hostname}:8000/api/voice-agent/ws`;
+
+        let ws = null;
+        let audioContext = null;
+        let mediaStream = null;
+        let processor = null;
+        let isConnected = false;
+        let isRecording = false;
+
+        const micBtn = document.getElementById('micBtn');
+        const micRing = document.getElementById('micRing');
+        const statusEl = document.getElementById('status');
+        const transcriptEl = document.getElementById('transcript');
+
+        // ── UI Helpers ─────────────────────────────────────────────────
+
+        function setStatus(text, cls = '') {
+            statusEl.textContent = text;
+            statusEl.className = 'status ' + cls;
+        }
+
+        function addMessage(text, type = 'system') {
+            const labels = { user: 'You', ai: 'SpotNXT', system: 'System' };
+            const div = document.createElement('div');
+            div.className = `msg ${type}`;
+            div.innerHTML = `<div class="label">${labels[type] || type}</div>${text}`;
+            transcriptEl.appendChild(div);
+            transcriptEl.scrollTop = transcriptEl.scrollHeight;
+        }
+
+        // ── WebSocket Connection ───────────────────────────────────────
+
+        function connect() {
+            if (ws && ws.readyState === WebSocket.OPEN) return;
+
+            ws = new WebSocket(WS_URL);
+
+            ws.onopen = () => {
+                isConnected = true;
+                setStatus('Connected — start speaking!', 'connected');
+                addMessage('Voice agent connected. Say something!', 'system');
+            };
+
+            ws.onmessage = (event) => {
+                const msg = JSON.parse(event.data);
+
+                switch (msg.type) {
+                    case 'audio':
+                        playAudio(msg.data);
+                        break;
+                    case 'transcript':
+                        // AI response text (streaming)
+                        updateAiTranscript(msg.text);
+                        break;
+                    case 'user_transcript':
+                        addMessage(msg.text, 'user');
+                        break;
+                    case 'status':
+                        handleStatus(msg.message);
+                        break;
+                    case 'error':
+                        setStatus(`Error: ${msg.message}`, 'error');
+                        addMessage(msg.message, 'system');
+                        break;
+                }
+            };
+
+            ws.onclose = () => {
+                isConnected = false;
+                setStatus('Disconnected');
+                micBtn.classList.remove('active', 'listening');
+                micRing.classList.remove('active', 'listening');
+            };
+
+            ws.onerror = (err) => {
+                console.error('WebSocket error:', err);
+                setStatus('Connection error', 'error');
+            };
+        }
+
+        function handleStatus(message) {
+            switch (message) {
+                case 'listening':
+                    setStatus('Listening...', 'connected');
+                    micBtn.classList.add('listening');
+                    micRing.classList.add('listening');
+                    break;
+                case 'processing':
+                    setStatus('Processing...', 'connected');
+                    micBtn.classList.remove('listening');
+                    micRing.classList.remove('listening');
+                    break;
+                case 'ready':
+                    setStatus('Ready — speak again!', 'connected');
+                    finalizeAiTranscript();
+                    break;
+                default:
+                    setStatus(message, 'connected');
+            }
+        }
+
+        // ── Streaming AI Transcript ────────────────────────────────────
+
+        let currentAiMsg = null;
+        let currentAiText = '';
+
+        function updateAiTranscript(delta) {
+            if (!currentAiMsg) {
+                currentAiMsg = document.createElement('div');
+                currentAiMsg.className = 'msg ai';
+                currentAiMsg.innerHTML = '<div class="label">SpotNXT</div>';
+                transcriptEl.appendChild(currentAiMsg);
+                currentAiText = '';
+            }
+            currentAiText += delta;
+            currentAiMsg.innerHTML = `<div class="label">SpotNXT</div>${currentAiText}`;
+            transcriptEl.scrollTop = transcriptEl.scrollHeight;
+        }
+
+        function finalizeAiTranscript() {
+            currentAiMsg = null;
+            currentAiText = '';
+        }
+
+        // ── Audio Playback ─────────────────────────────────────────────
+
+        let audioQueue = [];
+        let isPlaying = false;
+
+        function playAudio(base64Data) {
+            if (!audioContext) {
+                audioContext = new (window.AudioContext || window.webkitAudioContext)({
+                    sampleRate: 24000,
+                });
+            }
+
+            // Decode base64 to PCM16 bytes
+            const binaryStr = atob(base64Data);
+            const bytes = new Uint8Array(binaryStr.length);
+            for (let i = 0; i < binaryStr.length; i++) {
+                bytes[i] = binaryStr.charCodeAt(i);
+            }
+
+            // Convert PCM16 to Float32 for Web Audio API
+            const int16 = new Int16Array(bytes.buffer);
+            const float32 = new Float32Array(int16.length);
+            for (let i = 0; i < int16.length; i++) {
+                float32[i] = int16[i] / 32768.0;
+            }
+
+            // Create audio buffer and play
+            const buffer = audioContext.createBuffer(1, float32.length, 24000);
+            buffer.getChannelData(0).set(float32);
+
+            audioQueue.push(buffer);
+            if (!isPlaying) processAudioQueue();
+        }
+
+        function processAudioQueue() {
+            if (audioQueue.length === 0) {
+                isPlaying = false;
+                return;
+            }
+            isPlaying = true;
+            const buffer = audioQueue.shift();
+            const source = audioContext.createBufferSource();
+            source.buffer = buffer;
+            source.connect(audioContext.destination);
+            source.onended = processAudioQueue;
+            source.start();
+        }
+
+        // ── Microphone Capture ─────────────────────────────────────────
+
+        async function startMic() {
+            if (!audioContext) {
+                audioContext = new (window.AudioContext || window.webkitAudioContext)({
+                    sampleRate: 24000,
+                });
+            }
+
+            mediaStream = await navigator.mediaDevices.getUserMedia({
+                audio: {
+                    sampleRate: 24000,
+                    channelCount: 1,
+                    echoCancellation: true,
+                    noiseSuppression: true,
+                },
+            });
+
+            const source = audioContext.createMediaStreamSource(mediaStream);
+
+            // Use ScriptProcessorNode (simple, widely supported)
+            processor = audioContext.createScriptProcessor(4096, 1, 1);
+            processor.onaudioprocess = (e) => {
+                if (!isRecording || !ws || ws.readyState !== WebSocket.OPEN) return;
+
+                const float32 = e.inputBuffer.getChannelData(0);
+
+                // Convert Float32 → PCM16
+                const int16 = new Int16Array(float32.length);
+                for (let i = 0; i < float32.length; i++) {
+                    const s = Math.max(-1, Math.min(1, float32[i]));
+                    int16[i] = s < 0 ? s * 0x8000 : s * 0x7fff;
+                }
+
+                // Encode to base64
+                const bytes = new Uint8Array(int16.buffer);
+                let binary = '';
+                for (let i = 0; i < bytes.length; i++) {
+                    binary += String.fromCharCode(bytes[i]);
+                }
+                const base64 = btoa(binary);
+
+                // Send to server
+                ws.send(JSON.stringify({ type: 'audio', data: base64 }));
+            };
+
+            source.connect(processor);
+            processor.connect(audioContext.destination);
+            isRecording = true;
+        }
+
+        function stopMic() {
+            isRecording = false;
+            if (processor) {
+                processor.disconnect();
+                processor = null;
+            }
+            if (mediaStream) {
+                mediaStream.getTracks().forEach(t => t.stop());
+                mediaStream = null;
+            }
+        }
+
+        // ── Toggle Mic ─────────────────────────────────────────────────
+
+        async function toggleMic() {
+            if (!isConnected) {
+                connect();
+                await new Promise(r => setTimeout(r, 1000));
+                if (!isConnected) return;
+            }
+
+            if (isRecording) {
+                stopMic();
+                micBtn.classList.remove('active');
+                micRing.classList.remove('active');
+                setStatus('Mic off — click to resume', 'connected');
+            } else {
+                await startMic();
+                micBtn.classList.add('active');
+                micRing.classList.add('active');
+                setStatus('Listening...', 'connected');
+            }
+        }
+
+        // ── Text Input ─────────────────────────────────────────────────
+
+        function sendText() {
+            const input = document.getElementById('textInput');
+            const text = input.value.trim();
+            if (!text) return;
+
+            if (!isConnected) {
+                connect();
+                setTimeout(() => {
+                    if (ws && ws.readyState === WebSocket.OPEN) {
+                        ws.send(JSON.stringify({ type: 'text', text }));
+                        addMessage(text, 'user');
+                    }
+                }, 1500);
+            } else {
+                ws.send(JSON.stringify({ type: 'text', text }));
+                addMessage(text, 'user');
+            }
+            input.value = '';
+        }
+    </script>
+</body>
+</html>

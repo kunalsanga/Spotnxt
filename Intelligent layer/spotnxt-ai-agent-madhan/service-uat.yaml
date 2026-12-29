@@ -1,0 +1,171 @@
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: spotnxt-agent-uat
+  namespace: "339071707638"
+  labels:
+    cloud.googleapis.com/location: asia-east1
+
+spec:
+  template:
+    metadata:
+      annotations:
+        run.googleapis.com/launch-stage: BETA
+        run.googleapis.com/vpc-access-connector: spotnxt-connector-6
+        run.googleapis.com/vpc-access-egress: all-traffic
+
+    spec:
+      serviceAccountName: spotnxt-agent-sa@spotnxt-backend-478309.iam.gserviceaccount.com
+
+      # ---- Runtime ----
+      containerConcurrency: 1
+      timeoutSeconds: 300
+
+      containers:
+      - name: spotnxt-agent
+        image: asia-east1-docker.pkg.dev/spotnxt-backend-478309/spotnxt-repo/spotnxt-agent:1.0.7-uat
+
+        ports:
+        - containerPort: 8080
+
+        # =========================
+        # ENVIRONMENT VARIABLES
+        # =========================
+        env:
+
+        # ---- App Environment ----
+        - name: ENV
+          value: uat
+
+        # ---- Application URLs ----
+        - name: BACKEND_URL
+          value: https://uat.backend.spotnxt.com
+
+        - name: FRONTEND_URL
+          value: http://localhost:3000
+
+        # ---- OAuth Redirect URIs ----
+        - name: GOOGLE_REDIRECT_URI
+          value: https://uat.backend.spotnxt.com/api/auth/google/callback
+
+        - name: META_REDIRECT_URI
+          value: https://uat.backend.spotnxt.com/api/auth/meta/callback
+
+        # ---- OAuth Client IDs (PUBLIC) ----
+        - name: GOOGLE_CLIENT_ID
+          value: 770629810524-tei325c4197b91fjeri0ufuubelev25v.apps.googleusercontent.com
+
+        - name: META_CLIENT_ID
+          value: "718856270539067"
+
+        # ---- Azure OpenAI (NON-SECRET CONFIG) ----
+        - name: AZURE_OPENAI_ENDPOINT
+          value: https://patelpriyankajethwa-594-resource.cognitiveservices.azure.com/
+
+        - name: AZURE_API_VERSION
+          value: "2025-01-01-preview"
+
+        - name: AZURE_FAST_MODEL_DEPLOYMENT
+          value: gpt-4.1-nano
+
+        - name: AZURE_POWERFUL_MODEL_DEPLOYMENT
+          value: gpt-4.1-nano
+
+        # ---- Embeddings ----
+        - name: AZURE_OPENAI_EMBED_ENDPOINT
+          value: https://patelpriyankajethwa-594-resource.cognitiveservices.azure.com/
+
+        - name: AZURE_OPENAI_EMBED_API_VERSION
+          value: "2023-05-15"
+
+        - name: AZURE_OPENAI_EMBED_DEPLOYMENT_NAME
+          value: text-embedding-ada-002
+
+        # ---- AI System Prompt ----
+        - name: SYSTEM_PROMPT
+          value: "You are an expert AI assistant for Meta Ads analysis and optimization."
+
+        # ---- Paynimo (PARTIAL NON-SECRET) ----
+        - name: PAYNIMO_MERCHANT_ID
+          value: T1085846
+
+        - name: PAYNIMO_SCHEME
+          value: FIRST
+
+        # =========================
+        # SECRETS (GCP SECRET MANAGER)
+        # =========================
+
+        # ---- Database ----
+        - name: SYNC_DATABASE_URL
+          valueFrom:
+            secretKeyRef:
+              name: uat-sync-db-url
+              key: latest
+
+        - name: ASYNC_DATABASE_URL
+          valueFrom:
+            secretKeyRef:
+              name: uat-async-db-url
+              key: latest
+
+        # ---- Security ----
+        - name: JWT_SECRET
+          valueFrom:
+            secretKeyRef:
+              name: uat-jwt-secret
+              key: latest
+
+        # ---- OAuth Secrets ----
+        - name: GOOGLE_CLIENT_SECRET
+          valueFrom:
+            secretKeyRef:
+              name: uat-google-client-secret
+              key: latest
+
+        - name: META_CLIENT_SECRET
+          valueFrom:
+            secretKeyRef:
+              name: uat-meta-client-secret
+              key: latest
+
+        # ---- Azure OpenAI Secrets ----
+        - name: AZURE_OPENAI_KEY
+          valueFrom:
+            secretKeyRef:
+              name: uat-azure-openai-key
+              key: latest
+
+        - name: AZURE_OPENAI_EMBED_KEY
+          valueFrom:
+            secretKeyRef:
+              name: uat-azure-openai-embed-key
+              key: latest
+
+        # ---- Paynimo Secrets ----
+        - name: PAYNIMO_ENCRYPTION_KEY
+          valueFrom:
+            secretKeyRef:
+              name: uat-paynimo-key
+              key: latest
+
+        - name: PAYNIMO_ENCRYPTION_IV
+          valueFrom:
+            secretKeyRef:
+              name: uat-paynimo-iv
+              key: latest
+
+        # =========================
+        # RESOURCES
+        # =========================
+        resources:
+          limits:
+            cpu: "500m"
+            memory: "512Mi"
+
+  # =========================
+  # TRAFFIC
+  # =========================
+  traffic:
+  - percent: 100
+    latestRevision: true

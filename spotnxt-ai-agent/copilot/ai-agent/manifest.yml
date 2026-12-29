@@ -1,0 +1,74 @@
+# The manifest for the "ai-agent" service.
+name: ai-agent
+type: Load Balanced Web Service
+
+# ---------------------------------------------------------
+# 1. NETWORK & TRAFFIC
+# ---------------------------------------------------------
+http:
+  path: '/'
+  healthcheck: '/'
+  port: 8080 
+
+image:
+  build: Dockerfile
+  port: 8080
+
+# ---------------------------------------------------------
+# 2. RESOURCES (CPU/RAM)
+# ---------------------------------------------------------
+# 256/512 is very small for Python AI apps. I increased it slightly.
+cpu: 512       # 0.5 vCPU
+memory: 1024   # 1 GB RAM
+count: 1
+exec: true
+
+# ---------------------------------------------------------
+# 3. ENVIRONMENT VARIABLES (Non-Sensitive)
+# ---------------------------------------------------------
+variables:
+  ENV: "uat"
+  FRONTEND_URL: "http://localhost:3000"
+  
+  # Azure Config (Endpoints/Versions are usually safe to be plain text)
+  AZURE_API_VERSION: "2025-01-01-preview"
+  AZURE_FAST_MODEL_DEPLOYMENT: "gpt-5-nano"
+  AZURE_POWERFUL_MODEL_DEPLOYMENT: "gpt-5-nano"
+  AZURE_OPENAI_EMBED_API_VERSION: "2023-05-15"
+  AZURE_OPENAI_EMBED_DEPLOYMENT_NAME: "text-embedding-ada-002"
+  
+  # AWS & Third Party Config
+  AWS_DEFAULT_REGION: "ap-south-1"
+  S3_BUCKET_NAME: "agency-creative-assets-prod-v1"
+  PAYNIMO_MERCHANT_ID: "T1085846"
+  PAYNIMO_SCHEME: "FIRST"
+  MIN_DAYS_ACTIVE: "4"
+
+# ---------------------------------------------------------
+# 4. SECRETS (Passwords & Keys)
+# ---------------------------------------------------------
+# These values will be pulled from AWS Systems Manager at runtime.
+secrets:
+  # Database (Supabase)
+  SYNC_DATABASE_URL: /copilot/${COPILOT_APPLICATION_NAME}/${COPILOT_ENVIRONMENT_NAME}/secrets/SYNC_DATABASE_URL
+  ASYNC_DATABASE_URL: /copilot/${COPILOT_APPLICATION_NAME}/${COPILOT_ENVIRONMENT_NAME}/secrets/ASYNC_DATABASE_URL
+  
+  # Azure Secrets
+  AZURE_OPENAI_KEY: /copilot/${COPILOT_APPLICATION_NAME}/${COPILOT_ENVIRONMENT_NAME}/secrets/AZURE_OPENAI_KEY
+  AZURE_OPENAI_ENDPOINT: /copilot/${COPILOT_APPLICATION_NAME}/${COPILOT_ENVIRONMENT_NAME}/secrets/AZURE_OPENAI_ENDPOINT
+  AZURE_OPENAI_EMBED_KEY: /copilot/${COPILOT_APPLICATION_NAME}/${COPILOT_ENVIRONMENT_NAME}/secrets/AZURE_OPENAI_EMBED_KEY
+  AZURE_OPENAI_EMBED_ENDPOINT: /copilot/${COPILOT_APPLICATION_NAME}/${COPILOT_ENVIRONMENT_NAME}/secrets/AZURE_OPENAI_EMBED_ENDPOINT
+
+  # AWS Credentials
+  AWS_ACCESS_KEY_ID: /copilot/${COPILOT_APPLICATION_NAME}/${COPILOT_ENVIRONMENT_NAME}/secrets/AWS_ACCESS_KEY_ID
+  AWS_SECRET_ACCESS_KEY: /copilot/${COPILOT_APPLICATION_NAME}/${COPILOT_ENVIRONMENT_NAME}/secrets/AWS_SECRET_ACCESS_KEY
+  
+  # Auth & Payment Secrets
+  GOOGLE_CLIENT_ID: /copilot/${COPILOT_APPLICATION_NAME}/${COPILOT_ENVIRONMENT_NAME}/secrets/GOOGLE_CLIENT_ID
+  GOOGLE_CLIENT_SECRET: /copilot/${COPILOT_APPLICATION_NAME}/${COPILOT_ENVIRONMENT_NAME}/secrets/GOOGLE_CLIENT_SECRET
+  META_CLIENT_ID: /copilot/${COPILOT_APPLICATION_NAME}/${COPILOT_ENVIRONMENT_NAME}/secrets/META_CLIENT_ID
+  META_CLIENT_SECRET: /copilot/${COPILOT_APPLICATION_NAME}/${COPILOT_ENVIRONMENT_NAME}/secrets/META_CLIENT_SECRET
+  META_ACCESS_TOKEN: /copilot/${COPILOT_APPLICATION_NAME}/${COPILOT_ENVIRONMENT_NAME}/secrets/META_ACCESS_TOKEN
+  JWT_SECRET: /copilot/${COPILOT_APPLICATION_NAME}/${COPILOT_ENVIRONMENT_NAME}/secrets/JWT_SECRET
+  PAYNIMO_ENCRYPTION_KEY: /copilot/${COPILOT_APPLICATION_NAME}/${COPILOT_ENVIRONMENT_NAME}/secrets/PAYNIMO_ENCRYPTION_KEY
+  PAYNIMO_ENCRYPTION_IV: /copilot/${COPILOT_APPLICATION_NAME}/${COPILOT_ENVIRONMENT_NAME}/secrets/PAYNIMO_ENCRYPTION_IV

@@ -1,0 +1,52 @@
+Revision: 0333d63569b2
+Parent: b6587a40c5e9
+Message: add_meta_audiences_async_jobs_pixel_id
+--------------------
+Revision: b6587a40c5e9
+Parent: c6d7e8f90123
+Message: Add Google Ads models
+--------------------
+Revision: c6d7e8f90123
+Parent: ('b422d76352c3', 'b5c6d7e8f901')
+Message: merge campaign_creation and user_columns heads
+--------------------
+Revision: b422d76352c3
+Parent: a1b2c3d4e5f6
+Message: add_missing_user_columns_fixed_v2
+--------------------
+Revision: b5c6d7e8f901
+Parent: a1b2c3d4e5f6
+Message: add campaign creation tables (campaign_publish_log, image_upload_registry, policy_violation_log)
+--------------------
+Revision: a1b2c3d4e5f6
+Parent: 72b78a62425d
+Message: add admin API tables (admin_users, partners, activity_logs)
+--------------------
+Revision: 72b78a62425d
+Parent: e0477fc7aa66
+Message: add ad_set_daily_summary table2
+--------------------
+Revision: e0477fc7aa66
+Parent: 32bcd35b9a8e
+Message: add ad_set_daily_summary
+--------------------
+Revision: 32bcd35b9a8e
+Parent: 7419cd98f7f6
+Message: add_meta_ads_creative_library_ad_daily_summary
+--------------------
+Revision: 7419cd98f7f6
+Parent: ('2d8fcb1a078d', '34ecb7bd5519')
+Message: merge heads
+--------------------
+Revision: 2d8fcb1a078d
+Parent: None
+Message: initial schema
+--------------------
+Revision: 34ecb7bd5519
+Parent: edbeae632704
+Message: apply_missing_columns
+--------------------
+Revision: edbeae632704
+Parent: None
+Message: hard_reset_schema
+--------------------

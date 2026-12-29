@@ -1,0 +1,498 @@
+{
+    "info": {
+        "name": "SpotNxt Admin API",
+        "description": "Complete Admin API endpoints for SpotNxt Dashboard - 39 endpoints",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "variable": [
+        {
+            "key": "base_url",
+            "value": "http://localhost:8000/api"
+        },
+        {
+            "key": "admin_token",
+            "value": ""
+        },
+        {
+            "key": "user_token",
+            "value": ""
+        }
+    ],
+    "auth": {
+        "type": "bearer",
+        "bearer": [
+            {
+                "key": "token",
+                "value": "{{admin_token}}"
+            }
+        ]
+    },
+    "item": [
+        {
+            "name": "Auth",
+            "item": [
+                {
+                    "name": "User Signup",
+                    "request": {
+                        "auth": {
+                            "type": "noauth"
+                        },
+                        "method": "POST",
+                        "url": "{{base_url}}/auth/signup",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"email\": \"user@test.com\", \"password\": \"password123\", \"fullName\": \"Test User\", \"confirmPassword\": \"password123\"}"
+                        }
+                    }
+                },
+                {
+                    "name": "User Signin",
+                    "request": {
+                        "auth": {
+                            "type": "noauth"
+                        },
+                        "method": "POST",
+                        "url": "{{base_url}}/auth/signin",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"email\": \"user@test.com\", \"password\": \"password123\"}"
+                        }
+                    }
+                },
+                {
+                    "name": "Forgot Password",
+                    "request": {
+                        "auth": {
+                            "type": "noauth"
+                        },
+                        "method": "POST",
+                        "url": "{{base_url}}/auth/forgot-password",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"email\": \"user@test.com\"}"
+                        }
+                    }
+                },
+                {
+                    "name": "Get Current User",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/auth/me",
+                        "auth": {
+                            "type": "bearer",
+                            "bearer": [
+                                {
+                                    "key": "token",
+                                    "value": "{{user_token}}"
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "Admin Login",
+                    "request": {
+                        "auth": {
+                            "type": "noauth"
+                        },
+                        "method": "POST",
+                        "url": "{{base_url}}/admin/auth/login",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"email\": \"admin@spotnxt.com\", \"password\": \"admin123\"}"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Overview",
+            "item": [
+                {
+                    "name": "Get Metrics",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/overview/metrics"
+                    }
+                },
+                {
+                    "name": "Get Acquisition Trend",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/overview/acquisition-trend?period=daily"
+                    }
+                },
+                {
+                    "name": "Get Funnel",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/overview/funnel"
+                    }
+                },
+                {
+                    "name": "Get Channel Efficiency",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/overview/channel-efficiency"
+                    }
+                },
+                {
+                    "name": "Get KPIs",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/overview/kpis"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Partners",
+            "item": [
+                {
+                    "name": "List Partners",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/partners"
+                    }
+                },
+                {
+                    "name": "Create Partner",
+                    "request": {
+                        "method": "POST",
+                        "url": "{{base_url}}/admin/partners",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"name\": \"Test Partner\", \"email\": \"partner@test.com\"}"
+                        }
+                    }
+                },
+                {
+                    "name": "Get Partner",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/partners/1"
+                    }
+                },
+                {
+                    "name": "Update Partner",
+                    "request": {
+                        "method": "PUT",
+                        "url": "{{base_url}}/admin/partners/1",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"name\": \"Updated Partner\", \"status\": \"active\"}"
+                        }
+                    }
+                },
+                {
+                    "name": "Get Payouts",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/partners/payouts"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Clients",
+            "item": [
+                {
+                    "name": "List Clients",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/clients"
+                    }
+                },
+                {
+                    "name": "Create Client",
+                    "request": {
+                        "method": "POST",
+                        "url": "{{base_url}}/admin/clients",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"email\": \"client@test.com\", \"full_name\": \"Test Client\"}"
+                        }
+                    }
+                },
+                {
+                    "name": "Get Client",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/clients/1"
+                    }
+                },
+                {
+                    "name": "Update Client",
+                    "request": {
+                        "method": "PUT",
+                        "url": "{{base_url}}/admin/clients/1",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"full_name\": \"Updated Client\", \"is_active\": true}"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Campaigns",
+            "item": [
+                {
+                    "name": "List Campaigns",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/campaigns"
+                    }
+                },
+                {
+                    "name": "Create Campaign",
+                    "request": {
+                        "method": "POST",
+                        "url": "{{base_url}}/admin/campaigns",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"name\": \"Test Campaign\", \"utmSource\": \"google\", \"utmMedium\": \"cpc\"}"
+                        }
+                    }
+                },
+                {
+                    "name": "Get Campaign",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/campaigns/1"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Credits",
+            "item": [
+                {
+                    "name": "Get Summary",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/credits/summary"
+                    }
+                },
+                {
+                    "name": "Get Workspaces",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/credits/workspaces"
+                    }
+                },
+                {
+                    "name": "Purchase Credits",
+                    "request": {
+                        "method": "POST",
+                        "url": "{{base_url}}/admin/credits/purchase",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"clientId\": 1, \"amount\": 1000, \"paymentMethod\": \"card\"}"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Activities",
+            "item": [
+                {
+                    "name": "Get Summary",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/activities/summary"
+                    }
+                },
+                {
+                    "name": "List Activities",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/activities"
+                    }
+                },
+                {
+                    "name": "Export Activities",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/activities/export"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Onboarding",
+            "item": [
+                {
+                    "name": "Get Summary",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/onboarding/summary"
+                    }
+                },
+                {
+                    "name": "Get Pipeline",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/onboarding/pipeline"
+                    }
+                },
+                {
+                    "name": "Invite Client",
+                    "request": {
+                        "method": "POST",
+                        "url": "{{base_url}}/admin/onboarding/invite",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"email\": \"newclient@test.com\", \"name\": \"New Client\"}"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Billing",
+            "item": [
+                {
+                    "name": "Get Summary",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/billing/summary"
+                    }
+                },
+                {
+                    "name": "List Invoices",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/billing/invoices"
+                    }
+                },
+                {
+                    "name": "Get Invoice",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/billing/invoices/INV-2026-1001"
+                    }
+                },
+                {
+                    "name": "Retry Payment",
+                    "request": {
+                        "method": "POST",
+                        "url": "{{base_url}}/admin/billing/invoices/INV-2026-1001/retry"
+                    }
+                },
+                {
+                    "name": "Export Billing",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/billing/export"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Features",
+            "item": [
+                {
+                    "name": "Get Summary",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/features/summary"
+                    }
+                },
+                {
+                    "name": "List Features",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/features"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "System",
+            "item": [
+                {
+                    "name": "System Health",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/system/health"
+                    }
+                },
+                {
+                    "name": "Global Search",
+                    "request": {
+                        "method": "GET",
+                        "url": "{{base_url}}/admin/search?q=test"
+                    }
+                }
+            ]
+        }
+    ]
+}

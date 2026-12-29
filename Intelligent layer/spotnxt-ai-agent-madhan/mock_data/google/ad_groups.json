@@ -1,0 +1,107 @@
+[
+  {
+    "ad_group_id": "g_adg_735788806801299",
+    "campaign_id": "g_camp_265273558083711",
+    "name": "Ad Group 1 - PERFORMANCE_MAX Campaign - Fatigue (2)",
+    "status": "ENABLED",
+    "cpc_bid_micros": 4493797
+  },
+  {
+    "ad_group_id": "g_adg_352108818950667",
+    "campaign_id": "g_camp_670941422610273",
+    "name": "Ad Group 2 - DISPLAY Campaign - High_performing (3)",
+    "status": "ENABLED",
+    "cpc_bid_micros": 4653355
+  },
+  {
+    "ad_group_id": "g_adg_544474819769349",
+    "campaign_id": "g_camp_743140663585090",
+    "name": "Ad Group 3 - VIDEO Campaign - High_performing (4)",
+    "status": "ENABLED",
+    "cpc_bid_micros": 4092993
+  },
+  {
+    "ad_group_id": "g_adg_508153969309156",
+    "campaign_id": "g_camp_898974119305027",
+    "name": "Ad Group 4 - DISPLAY Campaign - Seasonal (5)",
+    "status": "ENABLED",
+    "cpc_bid_micros": 2506238
+  },
+  {
+    "ad_group_id": "g_adg_861383231232229",
+    "campaign_id": "g_camp_365893704080768",
+    "name": "Ad Group 5 - VIDEO Campaign - Seasonal (1)",
+    "status": "ENABLED",
+    "cpc_bid_micros": 4317845
+  },
+  {
+    "ad_group_id": "g_adg_492786217950884",
+    "campaign_id": "g_camp_265273558083711",
+    "name": "Ad Group 6 - PERFORMANCE_MAX Campaign - Fatigue (2)",
+    "status": "ENABLED",
+    "cpc_bid_micros": 1542345
+  },
+  {
+    "ad_group_id": "g_adg_636655595560643",
+    "campaign_id": "g_camp_670941422610273",
+    "name": "Ad Group 7 - DISPLAY Campaign - High_performing (3)",
+    "status": "ENABLED",
+    "cpc_bid_micros": 3231461
+  },
+  {
+    "ad_group_id": "g_adg_430968062761894",
+    "campaign_id": "g_camp_743140663585090",
+    "name": "Ad Group 8 - VIDEO Campaign - High_performing (4)",
+    "status": "ENABLED",
+    "cpc_bid_micros": 3483445
+  },
+  {
+    "ad_group_id": "g_adg_321359452193386",
+    "campaign_id": "g_camp_898974119305027",
+    "name": "Ad Group 9 - DISPLAY Campaign - Seasonal (5)",
+    "status": "ENABLED",
+    "cpc_bid_micros": 2521968
+  },
+  {
+    "ad_group_id": "g_adg_586366689233792",
+    "campaign_id": "g_camp_365893704080768",
+    "name": "Ad Group 10 - VIDEO Campaign - Seasonal (1)",
+    "status": "ENABLED",
+    "cpc_bid_micros": 4038706
+  },
+  {
+    "ad_group_id": "g_adg_304286714209983",
+    "campaign_id": "g_camp_265273558083711",
+    "name": "Ad Group 11 - PERFORMANCE_MAX Campaign - Fatigue (2)",
+    "status": "ENABLED",
+    "cpc_bid_micros": 2529726
+  },
+  {
+    "ad_group_id": "g_adg_863101014698098",
+    "campaign_id": "g_camp_670941422610273",
+    "name": "Ad Group 12 - DISPLAY Campaign - High_performing (3)",
+    "status": "ENABLED",
+    "cpc_bid_micros": 1156324
+  },
+  {
+    "ad_group_id": "g_adg_563235781077356",
+    "campaign_id": "g_camp_743140663585090",
+    "name": "Ad Group 13 - VIDEO Campaign - High_performing (4)",
+    "status": "ENABLED",
+    "cpc_bid_micros": 2937336
+  },
+  {
+    "ad_group_id": "g_adg_702396351591203",
+    "campaign_id": "g_camp_898974119305027",
+    "name": "Ad Group 14 - DISPLAY Campaign - Seasonal (5)",
+    "status": "ENABLED",
+    "cpc_bid_micros": 4212895
+  },
+  {
+    "ad_group_id": "g_adg_329260766277127",
+    "campaign_id": "g_camp_365893704080768",
+    "name": "Ad Group 15 - VIDEO Campaign - Seasonal (1)",
+    "status": "ENABLED",
+    "cpc_bid_micros": 1271555
+  }
+]

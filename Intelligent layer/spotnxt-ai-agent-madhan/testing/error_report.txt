@@ -1,0 +1,30 @@
+Traceback (most recent call last):
+  File "C:\Users\kunal sanga\Desktop\Sportnxt\Intelligent layer\spotnxt-ai-agent-madhan\testing\test_runner.py", line 34, in run_test
+    final_state = await audit_workflow.ainvoke(initial_state)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kunal sanga\Desktop\Sportnxt\Intelligent layer\spotnxt-ai-agent-madhan\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3154, in ainvoke
+    async for chunk in self.astream(
+  File "C:\Users\kunal sanga\Desktop\Sportnxt\Intelligent layer\spotnxt-ai-agent-madhan\.venv\Lib\site-packages\langgraph\pregel\main.py", line 2976, in astream
+    async for _ in runner.atick(
+  File "C:\Users\kunal sanga\Desktop\Sportnxt\Intelligent layer\spotnxt-ai-agent-madhan\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 295, in atick
+    await arun_with_retry(
+  File "C:\Users\kunal sanga\Desktop\Sportnxt\Intelligent layer\spotnxt-ai-agent-madhan\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 137, in arun_with_retry
+    return await task.proc.ainvoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kunal sanga\Desktop\Sportnxt\Intelligent layer\spotnxt-ai-agent-madhan\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 706, in ainvoke
+    input = await asyncio.create_task(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kunal sanga\Desktop\Sportnxt\Intelligent layer\spotnxt-ai-agent-madhan\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 474, in ainvoke
+    ret = await self.afunc(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kunal sanga\Desktop\Sportnxt\Intelligent layer\spotnxt-ai-agent-madhan\agents\tools\analysis\general_analysis\ads_audit.py", line 147, in ads_audit_node
+    await status_logger.start_step(f"Fetching {platform.capitalize()} Ads Data")
+  File "C:\Users\kunal sanga\Desktop\Sportnxt\Intelligent layer\spotnxt-ai-agent-madhan\utils\status_logger.py", line 24, in start_step
+    await self._log(full_message)
+  File "C:\Users\kunal sanga\Desktop\Sportnxt\Intelligent layer\spotnxt-ai-agent-madhan\utils\status_logger.py", line 17, in _log
+    await self.handler.log(message)
+  File "C:\Users\kunal sanga\Desktop\Sportnxt\Intelligent layer\spotnxt-ai-agent-madhan\utils\agent.py", line 25, in log
+    await self.log_queue.put(message)
+          ^^^^^^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'put'
+During task with name 'fetch_data' and id '2e591f12-9e37-e7fa-8a72-e9d06736be57'

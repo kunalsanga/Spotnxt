@@ -1,0 +1,58 @@
+{
+	"info": {
+		"name": "SpotNXT Google Campaigns API",
+		"description": "Postman collection for testing the Google Ads Campaign Creation API.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Create Google Campaign",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer {{jwt_token}}",
+						"description": "Replace {{jwt_token}} with a valid JWT token",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"user_id\": 1,\n  \"ad_account_id\": \"1234567890\", \n  \"campaign_name\": \"AI Generated Search Campaign\",\n  \"objective\": \"SEARCH\",\n  \"total_overall_budget\": 100.0,\n  \"duration_days\": 30,\n  \"pixel_id\": \"AW-123456789\",\n  \"ad_sets\": [\n    {\n      \"adset_name\": \"High Intent Search - Core Keywords\",\n      \"strategy_label\": \"High Intent\",\n      \"funnel_stage\": \"HOT\",\n      \"daily_budget\": 5000,\n      \"targeting\": {\n        \"age_min\": 18,\n        \"age_max\": 65,\n        \"locations\": [\n          {\n            \"id\": \"2840\",\n            \"name\": \"United States\"\n          }\n        ],\n        \"interests\": []\n      },\n      \"ads\": [\n        {\n          \"ad_name\": \"Variant A - Feature Led\",\n          \"ad_type\": \"SEARCH\",\n          \"copy_angle\": \"Feature Focus\",\n          \"ad_copy\": {\n            \"primary_text\": \"Sign up today and get 50% off your first month.\",\n            \"headline\": \"The Ultimate AI Optimization Tool\",\n            \"description\": \"Boost your ad performance effortlessly with SpotNXT AI.\"\n          },\n          \"creative\": {\n            \"image_hash\": \"\",\n            \"call_to_action\": \"SIGN_UP\",\n            \"destination_url\": \"https://spotnxt.com/pricing\"\n          }\n        }\n      ]\n    }\n  ]\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/api/google/campaign_creation/create-campaign",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"google",
+						"campaign_creation",
+						"create-campaign"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"variable": [
+		{
+			"key": "jwt_token",
+			"value": "YOUR_TOKEN_HERE"
+		}
+	]
+}

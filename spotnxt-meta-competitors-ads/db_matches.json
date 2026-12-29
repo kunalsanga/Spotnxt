@@ -1,0 +1,814 @@
+[
+  {
+    "company": "AdRoll",
+    "norm_comp": "adroll",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 13,
+        "total_ads": 13,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "AdRoll"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "Klaviyo",
+    "norm_comp": "klaviyo",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 10,
+        "total_ads": 10,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "Klaviyo"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "Instapage",
+    "norm_comp": "instapage",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 3,
+        "total_ads": 3,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "Instapage"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "Salesforce",
+    "norm_comp": "salesforce",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 10,
+        "total_ads": 10,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "Salesforce"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "HubSpot",
+    "norm_comp": "hubspot",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 2,
+        "total_ads": 2,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "HubSpot"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "ZoomInfo",
+    "norm_comp": "zoominfo",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 13,
+        "total_ads": 13,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "ZoomInfo"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "LinkedIn Sales Navigator",
+    "norm_comp": "linkedinsalesnavigator",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 17,
+        "total_ads": 17,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "LinkedIn Sales Navigator"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "Clearbit",
+    "norm_comp": "clearbit",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": []
+  },
+  {
+    "company": "Salesforce Marketing Cloud",
+    "norm_comp": "salesforcemarketingcloud",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 7,
+        "total_ads": 10,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "Salesforce Marketing Cloud"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "Marketo",
+    "norm_comp": "marketo",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 3,
+        "total_ads": 4,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "Marketo"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "Groove.cm",
+    "norm_comp": "groovecm",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 4,
+        "total_ads": 4,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "Groove.cm"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "Kartra",
+    "norm_comp": "kartra",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 1,
+        "total_ads": 1,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "Kartra"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "Kalyan Jewellers",
+    "norm_comp": "kalyanjewellers",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 3,
+        "total_ads": 10,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "kalyan jewellers"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "Malabar Gold & Diamonds",
+    "norm_comp": "malabargolddiamonds",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": []
+  },
+  {
+    "company": "Apollo.io",
+    "norm_comp": "apolloio",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": []
+  },
+  {
+    "company": "Adidas",
+    "norm_comp": "adidas",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 2,
+        "total_ads": 2,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "Adidas"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "Puma",
+    "norm_comp": "puma",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": []
+  },
+  {
+    "company": "Unbounce",
+    "norm_comp": "unbounce",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 1,
+        "total_ads": 1,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "Unbounce"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "Adcreative.ai",
+    "norm_comp": "adcreativeai",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": []
+  },
+  {
+    "company": "Leadpages",
+    "norm_comp": "leadpages",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": []
+  },
+  {
+    "company": "Salesforce Sales Cloud",
+    "norm_comp": "salesforcesalescloud",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": []
+  },
+  {
+    "company": "Madgicx",
+    "norm_comp": "madgicx",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 30,
+        "total_ads": 30,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "Madgicx"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "Smartly.io",
+    "norm_comp": "smartlyio",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 3,
+        "total_ads": 3,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "Smartly.io"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "Skai",
+    "norm_comp": "skai",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 16,
+        "total_ads": 16,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "Skai"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "Marin Software",
+    "norm_comp": "marinsoftware",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": []
+  },
+  {
+    "company": "Optmyzr",
+    "norm_comp": "optmyzr",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": []
+  },
+  {
+    "company": "Salesforce Pardot",
+    "norm_comp": "salesforcepardot",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": []
+  },
+  {
+    "company": "Pardot",
+    "norm_comp": "pardot",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": []
+  },
+  {
+    "company": "Not disclosed on page",
+    "norm_comp": "notdisclosedonpage",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": []
+  },
+  {
+    "company": "WordStream",
+    "norm_comp": "wordstream",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 2,
+        "total_ads": 2,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "WordStream"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "AdEspresso",
+    "norm_comp": "adespresso",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": []
+  },
+  {
+    "company": "Revealbot",
+    "norm_comp": "revealbot",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": []
+  },
+  {
+    "company": "byjus",
+    "norm_comp": "byjus",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 23,
+        "total_ads": 23,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "byjus"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "udemy",
+    "norm_comp": "udemy",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 22,
+        "total_ads": 35,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "udemy"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "swiggy",
+    "norm_comp": "swiggy",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 18,
+        "total_ads": 26,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "swiggy"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "coursera",
+    "norm_comp": "coursera",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 16,
+        "total_ads": 16,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "coursera"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "grt jewellers",
+    "norm_comp": "grtjewellers",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 17,
+        "total_ads": 17,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "grt jewellers"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "Jos alukkas",
+    "norm_comp": "josalukkas",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 28,
+        "total_ads": 28,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "Jos alukkas"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "Joyalukkas",
+    "norm_comp": "joyalukkas",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 12,
+        "total_ads": 12,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "Joyalukkas"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "playschool",
+    "norm_comp": "playschool",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 20,
+        "total_ads": 20,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "playschool"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "playschools",
+    "norm_comp": "playschools",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 0,
+        "total_ads": 7,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "playschools"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "Nike",
+    "norm_comp": "nike",
+    "brand_resolutions": [],
+    "brand_intelligence": [],
+    "ads_staging": [
+      {
+        "active_ads": 30,
+        "total_ads": 30,
+        "spend": 0.0,
+        "page_name": [],
+        "competitor_id": [
+          "Nike"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "kissht",
+    "norm_comp": "kissht",
+    "brand_resolutions": [
+      {
+        "requested_brand": "kissht",
+        "resolved_page_name": "Kissht",
+        "resolved_page_id": "1599502840289388"
+      }
+    ],
+    "brand_intelligence": [
+      {
+        "brand": "Kissht",
+        "active_ads": 9,
+        "total_collected_ads": 9,
+        "estimated_total_spend": 346500.0
+      }
+    ],
+    "ads_staging": [
+      {
+        "active_ads": 9,
+        "total_ads": 9,
+        "spend": 346500.0,
+        "page_name": [
+          "Kissht"
+        ],
+        "competitor_id": [
+          "kissht"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "moneyview",
+    "norm_comp": "moneyview",
+    "brand_resolutions": [
+      {
+        "requested_brand": "moneyview",
+        "resolved_page_name": "moneyview.in",
+        "resolved_page_id": "401419066673564"
+      }
+    ],
+    "brand_intelligence": [
+      {
+        "brand": "Moneyview",
+        "active_ads": 17,
+        "total_collected_ads": 17,
+        "estimated_total_spend": 3621750.0
+      }
+    ],
+    "ads_staging": [
+      {
+        "active_ads": 17,
+        "total_ads": 17,
+        "spend": 3621750.0,
+        "page_name": [
+          "moneyview.in"
+        ],
+        "competitor_id": [
+          "moneyview"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "kreditbee",
+    "norm_comp": "kreditbee",
+    "brand_resolutions": [
+      {
+        "requested_brand": "kreditbee",
+        "resolved_page_name": "KreditBee",
+        "resolved_page_id": "1782465895149044"
+      }
+    ],
+    "brand_intelligence": [
+      {
+        "brand": "KreditBee",
+        "active_ads": 28,
+        "total_collected_ads": 28,
+        "estimated_total_spend": 7155500.0
+      }
+    ],
+    "ads_staging": [
+      {
+        "active_ads": 28,
+        "total_ads": 28,
+        "spend": 7155500.0,
+        "page_name": [
+          "KreditBee"
+        ],
+        "competitor_id": [
+          "kreditbee"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "increed",
+    "norm_comp": "increed",
+    "brand_resolutions": [
+      {
+        "requested_brand": "increed",
+        "resolved_page_name": "InCred Finance",
+        "resolved_page_id": "282556805489633"
+      }
+    ],
+    "brand_intelligence": [
+      {
+        "brand": "InCred",
+        "active_ads": 10,
+        "total_collected_ads": 10,
+        "estimated_total_spend": 3302750.0
+      }
+    ],
+    "ads_staging": [
+      {
+        "active_ads": 10,
+        "total_ads": 10,
+        "spend": 3302750.0,
+        "page_name": [
+          "InCred Finance"
+        ],
+        "competitor_id": [
+          "increed"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "fibe",
+    "norm_comp": "fibe",
+    "brand_resolutions": [
+      {
+        "requested_brand": "fibe",
+        "resolved_page_name": "Fibe.India",
+        "resolved_page_id": "1024070820978879"
+      }
+    ],
+    "brand_intelligence": [
+      {
+        "brand": "Fibe",
+        "active_ads": 15,
+        "total_collected_ads": 15,
+        "estimated_total_spend": 2007500.0
+      }
+    ],
+    "ads_staging": [
+      {
+        "active_ads": 13,
+        "total_ads": 13,
+        "spend": 1743500.0,
+        "page_name": [
+          "Fibe.India"
+        ],
+        "competitor_id": [
+          "fibe"
+        ],
+        "page_id": []
+      },
+      {
+        "active_ads": 2,
+        "total_ads": 2,
+        "spend": 264000.0,
+        "page_name": [
+          "Mint"
+        ],
+        "competitor_id": [
+          "fibe"
+        ],
+        "page_id": []
+      }
+    ]
+  },
+  {
+    "company": "stashfin",
+    "norm_comp": "stashfin",
+    "brand_resolutions": [
+      {
+        "requested_brand": "stashfin",
+        "resolved_page_name": "Stashfin",
+        "resolved_page_id": "1628471944130730"
+      }
+    ],
+    "brand_intelligence": [
+      {
+        "brand": "Stashfin",
+        "active_ads": 4,
+        "total_collected_ads": 4,
+        "estimated_total_spend": 134750.0
+      }
+    ],
+    "ads_staging": [
+      {
+        "active_ads": 4,
+        "total_ads": 4,
+        "spend": 134750.0,
+        "page_name": [
+          "Stashfin"
+        ],
+        "competitor_id": [
+          "stashfin"
+        ],
+        "page_id": []
+      }
+    ]
+  }
+]

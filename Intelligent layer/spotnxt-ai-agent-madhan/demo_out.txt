@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "C:\Users\kunal sanga\Desktop\Sportnxt\Intelligent layer\spotnxt-ai-agent-madhan\demo_signals.py", line 89, in <module>
+    run_demo()
+  File "C:\Users\kunal sanga\Desktop\Sportnxt\Intelligent layer\spotnxt-ai-agent-madhan\demo_signals.py", line 9, in run_demo
+    print("\U0001f680 Running Intelligence Layer (Signal Architecture) Demo...\n")
+  File "C:\Users\kunal sanga\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>

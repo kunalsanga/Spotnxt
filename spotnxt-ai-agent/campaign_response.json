@@ -1,0 +1,578 @@
+﻿--- [Step 1/3] Analyzing document with AI: sample.txt ---
+--- [Step 1/3] Complete. Detected type: mixed (Confidence: 0.74) ---
+--- [Step 2/3] Mapping details to campaign parameters ---
+--- [Step 2/3] Mapped Goal: 'The document contains a ready-to-use high-conversion website...' ---
+--- [Step 3/3] Generating full multi-set campaign (this may take 30-60s) ---
+--- [Step 3/3] Success! Campaign Structure Generated. ---
+
+{
+  "status": "success",
+  "document_analysis": {
+    "document_type": "mixed",
+    "summary": "The document contains a ready-to-use high-conversion website copy draft for Spotnxt, an AI growth agent for ads and product growth. It also includes an instruction that the user couldn\u2019t access a Gemini link, and requests that the content be pasted for conversion into website copy.",
+    "detected_intents": [
+      "ask_clarification",
+      "create_campaign"
+    ],
+    "extracted_data": {
+      "product_name": "Spotnxt",
+      "core_value_proposition": "AI-powered growth agent that audits campaigns, builds audiences, generates 50+ ad creatives, and optimizes performance automatically via chat.",
+      "hero_headline": "Your AI Growth Agent That Runs Ads Better Than Humans",
+      "primary_ctas": [
+        "Get Early Access",
+        "Book Demo"
+      ],
+      "how_it_works_steps": [
+        {
+          "step": 1,
+          "title": "Understand Your Product",
+          "details": "AI analyzes your product, market, and competitors"
+        },
+        {
+          "step": 2,
+          "title": "Generate Strategy",
+          "details": "Creates 10+ audience segments & ad angles"
+        },
+        {
+          "step": 3,
+          "title": "Create Ads",
+          "details": "Generates 50+ creatives (images + videos)"
+        },
+        {
+          "step": 4,
+          "title": "Launch & Optimize",
+          "details": "Continuously improves performance using real data"
+        }
+      ],
+      "claimed_results": [
+        "Higher ROAS",
+        "Faster campaign launch",
+        "Better audience targeting",
+        "Lower cost per acquisition"
+      ],
+      "why_spotnxt_points": [
+        "AI that thinks like a performance marketer",
+        "Built for D2C & growth-stage brands",
+        "No need for agencies or large teams",
+        "Works via simple chat (WhatsApp / Slack)"
+      ],
+      "pricing": {
+        "starter": {
+          "price": 999,
+          "currency": "INR",
+          "billing_cycle": "month",
+          "includes": [
+            "Campaign audit",
+            "Image ads generation",
+            "Basic targeting"
+          ]
+        },
+        "growth_plan": {
+          "price": null,
+          "currency": null,
+          "billing_cycle": null,
+          "includes": [
+            "Video ads",
+            "Advanced optimization",
+            "Multi-campaign scaling"
+          ]
+        },
+        "enterprise": {
+          "price": null,
+          "currency": null,
+          "billing_cycle": null,
+          "includes": [
+            "Full automation",
+            "Dedicated AI workflows",
+            "Custom integrations"
+          ]
+        }
+      },
+      "platform_channel_mention": [
+        "WhatsApp",
+        "Slack"
+      ],
+      "tone_and_structure": [
+        "Hero/Problem/Solution/How it works/Results/Why/ Pricing /CTA /Optional social proof"
+      ],
+      "social_proof_quotes": [
+        "Spotnxt helped us scale ads without hiring a team.",
+        "Feels like having a full marketing team in one AI."
+      ]
+    },
+    "missing_info": [
+      "Target customer specifics (industry, geo, age/gender, interests, company size) for Meta Ads audience settings",
+      "Meta Ads objectives (e.g., Sales, Leads, Traffic) and conversion event(s)",
+      "Budget amount and currency for the Meta Ads campaign(s)",
+      "Campaign schedule (start/end dates, pacing, ad frequency)",
+      "Brand assets (logo, product screenshots, brand colors/fonts, allowed claims/disclaimers)",
+      "Creative direction for Meta Ads beyond '50+ creatives' (styles, formats: Reels/Stories/Feed, UGC vs studio, video length)",
+      "Landing page URL and/or desired page sections to map copy into a specific funnel",
+      "Compliance/claim validation (ROAS, performance guarantees, pricing accuracy, testimonials permissions)"
+    ],
+    "confidence": 0.74,
+    "can_proceed": false,
+    "agent_message": "\ud83d\udc4b Hey! I reviewed the uploaded document (sample.txt). \n\n\u2705 **What I found in the document:**\n- A note that the Gemini link content can\u2019t be extracted (requires login/session).\n- A **ready-to-use high-conversion website copy draft** for **Spotnxt**.\n- Sections included: **Hero, Problem, Solution, How it works, Results, Why Spotnxt, Pricing, CTA, Optional social proof, Final hook**.\n- Pricing detail for **Starter: \u20b9999/month (INR)** with included features.\n- Mentions of chat channels: **WhatsApp / Slack**.\n- Feature claims: **audits campaigns, builds audiences, generates 50+ ad creatives, optimizes automatically**.\n\n\ud83d\ude80 **What I\u2019m proposing to do next:**\n1) Convert this website draft into a **Meta Ads-ready messaging pack** (ad angles + headline/primary text variations).\n2) Draft a **campaign structure** (e.g., prospecting + retargeting concepts) based on the described value prop.\n\n\u2753 **What info is still needed to proceed:**\n- Your **target audience details** (location, age range, interests, D2C niches, etc.).\n- Meta **campaign objective** + conversion event (Leads/Sales/Messages).\n- **Budget** (amount + currency) and **schedule**.\n- **Creative direction** for Meta (Feed/Reels/Stories, video length, UGC vs studio).\n- Your **landing page URL** (or confirm we use a new page) and any brand assets.\n\nReply 'yes, proceed' to confirm, or tell me what to change."
+  },
+  "detected_params": {
+    "campaign_name": "Spotnxt"
+  },
+  "generated_campaign": {
+    "campaign_name": "Spotnxt AI Growth Agent | Faster Meta ROAS Copy & Website Draft (IN)",
+    "objective": "OUTCOME_SALES",
+    "suggested_duration_days": 14,
+    "suggested_daily_budget_units": 71,
+    "special_ad_categories": [],
+    "product_analysis": {
+      "product_type": "SaaS",
+      "price_tier": "mid_ticket",
+      "niche": "AI ad growth",
+      "buying_intent": "research",
+      "sales_cycle": "short",
+      "core_value_proposition": "Spotnxt helps Indian advertisers improve Meta ad and product growth faster by turning insights into conversion-ready website copy and automated growth execution."
+    },
+    "funnel_flow": [
+      {
+        "stage": "cold",
+        "trigger": "Engage with ad (3+ sec video views / post engagement) or click to learn more about the AI growth agent + ready-to-use website copy draft",
+        "next": "warm"
+      },
+      {
+        "stage": "warm",
+        "trigger": "Show intent by clicking the landing page, starting sign-up, or requesting onboarding details",
+        "next": "hot"
+      }
+    ],
+    "signal_optimization": {
+      "kill_if": "Cost per purchase rising >30% after 7 days or CTR < 0.8% with flat engagement",
+      "scale_if": "ROAS improving by 20%+ with stable CPA and CTR > 1.2% by day 7",
+      "push_to_warm": "Link clicks, landing page views, and 50%+ video views"
+    },
+    "ai_recommendation": {
+      "best_adset_index": 1,
+      "best_audience": "Performance Marketers (Meta ads-focused) \u2014 27\u201337",
+      "best_pain_point": "Ad performance plateaus + ROAS drops despite ongoing spend",
+      "best_cta": "SIGN_UP",
+      "reason": "Research-intent Meta advertisers want faster iteration; combining ROAS plateau + AI conversion-ready website copy is most decision-relevant for this segment."
+    },
+    "campaign_reasoning": "A right-sized two-stage structure (COLD engagement + WARM sales-led intent) matches Spotnxt\u2019s short cycle and research behavior. Budget is concentrated in WARM ad sets to capture sign-ups quickly while still seeding remarketing signals from cold engagement.",
+    "budget_summary": {
+      "overall_total_budget_units": 1000.0,
+      "overall_total_budget_value": 1000.0,
+      "suggested_duration_days": 14,
+      "planned_daily_budget_units": 71,
+      "currency": "INR",
+      "symbol": "\u20b9"
+    },
+    "ad_sets": [
+      {
+        "funnel_stage": "COLD",
+        "audience_type": "Problem Aware",
+        "adset_name": "Cold \u2014 ROAS Drop Plateaus (D2C & Ecommerce Marketers) | 24\u201331",
+        "strategy_label": "Problem Aware",
+        "daily_budget": 18,
+        "per_ad_budget": 6.0,
+        "adset_reasoning": "Targets active ecommerce/D2C operators who are likely feeling ROAS drops and need quicker conversion improvements. Narrow age helps match decision-making mode (tactical testing mindset) for faster engagement and remarketing pool building.",
+        "targeting": {
+          "age_min": 24,
+          "age_max": 31,
+          "genders": [
+            1,
+            2
+          ],
+          "locations": [
+            {
+              "country": "IN"
+            }
+          ],
+          "interests": [
+            {
+              "name": "Ecommerce Marketing"
+            },
+            {
+              "name": "Digital Marketing"
+            },
+            {
+              "name": "Facebook Ads"
+            }
+          ]
+        },
+        "ads": [
+          {
+            "ad_name": "Primary Pain \u2014 ROAS Drop Despite Spend",
+            "ad_type": "VIDEO",
+            "copy_angle": "Primary Pain",
+            "hook": "ROAS dropping while you keep spending?",
+            "ad_copy": {
+              "primary_text": "Stop plateauing Meta ROAS. Spotnxt turns your insights into conversion-ready website copy + faster ad iterations for better CPA.",
+              "headline": "Fix Meta ROAS Plateaus",
+              "description": "AI copy draft + growth execution"
+            },
+            "creative": {
+              "call_to_action": "LEARN_MORE",
+              "destination_url": "",
+              "image_hash": ""
+            },
+            "image_prompt": "Premium, high-end advertisement poster for Spotnxt AI growth agent. Create a clean split-screen scene: left side shows a rising chart then a plateau label \u201cROAS Drop\u201d, right side shows a laptop with a drafted website copy screen. Use a modern India-focused ad design with teal + deep navy palette, ample negative space, elegant typography, and not clumsy. Explicitly include this text exactly in native script (English): \"ROAS dropping?\\nSpotnxt turns insights into conversion-ready website copy.\" Ensure text is perfectly legible and balanced with visuals. 16:9 aspect ratio, 8k resolution.",
+            "pain_point": "Advertisers wasting budget due to ROAS plateaus and stagnant creative/testing.",
+            "ad_reasoning": "The hook directly names the felt pain (ROAS drop) and pairs it with the product\u2019s unique outcome (conversion-ready website copy), improving early-stage engagement."
+          },
+          {
+            "ad_name": "Time Problem \u2014 Ad Copy Iteration Takes Too Long",
+            "ad_type": "CAROUSEL",
+            "copy_angle": "Time Problem",
+            "hook": "Hours rewriting ad copy every week?",
+            "ad_copy": {
+              "primary_text": "Spotnxt helps Indian Meta advertisers iterate faster\u2014ready-to-use high-conversion website copy draft + smarter growth steps.",
+              "headline": "Iterate Faster, Scale",
+              "description": "Less writing, more results"
+            },
+            "creative": {
+              "call_to_action": "LEARN_MORE",
+              "destination_url": "",
+              "image_hash": ""
+            },
+            "image_prompt": "Premium, high-end graphic design poster set (carousel style) for Spotnxt. Create 3 panels in one 16:9 image with ample negative space: Panel 1 shows a timer + \u201cAd copy takes too long\u201d; Panel 2 shows an AI card labeled \u201cInsight \u2192 Conversion Copy Draft\u201d; Panel 3 shows \u201cMore iterations, better CPA/ROAS\u201d. Use teal, white, and charcoal with elegant typography, not clumsy. Explicitly include this text exactly (English): \"Less time on copy.\\nMore time on growth.\" and \"Spotnxt \u2014 AI growth agent for Meta.\" Ensure the text appears natively and is perfectly readable. 16:9 aspect ratio, 8k resolution.",
+            "pain_point": "Manual ad copy/creative iteration and A/B tests consume too much time.",
+            "ad_reasoning": "Carousel format visualizes the time-to-value transformation, which tends to drive saves/clicks for research-intent users."
+          },
+          {
+            "ad_name": "Comparison \u2014 Agency/Tools vs Spotnxt",
+            "ad_type": "IMAGE",
+            "copy_angle": "Comparison",
+            "hook": "Jasper-like copy \u2260 Meta growth engine",
+            "ad_copy": {
+              "primary_text": "Spotnxt is built for ads + product growth. Get conversion-ready website copy drafts and growth execution\u2014made for Meta.",
+              "headline": "Built for Meta Growth",
+              "description": "Ads + product copy together"
+            },
+            "creative": {
+              "call_to_action": "LEARN_MORE",
+              "destination_url": "",
+              "image_hash": ""
+            },
+            "image_prompt": "Premium, high-end advertisement poster for Spotnxt. Visual: a clean comparison table layout with two columns titled \u201cGeneric AI Copy\u201d and \u201cSpotnxt (Meta + Product Growth)\u201d. Add icons showing \u201cWebsite copy draft\u201d, \u201cConversion-first onboarding\u201d, and \u201cAI growth execution\u201d. Use deep navy + cyan accents, high-class aesthetic, ample whitespace, elegant typography, not clumsy. Explicitly include this text exactly (English): \"Copy tool \u2260 growth system\" and \"Spotnxt for Meta ads\". Ensure text is integrated naturally and legible. 16:9 aspect ratio, 8k resolution.",
+            "pain_point": "Users waste cycles using generic AI copy tools that don\u2019t connect to Meta + product growth outcomes.",
+            "ad_reasoning": "A clear comparison increases perceived differentiation and helps research-minded prospects self-qualify."
+          }
+        ]
+      },
+      {
+        "funnel_stage": "WARM",
+        "audience_type": "Interest-Based",
+        "adset_name": "Warm \u2014 Performance Marketers (Meta Ads) | 27\u201337",
+        "strategy_label": "Interest-Based",
+        "daily_budget": 18,
+        "per_ad_budget": 6.0,
+        "adset_reasoning": "This segment is the closest match to Spotnxt\u2019s promised use-case: improving Meta ROAS/CPA faster with an AI growth agent. Narrowing to 27\u201337 targets active practitioners more likely to sign up during research.",
+        "targeting": {
+          "age_min": 27,
+          "age_max": 37,
+          "genders": [
+            1,
+            2
+          ],
+          "locations": [
+            {
+              "country": "IN"
+            }
+          ],
+          "interests": [
+            {
+              "name": "Meta Ads"
+            },
+            {
+              "name": "Performance Marketing"
+            },
+            {
+              "name": "ROAS"
+            }
+          ]
+        },
+        "ads": [
+          {
+            "ad_name": "Desire/Outcome \u2014 Higher Conversions & Better CPA",
+            "ad_type": "VIDEO",
+            "copy_angle": "Desire / Outcome",
+            "hook": "Want better CPA from Meta ads?",
+            "ad_copy": {
+              "primary_text": "Spotnxt helps Indian performance marketers improve Meta conversions faster\u2014AI growth agent + ready-to-use conversion website copy draft.",
+              "headline": "Improve CPA Faster",
+              "description": "AI-driven growth for Meta"
+            },
+            "creative": {
+              "call_to_action": "SIGN_UP",
+              "destination_url": "",
+              "image_hash": ""
+            },
+            "image_prompt": "Premium, high-end advertisement poster for Spotnxt. Visual: clean dashboard aesthetic with a checklist and a \u201cCPA down\u201d arrow. Add a laptop screen showing a website copy draft section with highlighted conversion elements. Use teal + white + black with elegant typography and ample negative space, not clumsy. Explicitly include this text exactly (English): \"Better CPA from Meta ads\" and \"Spotnxt \u2014 AI growth agent + conversion copy draft\". 16:9 aspect ratio, 8k resolution.",
+            "pain_point": "High effort needed to reduce CPA while maintaining profitable volume.",
+            "ad_reasoning": "Outcome-led framing directly maps to what performance marketers search for during research and encourages sign-up action."
+          },
+          {
+            "ad_name": "Cost Problem \u2014 Money Leaking Into Plateaus",
+            "ad_type": "IMAGE",
+            "copy_angle": "Cost Problem",
+            "hook": "Every day of plateau costs you.",
+            "ad_copy": {
+              "primary_text": "When ROAS drops, spend keeps leaking. Spotnxt helps you iterate faster with conversion-ready website copy to recover CPA.",
+              "headline": "Stop the ROAS Leak",
+              "description": "Faster iterations with Spotnxt"
+            },
+            "creative": {
+              "call_to_action": "SIGN_UP",
+              "destination_url": "",
+              "image_hash": ""
+            },
+            "image_prompt": "Premium, high-end advertisement poster for Spotnxt. Create a minimalist money-leak concept: a dotted line \u201cad spend\u201d flowing into a cracked \u201cplateau\u201d container labeled \u201cROAS drop\u201d. Add a clean \u201cFix with Spotnxt\u201d callout next to an AI document icon. Use deep navy background with cyan accent, ample whitespace, elegant typography, not clumsy. Explicitly include this text exactly (English): \"Stop the ROAS leak\" and \"Spotnxt \u2014 conversion-ready website copy\". 16:9 aspect ratio, 8k resolution.",
+            "pain_point": "Financial loss from ongoing spend without breakthrough creative/conversion improvements.",
+            "ad_reasoning": "Cost emphasis increases urgency and click intent for research-stage marketers."
+          },
+          {
+            "ad_name": "Mistake Awareness \u2014 Testing Without a Growth System",
+            "ad_type": "CAROUSEL",
+            "copy_angle": "Mistake Awareness",
+            "hook": "A/B testing without a growth system?",
+            "ad_copy": {
+              "primary_text": "Most experiments fail because there\u2019s no consistent growth strategy. Spotnxt turns insights into conversion-ready copy and execution.",
+              "headline": "Stop Random Experiments",
+              "description": "Systemize Meta growth"
+            },
+            "creative": {
+              "call_to_action": "SIGN_UP",
+              "destination_url": "",
+              "image_hash": ""
+            },
+            "image_prompt": "Premium, high-end graphic design poster for Spotnxt. Design a 3-step carousel layout: Step 1 \u201cRandom ad tweaks\u201d, Step 2 \u201cNo consistent growth strategy\u201d, Step 3 \u201cInsight \u2192 Conversion-ready website copy draft\u201d. Use a high-class tech aesthetic with teal and white, ample negative space, elegant typography, not clumsy. Explicitly include this text exactly (English): \"Random experiments won\u2019t scale.\" and \"Spotnxt builds a growth system\". Ensure text is integrated and readable. 16:9 aspect ratio, 8k resolution.",
+            "pain_point": "Inconsistent experimentation leads to wasted effort and stalled results.",
+            "ad_reasoning": "Mistake-awareness resonates with experienced marketers who already feel the limits of ad-hoc testing."
+          }
+        ]
+      },
+      {
+        "funnel_stage": "WARM",
+        "audience_type": "Aspirational",
+        "adset_name": "Warm \u2014 D2C Founders & Ecommerce Owners | 30\u201345",
+        "strategy_label": "Aspirational",
+        "daily_budget": 17,
+        "per_ad_budget": 5.67,
+        "adset_reasoning": "Founders are decision-makers who care about predictable growth and speed to conversion improvements. Slightly older age split aligns with ownership responsibilities and faster buy-in when value is clear.",
+        "targeting": {
+          "age_min": 30,
+          "age_max": 45,
+          "genders": [
+            1,
+            2
+          ],
+          "locations": [
+            {
+              "country": "IN"
+            }
+          ],
+          "interests": [
+            {
+              "name": "D2C"
+            },
+            {
+              "name": "Online Shopping"
+            },
+            {
+              "name": "Shopify"
+            }
+          ]
+        },
+        "ads": [
+          {
+            "ad_name": "Desire/Outcome \u2014 Faster Growth Without More Team",
+            "ad_type": "VIDEO",
+            "copy_angle": "Desire / Outcome",
+            "hook": "Grow faster without adding headcount?",
+            "ad_copy": {
+              "primary_text": "Spotnxt helps Indian D2C brands improve Meta ad + product growth faster with conversion-ready website copy drafts and AI execution.",
+              "headline": "Scale Growth, Faster",
+              "description": "AI copy + growth execution"
+            },
+            "creative": {
+              "call_to_action": "SIGN_UP",
+              "destination_url": "",
+              "image_hash": ""
+            },
+            "image_prompt": "Premium, high-end advertisement poster for Spotnxt. Visual: founder silhouette in a bright modern office, with a floating UI overlay showing \u201cConversion-ready website copy draft\u201d and \u201cMeta growth execution\u201d. Use warm-to-cool gradient (teal + soft white) with elegant typography and ample negative space, not clumsy. Explicitly include this text exactly (English): \"Scale Meta growth faster\" and \"Spotnxt \u2014 AI growth agent\". 16:9 aspect ratio, 8k resolution.",
+            "pain_point": "Need to improve ROAS/CPA with limited bandwidth and team capacity.",
+            "ad_reasoning": "Founder framing increases relevance and makes the \u201cready-to-use\u201d advantage feel immediately practical."
+          },
+          {
+            "ad_name": "Time Problem \u2014 Stop Waiting for Creative Updates",
+            "ad_type": "IMAGE",
+            "copy_angle": "Time Problem",
+            "hook": "Waiting weeks for new creatives?",
+            "ad_copy": {
+              "primary_text": "Spotnxt converts growth insights into conversion-ready website copy draft\u2014so your Meta ads can iterate faster.",
+              "headline": "No More Creative Delays",
+              "description": "Faster copy drafts for Meta"
+            },
+            "creative": {
+              "call_to_action": "SIGN_UP",
+              "destination_url": "",
+              "image_hash": ""
+            },
+            "image_prompt": "Premium, high-end advertisement poster for Spotnxt. Create a minimalist calendar icon crossed with \u201cWeeks\u201d and a lightning bolt pointing to \u201cReady-to-use website copy draft\u201d. Add a clean AI document motif. Use deep navy + cyan accents, ample negative space, elegant typography, not clumsy. Explicitly include this text exactly (English): \"Ready-to-use conversion copy\" and \"Spotnxt for Meta ads\". 16:9 aspect ratio, 8k resolution.",
+            "pain_point": "Slow creative turnaround prevents iterative learning on Meta.",
+            "ad_reasoning": "Speed messaging is compelling for research-stage founders who want immediate operational relief."
+          },
+          {
+            "ad_name": "Comparison \u2014 Spotnxt vs Generic Ad Copy Tools",
+            "ad_type": "CAROUSEL",
+            "copy_angle": "Comparison",
+            "hook": "Not just ad copy\u2014growth for Meta + product",
+            "ad_copy": {
+              "primary_text": "Unlike generic tools, Spotnxt is positioned for ads and product growth: AI agent + conversion-focused onboarding instructions.",
+              "headline": "Ads + Product Growth",
+              "description": "Built for Meta performance"
+            },
+            "creative": {
+              "call_to_action": "SIGN_UP",
+              "destination_url": "",
+              "image_hash": ""
+            },
+            "image_prompt": "Premium, high-end graphic design poster for Spotnxt. Create a two-column comparison: left \u201cGeneric AI copy\u201d with dull icons, right \u201cSpotnxt\u201d with crisp icons labeled \u201cAI growth agent\u201d and \u201cOnboarding + conversion copy draft\u201d. Use elegant typography, ample negative space, teal/white palette, not clumsy. Explicitly include this text exactly (English): \"Spotnxt \u2014 AI for ads & product growth\". Ensure text is natively rendered and legible. 16:9 aspect ratio, 8k resolution.",
+            "pain_point": "Confusion and disappointment from tools that don\u2019t drive measurable Meta outcomes.",
+            "ad_reasoning": "Comparison builds trust by clarifying the differentiator: AI growth agent + conversion-ready website copy and onboarding."
+          }
+        ]
+      },
+      {
+        "funnel_stage": "HOT",
+        "audience_type": "Behavior-Based",
+        "adset_name": "Hot \u2014 Landing Page Visitors / High Intent | 25\u201340",
+        "strategy_label": "Behavior-Based",
+        "daily_budget": 18,
+        "per_ad_budget": 6.0,
+        "adset_reasoning": "Uses behavior-based intent (people already exploring). Hot stage focuses on closing with direct sign-up/messaging-style creatives emphasizing ready-to-use conversion copy draft and fast execution.",
+        "targeting": {
+          "age_min": 25,
+          "age_max": 40,
+          "genders": [
+            1,
+            2
+          ],
+          "locations": [
+            {
+              "country": "IN"
+            }
+          ],
+          "interests": [
+            {
+              "name": "Marketing Automation"
+            }
+          ]
+        },
+        "ads": [
+          {
+            "ad_name": "Primary Pain \u2014 Plateaus Need a Conversion Draft Now",
+            "ad_type": "VIDEO",
+            "copy_angle": "Primary Pain",
+            "hook": "Plateauing? Get the conversion draft.",
+            "ad_copy": {
+              "primary_text": "Spotnxt gives Indian advertisers a ready-to-use high-conversion website copy draft and a clear AI growth path for Meta performance.",
+              "headline": "Get Conversion-Ready Copy",
+              "description": "Spotnxt onboarding included"
+            },
+            "creative": {
+              "call_to_action": "SEND_MESSAGE",
+              "destination_url": "",
+              "image_hash": ""
+            },
+            "image_prompt": "Premium, high-end advertisement poster for Spotnxt. Visual: a modal popup style \u201cGet your conversion-ready copy draft\u201d over a laptop screen showing highlighted website sections. Background: dark navy with cyan glow, ample negative space, elegant typography, not clumsy. Explicitly include this text exactly (English): \"Get your conversion-ready website copy draft\" and \"Spotnxt \u2014 AI growth agent\". 16:9 aspect ratio, 8k resolution.",
+            "pain_point": "High-intent visitors need a direct next step to move from research to action.",
+            "ad_reasoning": "Strong CTA + immediate deliverable (website copy draft) reduces friction and improves conversion likelihood."
+          },
+          {
+            "ad_name": "Time Problem \u2014 Short Path to Better Iterations",
+            "ad_type": "IMAGE",
+            "copy_angle": "Time Problem",
+            "hook": "From insights to conversion copy\u2014fast.",
+            "ad_copy": {
+              "primary_text": "Turn Meta learnings into conversion-ready website copy draft with Spotnxt. Faster iteration, better CPA/ROAS direction.",
+              "headline": "Insights \u2192 Copy, Fast",
+              "description": "Improve Meta outcomes"
+            },
+            "creative": {
+              "call_to_action": "CONTACT_US",
+              "destination_url": "",
+              "image_hash": ""
+            },
+            "image_prompt": "Premium, high-end advertisement poster for Spotnxt. Create a clean arrow flow graphic: \u201cInsights\u201d \u2192 \u201cConversion-ready website copy draft\u201d \u2192 \u201cMeta growth execution\u201d. Use teal + white palette, high-class aesthetic, ample negative space, elegant typography, not clumsy. Explicitly include this text exactly (English): \"From insights to conversion copy\u2014fast.\" and \"Spotnxt\". 16:9 aspect ratio, 8k resolution.",
+            "pain_point": "Research visitors are looking for the quickest path to improved ad outcomes.",
+            "ad_reasoning": "The linear value chain makes the product easy to understand and supports a direct contact-style close."
+          },
+          {
+            "ad_name": "Comparison \u2014 Built for Ads & Product Growth (Not Generic)",
+            "ad_type": "CAROUSEL",
+            "copy_angle": "Comparison",
+            "hook": "Generic copy won\u2019t fix your Meta growth.",
+            "ad_copy": {
+              "primary_text": "Spotnxt is specifically positioned for ads and product growth: AI agent + conversion-focused onboarding instructions and copy drafts.",
+              "headline": "Meta Growth, Not Generic Copy",
+              "description": "Positioned for ads + product"
+            },
+            "creative": {
+              "call_to_action": "SEND_MESSAGE",
+              "destination_url": "",
+              "image_hash": ""
+            },
+            "image_prompt": "Premium, high-end graphic design poster for Spotnxt. Create a 3-panel carousel in one 16:9 image: Panel 1 \u201cGeneric AI Copy\u201d with a plain document icon; Panel 2 \u201cSpotnxt\u201d with an AI agent icon and the words \u201cAds + Product Growth\u201d; Panel 3 \u201cConversion-ready website copy draft\u201d. Use teal/charcoal palette, ample negative space, elegant typography, not clumsy. Explicitly include this text exactly (English): \"Built for ads + product growth\" and \"Spotnxt \u2014 AI growth agent\". Ensure integrated readable text. 16:9 aspect ratio, 8k resolution.",
+            "pain_point": "High-intent users need reassurance that Spotnxt is purpose-built for measurable growth.",
+            "ad_reasoning": "Comparison in the hot stage reduces skepticism and helps visitors decide faster."
+          }
+        ]
+      }
+    ],
+    "currency": "INR",
+    "funnel_available": {
+      "warm": false,
+      "hot": false,
+      "pixel_available": false
+    },
+    "product_intelligence": {
+      "product_type": "saas",
+      "price_tier": "mid_ticket",
+      "buying_intent": "research",
+      "sales_cycle": "short",
+      "niche": "AI ad growth",
+      "target_geography": "national",
+      "ideal_customer_profile": "Indian D2C/ecommerce and performance marketers who run Meta ads and want faster improvements in ROAS/CPA using an AI growth agent without writing/iterating endless ad copy and experiments.",
+      "competitors": [
+        "AdCreative.ai",
+        "Jasper",
+        "Meta automation/agency services"
+      ],
+      "customer_pains": [
+        "Ad performance plateaus and ROAS drops despite ongoing spend",
+        "Time-consuming manual ad copy/creative iteration and A/B testing",
+        "Lack of consistent experimentation and growth strategy for products/ads"
+      ],
+      "customer_desires": [
+        "Higher conversions and improved ROAS/CPA from Meta ads",
+        "Faster, more reliable ad iterations with less effort",
+        "Clear guidance/automation to scale product and ad growth"
+      ],
+      "unique_differentiators": [
+        "AI growth agent specifically positioned for ads and product growth (Spotnxt)",
+        "Ready-to-use, high-conversion website copy draft plus conversion-focused onboarding instructions"
+      ],
+      "core_value_proposition": "Spotnxt helps Indian advertisers improve Meta ad and product growth faster by turning insights into conversion-ready copy and automated growth execution.",
+      "recommended_objective": "OUTCOME_SALES",
+      "recommended_funnel_stages": [
+        "COLD",
+        "WARM"
+      ],
+      "recommended_adset_count": 4,
+      "recommended_ads_per_set": 4,
+      "recommended_creative": "video",
+      "reasoning": "Given the research intent and AI-driven SaaS offer, a short but sales-led approach fits, with multiple ad sets to test key buyer segments (performance marketers, D2C brands, agencies, and ecommerce founders). Four ads per set supports testing different value angles (ROAS, speed, automation, and conversion copy/website outcomes)."
+    },
+    "total_adsets": 4,
+    "total_ads": 12
+  }
+}

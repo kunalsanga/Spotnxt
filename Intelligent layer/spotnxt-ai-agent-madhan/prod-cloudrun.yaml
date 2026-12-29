@@ -1,0 +1,144 @@
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  annotations:
+    run.googleapis.com/ingress: all
+    run.googleapis.com/ingress-status: all
+    run.googleapis.com/maxScale: '4'
+    run.googleapis.com/operation-id: e9b04ec6-c5ad-48a2-9ce2-2c9efc0db297
+    run.googleapis.com/urls: '["https://spotnxt-agent-339071707638.asia-east1.run.app","https://spotnxt-agent-dh2imyx4la-de.a.run.app"]'
+    serving.knative.dev/creator: manikandan.amuthan91@gmail.com
+    serving.knative.dev/lastModifier: manikandan.amuthan91@gmail.com
+  creationTimestamp: '2025-11-17T07:32:40.647990Z'
+  generation: 3
+  labels:
+    cloud.googleapis.com/location: asia-east1
+  name: spotnxt-agent
+  namespace: '339071707638'
+  resourceVersion: AAZDyfcx1XY
+  selfLink: /apis/serving.knative.dev/v1/namespaces/339071707638/services/spotnxt-agent
+  uid: 8772eb8e-c6d4-47e1-b8f0-ee8c3130660a
+spec:
+  template:
+    metadata:
+      annotations:
+        force-redeploy: '4'
+        run.googleapis.com/launch-stage: BETA
+        run.googleapis.com/vpc-access-connector: spotnxt-connector-6
+        run.googleapis.com/vpc-access-egress: all-traffic
+      labels:
+        run.googleapis.com/startupProbeType: Default
+    spec:
+      containerConcurrency: 1
+      containers:
+      - env:
+        - name: ENV
+          value: production
+        - name: BACKEND_URL
+          value: https://backend.spotnxt.com
+        - name: GOOGLE_REDIRECT_URI
+          value: https://backend.spotnxt.com/api/auth/google/callback
+        - name: META_REDIRECT_URI
+          value: https://backend.spotnxt.com/api/auth/meta/callback
+        - name: AZURE_OPENAI_ENDPOINT
+          value: https://patelpriyankajethwa-594-resource.cognitiveservices.azure.com/
+        - name: AZURE_API_VERSION
+          value: 2025-01-01-preview
+        - name: AZURE_FAST_MODEL_DEPLOYMENT
+          value: gpt-4.1-nano
+        - name: AZURE_POWERFUL_MODEL_DEPLOYMENT
+          value: gpt-4.1-nano
+        - name: GOOGLE_CLIENT_ID
+          value: 770629810524-7qs2bdu1dt29dnr1c69b3kqh4t74amnv.apps.googleusercontent.com
+        - name: META_CLIENT_ID
+          value: '1740245226897169'
+        - name: PAYNIMO_MERCHANT_ID
+          value: L1098776
+        - name: PAYNIMO_SCHEME
+          value: FIRST
+        - name: FRONTEND_URL
+          value: https://www.spotnxt.com
+        - name: SYSTEM_PROMPT
+          value: You are an expert AI assistant for Meta Ads analysis and optimization.
+            Your goal is to provide structured, data-driven, and actionable insights.
+            When asked for JSON, you must only output a valid JSON object.
+        - name: SYNC_DATABASE_URL
+          valueFrom:
+            secretKeyRef:
+              key: latest
+              name: prod-sync-db-url
+        - name: ASYNC_DATABASE_URL
+          valueFrom:
+            secretKeyRef:
+              key: latest
+              name: prod-async-db-url
+        - name: JWT_SECRET
+          valueFrom:
+            secretKeyRef:
+              key: latest
+              name: prod-jwt-secret
+        - name: AZURE_OPENAI_KEY
+          valueFrom:
+            secretKeyRef:
+              key: latest
+              name: prod-azure-openai-key
+        - name: GOOGLE_CLIENT_SECRET
+          valueFrom:
+            secretKeyRef:
+              key: latest
+              name: prod-google-client-secret
+        - name: META_CLIENT_SECRET
+          valueFrom:
+            secretKeyRef:
+              key: latest
+              name: prod-meta-client-secret
+        - name: PAYNIMO_ENCRYPTION_KEY
+          valueFrom:
+            secretKeyRef:
+              key: latest
+              name: prod-paynimo-key
+        - name: PAYNIMO_ENCRYPTION_IV
+          valueFrom:
+            secretKeyRef:
+              key: latest
+              name: prod-paynimo-iv
+        image: asia-east1-docker.pkg.dev/spotnxt-backend-478309/spotnxt-repo/spotnxt-agent:1.0.0
+        ports:
+        - containerPort: 8080
+          name: http1
+        resources:
+          limits:
+            cpu: 500m
+            memory: 512Mi
+        startupProbe:
+          failureThreshold: 1
+          periodSeconds: 240
+          tcpSocket:
+            port: 8080
+          timeoutSeconds: 240
+      serviceAccountName: spotnxt-agent-sa@spotnxt-backend-478309.iam.gserviceaccount.com
+      timeoutSeconds: 300
+  traffic:
+  - latestRevision: true
+    percent: 100
+status:
+  address:
+    url: https://spotnxt-agent-dh2imyx4la-de.a.run.app
+  conditions:
+  - lastTransitionTime: '2025-11-17T13:02:54.989686Z'
+    status: 'True'
+    type: Ready
+  - lastTransitionTime: '2025-11-17T13:02:53.691127Z'
+    status: 'True'
+    type: ConfigurationsReady
+  - lastTransitionTime: '2025-11-17T13:02:54.933763Z'
+    status: 'True'
+    type: RoutesReady
+  latestCreatedRevisionName: spotnxt-agent-00003-s9r
+  latestReadyRevisionName: spotnxt-agent-00003-s9r
+  observedGeneration: 3
+  traffic:
+  - latestRevision: true
+    percent: 100
+    revisionName: spotnxt-agent-00003-s9r
+  url: https://spotnxt-agent-dh2imyx4la-de.a.run.app

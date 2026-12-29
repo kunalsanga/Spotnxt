@@ -1,0 +1,766 @@
+{
+	"info": {
+		"_postman_id": "cp-program-2026",
+		"name": "SpotNXT — Channel Partner Program",
+		"description": "Complete API collection for the Channel Partner Program.\n\n## Setup\n1. Set `base_url` variable (default: http://localhost:8080)\n2. Login as Admin first → token auto-saved to `admin_token`\n3. Create a Partner → token auto-saved to `partner_token` on login\n4. Test all endpoints in order\n\n## Flow\nAdmin Login → Create Partner → Partner Login → Dashboard → Referrals → Commissions → Payouts",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "http://localhost:8080/api",
+			"type": "string"
+		},
+		{
+			"key": "admin_token",
+			"value": "",
+			"type": "string"
+		},
+		{
+			"key": "partner_token",
+			"value": "",
+			"type": "string"
+		},
+		{
+			"key": "partner_id",
+			"value": "",
+			"type": "string"
+		},
+		{
+			"key": "payout_id",
+			"value": "",
+			"type": "string"
+		}
+	],
+	"item": [
+		{
+			"name": "0. Prerequisites",
+			"item": [
+				{
+					"name": "Health Check",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/../health",
+							"host": ["{{base_url}}"],
+							"path": ["..", "health"]
+						}
+					}
+				},
+				{
+					"name": "Admin Login",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"var jsonData = pm.response.json();",
+									"if (jsonData.access_token) {",
+									"    pm.collectionVariables.set('admin_token', jsonData.access_token);",
+									"    console.log('✅ Admin token saved');",
+									"}"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"admin@spotnxt.com\",\n    \"password\": \"your_admin_password\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/admin/auth/login",
+							"host": ["{{base_url}}"],
+							"path": ["admin", "auth", "login"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "1. Admin — Partner Management",
+			"item": [
+				{
+					"name": "Create Partner",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"var jsonData = pm.response.json();",
+									"if (jsonData.id) {",
+									"    pm.collectionVariables.set('partner_id', jsonData.id);",
+									"    console.log('✅ Partner ID saved: ' + jsonData.id);",
+									"    console.log('📎 Referral Code: ' + jsonData.referral_code);",
+									"    console.log('🔗 Referral Link: ' + jsonData.referral_link);",
+									"}"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							},
+							{
+								"key": "Authorization",
+								"value": "Bearer {{admin_token}}"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Digital Agency Pro\",\n    \"email\": \"partner@digitalagency.com\",\n    \"phone\": \"+91-9876543210\",\n    \"company_name\": \"Digital Agency Pro Pvt Ltd\",\n    \"partner_type\": \"agency\",\n    \"commission_type\": \"percentage\",\n    \"commission_value\": 15.0,\n    \"commission_duration\": \"lifetime\",\n    \"password\": \"Partner@2026\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/admin/partners",
+							"host": ["{{base_url}}"],
+							"path": ["admin", "partners"]
+						}
+					}
+				},
+				{
+					"name": "Create Partner (Fixed Commission)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							},
+							{
+								"key": "Authorization",
+								"value": "Bearer {{admin_token}}"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Freelancer Ravi\",\n    \"email\": \"ravi.freelance@gmail.com\",\n    \"phone\": \"+91-8765432109\",\n    \"partner_type\": \"individual\",\n    \"commission_type\": \"fixed\",\n    \"commission_value\": 500,\n    \"commission_duration\": \"one_time\",\n    \"password\": \"Ravi@2026\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/admin/partners",
+							"host": ["{{base_url}}"],
+							"path": ["admin", "partners"]
+						}
+					}
+				},
+				{
+					"name": "List All Partners",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{admin_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/admin/partners",
+							"host": ["{{base_url}}"],
+							"path": ["admin", "partners"]
+						}
+					}
+				},
+				{
+					"name": "List Partners (with search)",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{admin_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/admin/partners?search=digital&page=1&limit=10",
+							"host": ["{{base_url}}"],
+							"path": ["admin", "partners"],
+							"query": [
+								{ "key": "search", "value": "digital" },
+								{ "key": "page", "value": "1" },
+								{ "key": "limit", "value": "10" }
+							]
+						}
+					}
+				},
+				{
+					"name": "List Partners (filter by status)",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{admin_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/admin/partners?status=active",
+							"host": ["{{base_url}}"],
+							"path": ["admin", "partners"],
+							"query": [
+								{ "key": "status", "value": "active" }
+							]
+						}
+					}
+				},
+				{
+					"name": "Get Partner Details",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{admin_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/admin/partners/{{partner_id}}",
+							"host": ["{{base_url}}"],
+							"path": ["admin", "partners", "{{partner_id}}"]
+						}
+					}
+				},
+				{
+					"name": "Update Partner",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							},
+							{
+								"key": "Authorization",
+								"value": "Bearer {{admin_token}}"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Digital Agency Pro (Updated)\",\n    \"commission_value\": 20.0,\n    \"commission_duration\": \"12_months\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/admin/partners/{{partner_id}}",
+							"host": ["{{base_url}}"],
+							"path": ["admin", "partners", "{{partner_id}}"]
+						}
+					}
+				},
+				{
+					"name": "Toggle Partner Status (Activate/Deactivate)",
+					"request": {
+						"method": "PATCH",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{admin_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/admin/partners/{{partner_id}}/status",
+							"host": ["{{base_url}}"],
+							"path": ["admin", "partners", "{{partner_id}}", "status"]
+						}
+					}
+				},
+				{
+					"name": "Get Partner's Referred Users",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{admin_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/admin/partners/{{partner_id}}/referrals?page=1&limit=20",
+							"host": ["{{base_url}}"],
+							"path": ["admin", "partners", "{{partner_id}}", "referrals"],
+							"query": [
+								{ "key": "page", "value": "1" },
+								{ "key": "limit", "value": "20" }
+							]
+						}
+					}
+				},
+				{
+					"name": "Get Partner's Commissions",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{admin_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/admin/partners/{{partner_id}}/commissions?page=1&limit=20",
+							"host": ["{{base_url}}"],
+							"path": ["admin", "partners", "{{partner_id}}", "commissions"],
+							"query": [
+								{ "key": "page", "value": "1" },
+								{ "key": "limit", "value": "20" }
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "2. Admin — Payout Management",
+			"item": [
+				{
+					"name": "Get All Payout Requests",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{admin_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/admin/partners/payouts",
+							"host": ["{{base_url}}"],
+							"path": ["admin", "partners", "payouts"]
+						}
+					}
+				},
+				{
+					"name": "Get Payouts (filter: requested)",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{admin_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/admin/partners/payouts?status=requested",
+							"host": ["{{base_url}}"],
+							"path": ["admin", "partners", "payouts"],
+							"query": [
+								{ "key": "status", "value": "requested" }
+							]
+						}
+					}
+				},
+				{
+					"name": "Approve Payout",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							},
+							{
+								"key": "Authorization",
+								"value": "Bearer {{admin_token}}"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"action\": \"approve\",\n    \"notes\": \"Processed via NEFT transfer\",\n    \"transaction_ref\": \"NEFT-20260620-001234\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/admin/partners/payouts/{{payout_id}}/process",
+							"host": ["{{base_url}}"],
+							"path": ["admin", "partners", "payouts", "{{payout_id}}", "process"]
+						}
+					}
+				},
+				{
+					"name": "Reject Payout",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							},
+							{
+								"key": "Authorization",
+								"value": "Bearer {{admin_token}}"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"action\": \"reject\",\n    \"notes\": \"Bank details invalid. Please update and re-request.\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/admin/partners/payouts/{{payout_id}}/process",
+							"host": ["{{base_url}}"],
+							"path": ["admin", "partners", "payouts", "{{payout_id}}", "process"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "3. Partner Portal — Auth",
+			"item": [
+				{
+					"name": "Partner Login",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"var jsonData = pm.response.json();",
+									"if (jsonData.access_token) {",
+									"    pm.collectionVariables.set('partner_token', jsonData.access_token);",
+									"    console.log('✅ Partner token saved');",
+									"    console.log('👤 Partner: ' + jsonData.partner.name);",
+									"    console.log('📎 Code: ' + jsonData.partner.referral_code);",
+									"}"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"partner@digitalagency.com\",\n    \"password\": \"Partner@2026\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/partner/auth/login",
+							"host": ["{{base_url}}"],
+							"path": ["partner", "auth", "login"]
+						}
+					}
+				},
+				{
+					"name": "Get My Profile",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{partner_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/partner/auth/me",
+							"host": ["{{base_url}}"],
+							"path": ["partner", "auth", "me"]
+						}
+					}
+				},
+				{
+					"name": "Change Password",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							},
+							{
+								"key": "Authorization",
+								"value": "Bearer {{partner_token}}"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"current_password\": \"Partner@2026\",\n    \"new_password\": \"NewPartner@2026\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/partner/auth/change-password",
+							"host": ["{{base_url}}"],
+							"path": ["partner", "auth", "change-password"]
+						}
+					}
+				},
+				{
+					"name": "Update Profile & Bank Details",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							},
+							{
+								"key": "Authorization",
+								"value": "Bearer {{partner_token}}"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Digital Agency Pro\",\n    \"phone\": \"+91-9876543210\",\n    \"company_name\": \"Digital Agency Pro Pvt Ltd\",\n    \"bank_account_name\": \"Digital Agency Pro Pvt Ltd\",\n    \"bank_account_number\": \"1234567890123456\",\n    \"bank_ifsc\": \"HDFC0001234\",\n    \"upi_id\": \"agency@upi\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/partner/auth/profile",
+							"host": ["{{base_url}}"],
+							"path": ["partner", "auth", "profile"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "4. Partner Portal — Dashboard",
+			"item": [
+				{
+					"name": "Dashboard Summary",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{partner_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/partner/dashboard/summary",
+							"host": ["{{base_url}}"],
+							"path": ["partner", "dashboard", "summary"]
+						},
+						"description": "Main dashboard data — shows partner info, referral stats, and earnings breakdown."
+					}
+				},
+				{
+					"name": "My Referrals",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{partner_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/partner/dashboard/referrals?page=1&limit=20",
+							"host": ["{{base_url}}"],
+							"path": ["partner", "dashboard", "referrals"],
+							"query": [
+								{ "key": "page", "value": "1" },
+								{ "key": "limit", "value": "20" }
+							]
+						},
+						"description": "List of users who signed up via this partner's referral link."
+					}
+				},
+				{
+					"name": "My Commissions",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{partner_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/partner/dashboard/commissions?page=1&limit=20",
+							"host": ["{{base_url}}"],
+							"path": ["partner", "dashboard", "commissions"],
+							"query": [
+								{ "key": "page", "value": "1" },
+								{ "key": "limit", "value": "20" }
+							]
+						},
+						"description": "Per-payment commission history — shows which user's payment generated what commission."
+					}
+				},
+				{
+					"name": "Earnings Chart (Monthly)",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{partner_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/partner/dashboard/earnings-chart?period=monthly",
+							"host": ["{{base_url}}"],
+							"path": ["partner", "dashboard", "earnings-chart"],
+							"query": [
+								{ "key": "period", "value": "monthly" }
+							]
+						},
+						"description": "Earnings data for chart visualization. Periods: daily, weekly, monthly."
+					}
+				},
+				{
+					"name": "Earnings Chart (Daily)",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{partner_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/partner/dashboard/earnings-chart?period=daily",
+							"host": ["{{base_url}}"],
+							"path": ["partner", "dashboard", "earnings-chart"],
+							"query": [
+								{ "key": "period", "value": "daily" }
+							]
+						}
+					}
+				},
+				{
+					"name": "My Payouts",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{partner_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/partner/dashboard/payouts",
+							"host": ["{{base_url}}"],
+							"path": ["partner", "dashboard", "payouts"]
+						},
+						"description": "Payout request history for this partner."
+					}
+				},
+				{
+					"name": "Request Payout (Bank Transfer)",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"var jsonData = pm.response.json();",
+									"if (jsonData.id) {",
+									"    pm.collectionVariables.set('payout_id', jsonData.id);",
+									"    console.log('✅ Payout ID saved: ' + jsonData.id);",
+									"}"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							},
+							{
+								"key": "Authorization",
+								"value": "Bearer {{partner_token}}"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"amount\": 5000.00,\n    \"method\": \"bank_transfer\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/partner/dashboard/payouts/request",
+							"host": ["{{base_url}}"],
+							"path": ["partner", "dashboard", "payouts", "request"]
+						},
+						"description": "Request a payout. Requires bank details to be set. Amount must be <= pending_payout balance."
+					}
+				},
+				{
+					"name": "Request Payout (UPI)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							},
+							{
+								"key": "Authorization",
+								"value": "Bearer {{partner_token}}"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"amount\": 2000.00,\n    \"method\": \"upi\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/partner/dashboard/payouts/request",
+							"host": ["{{base_url}}"],
+							"path": ["partner", "dashboard", "payouts", "request"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "5. Auth — Partner Referral Flow",
+			"item": [
+				{
+					"name": "Google Login with Partner Code",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/auth/google/login?partner=PTR-DIGITALAG-XXXX",
+							"host": ["{{base_url}}"],
+							"path": ["auth", "google", "login"],
+							"query": [
+								{
+									"key": "partner",
+									"value": "PTR-DIGITALAG-XXXX",
+									"description": "Replace with actual referral_code from partner creation"
+								}
+							]
+						},
+						"description": "Simulates a user clicking the partner's referral link. The partner code is passed through Google OAuth state and attributed to the new user on signup.\n\n⚠️ This will redirect to Google — use in browser, not Postman."
+					}
+				},
+				{
+					"name": "Google Login with Partner + Referral Code",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/auth/google/login?partner=PTR-DIGITALAG-XXXX&ref=USER-REF-CODE",
+							"host": ["{{base_url}}"],
+							"path": ["auth", "google", "login"],
+							"query": [
+								{
+									"key": "partner",
+									"value": "PTR-DIGITALAG-XXXX",
+									"description": "Channel partner referral code"
+								},
+								{
+									"key": "ref",
+									"value": "USER-REF-CODE",
+									"description": "Optional user-to-user referral code"
+								}
+							]
+						},
+						"description": "Both partner attribution and user referral can work together."
+					}
+				}
+			]
+		}
+	]
+}

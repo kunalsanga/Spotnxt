@@ -1,0 +1,68 @@
+[
+  {
+    "user_id": 1,
+    "ad_account_id": "act_398097611328870",
+    "meta_audience_id": "aud_672854124893608",
+    "audience_type": "WARM",
+    "subtype": "WEBSITE",
+    "name": "Website Visitors 30 Days - Mock Meta Account 1",
+    "description": "Retargeting audience",
+    "record_count": 17317,
+    "status": "READY"
+  },
+  {
+    "user_id": 1,
+    "ad_account_id": "act_398097611328870",
+    "meta_audience_id": "aud_128807179613722",
+    "audience_type": "WARM",
+    "subtype": "WEBSITE",
+    "name": "Website Visitors 30 Days - Mock Meta Account 1",
+    "description": "Retargeting audience",
+    "record_count": 10544,
+    "status": "READY"
+  },
+  {
+    "user_id": 1,
+    "ad_account_id": "act_528517109012460",
+    "meta_audience_id": "aud_818651640862618",
+    "audience_type": "WARM",
+    "subtype": "WEBSITE",
+    "name": "Website Visitors 30 Days - Mock Meta Account 2",
+    "description": "Retargeting audience",
+    "record_count": 32520,
+    "status": "READY"
+  },
+  {
+    "user_id": 1,
+    "ad_account_id": "act_528517109012460",
+    "meta_audience_id": "aud_535115754567763",
+    "audience_type": "WARM",
+    "subtype": "WEBSITE",
+    "name": "Website Visitors 30 Days - Mock Meta Account 2",
+    "description": "Retargeting audience",
+    "record_count": 21431,
+    "status": "READY"
+  },
+  {
+    "user_id": 1,
+    "ad_account_id": "act_309437694757273",
+    "meta_audience_id": "aud_346108776382335",
+    "audience_type": "WARM",
+    "subtype": "WEBSITE",
+    "name": "Website Visitors 30 Days - Mock Meta Account 3",
+    "description": "Retargeting audience",
+    "record_count": 19695,
+    "status": "READY"
+  },
+  {
+    "user_id": 1,
+    "ad_account_id": "act_309437694757273",
+    "meta_audience_id": "aud_544545150806487",
+    "audience_type": "WARM",
+    "subtype": "WEBSITE",
+    "name": "Website Visitors 30 Days - Mock Meta Account 3",
+    "description": "Retargeting audience",
+    "record_count": 49709,
+    "status": "READY"
+  }
+]

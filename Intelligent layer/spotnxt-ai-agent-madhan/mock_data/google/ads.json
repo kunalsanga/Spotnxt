@@ -1,0 +1,1002 @@
+[
+  {
+    "ad_id": "g_ad_789958382774511",
+    "ad_group_id": "g_adg_352108818950667",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 1"
+      },
+      {
+        "text": "Headline B 1"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_198722207387339",
+    "ad_group_id": "g_adg_544474819769349",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 2"
+      },
+      {
+        "text": "Headline B 2"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_147304844244349",
+    "ad_group_id": "g_adg_508153969309156",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 3"
+      },
+      {
+        "text": "Headline B 3"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_598221406218490",
+    "ad_group_id": "g_adg_861383231232229",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 4"
+      },
+      {
+        "text": "Headline B 4"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_360594192499309",
+    "ad_group_id": "g_adg_492786217950884",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 5"
+      },
+      {
+        "text": "Headline B 5"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_261630437974737",
+    "ad_group_id": "g_adg_636655595560643",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 6"
+      },
+      {
+        "text": "Headline B 6"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_681635186237316",
+    "ad_group_id": "g_adg_430968062761894",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 7"
+      },
+      {
+        "text": "Headline B 7"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_304126136722676",
+    "ad_group_id": "g_adg_321359452193386",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 8"
+      },
+      {
+        "text": "Headline B 8"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_430596756824679",
+    "ad_group_id": "g_adg_586366689233792",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 9"
+      },
+      {
+        "text": "Headline B 9"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_861521432865579",
+    "ad_group_id": "g_adg_304286714209983",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 10"
+      },
+      {
+        "text": "Headline B 10"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_707006932395778",
+    "ad_group_id": "g_adg_863101014698098",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 11"
+      },
+      {
+        "text": "Headline B 11"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_274913993626533",
+    "ad_group_id": "g_adg_563235781077356",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 12"
+      },
+      {
+        "text": "Headline B 12"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_713807228598426",
+    "ad_group_id": "g_adg_702396351591203",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 13"
+      },
+      {
+        "text": "Headline B 13"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_695745407870203",
+    "ad_group_id": "g_adg_329260766277127",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 14"
+      },
+      {
+        "text": "Headline B 14"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_586351559258402",
+    "ad_group_id": "g_adg_735788806801299",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 15"
+      },
+      {
+        "text": "Headline B 15"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_473562854967276",
+    "ad_group_id": "g_adg_352108818950667",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 16"
+      },
+      {
+        "text": "Headline B 16"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_201868716351163",
+    "ad_group_id": "g_adg_544474819769349",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 17"
+      },
+      {
+        "text": "Headline B 17"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_535759468631447",
+    "ad_group_id": "g_adg_508153969309156",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 18"
+      },
+      {
+        "text": "Headline B 18"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_463841902190131",
+    "ad_group_id": "g_adg_861383231232229",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 19"
+      },
+      {
+        "text": "Headline B 19"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_746702865803228",
+    "ad_group_id": "g_adg_492786217950884",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 20"
+      },
+      {
+        "text": "Headline B 20"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_152864690139421",
+    "ad_group_id": "g_adg_636655595560643",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 21"
+      },
+      {
+        "text": "Headline B 21"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_133776799182746",
+    "ad_group_id": "g_adg_430968062761894",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 22"
+      },
+      {
+        "text": "Headline B 22"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_923820786024838",
+    "ad_group_id": "g_adg_321359452193386",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 23"
+      },
+      {
+        "text": "Headline B 23"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_692879251823848",
+    "ad_group_id": "g_adg_586366689233792",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 24"
+      },
+      {
+        "text": "Headline B 24"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_997156021749743",
+    "ad_group_id": "g_adg_304286714209983",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 25"
+      },
+      {
+        "text": "Headline B 25"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_436396068775657",
+    "ad_group_id": "g_adg_863101014698098",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 26"
+      },
+      {
+        "text": "Headline B 26"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_980246590772541",
+    "ad_group_id": "g_adg_563235781077356",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 27"
+      },
+      {
+        "text": "Headline B 27"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_680403013313973",
+    "ad_group_id": "g_adg_702396351591203",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 28"
+      },
+      {
+        "text": "Headline B 28"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_484175896001121",
+    "ad_group_id": "g_adg_329260766277127",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 29"
+      },
+      {
+        "text": "Headline B 29"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_611963884463824",
+    "ad_group_id": "g_adg_735788806801299",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 30"
+      },
+      {
+        "text": "Headline B 30"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_894502167257430",
+    "ad_group_id": "g_adg_352108818950667",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 31"
+      },
+      {
+        "text": "Headline B 31"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_368117084146031",
+    "ad_group_id": "g_adg_544474819769349",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 32"
+      },
+      {
+        "text": "Headline B 32"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_777673443583162",
+    "ad_group_id": "g_adg_508153969309156",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 33"
+      },
+      {
+        "text": "Headline B 33"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_284406099076845",
+    "ad_group_id": "g_adg_861383231232229",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 34"
+      },
+      {
+        "text": "Headline B 34"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_423617920263425",
+    "ad_group_id": "g_adg_492786217950884",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 35"
+      },
+      {
+        "text": "Headline B 35"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_639342727673589",
+    "ad_group_id": "g_adg_636655595560643",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 36"
+      },
+      {
+        "text": "Headline B 36"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_806407544110484",
+    "ad_group_id": "g_adg_430968062761894",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 37"
+      },
+      {
+        "text": "Headline B 37"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_682699961212261",
+    "ad_group_id": "g_adg_321359452193386",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 38"
+      },
+      {
+        "text": "Headline B 38"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_659749615933492",
+    "ad_group_id": "g_adg_586366689233792",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 39"
+      },
+      {
+        "text": "Headline B 39"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  },
+  {
+    "ad_id": "g_ad_522818221550873",
+    "ad_group_id": "g_adg_304286714209983",
+    "status": "ENABLED",
+    "ad_type": "RESPONSIVE_SEARCH_AD",
+    "headlines": [
+      {
+        "text": "Headline A 40"
+      },
+      {
+        "text": "Headline B 40"
+      }
+    ],
+    "descriptions": [
+      {
+        "text": "Buy our awesome product"
+      },
+      {
+        "text": "Best in the market"
+      }
+    ],
+    "final_urls": [
+      "https://example.com/landing"
+    ]
+  }
+]

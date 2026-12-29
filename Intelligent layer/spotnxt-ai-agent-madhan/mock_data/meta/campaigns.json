@@ -1,0 +1,74 @@
+[
+  {
+    "fb_campaign_id": "camp_876755225695057",
+    "ad_account_id": "act_528517109012460",
+    "name": "SALES Campaign - Fatigue (1)",
+    "status": "ACTIVE",
+    "objective": "SALES",
+    "daily_budget": 50,
+    "start_time": "2026-07-07T13:18:15.992995"
+  },
+  {
+    "fb_campaign_id": "camp_610222946839743",
+    "ad_account_id": "act_309437694757273",
+    "name": "TRAFFIC Campaign - Fatigue (2)",
+    "status": "ACTIVE",
+    "objective": "TRAFFIC",
+    "daily_budget": 100,
+    "start_time": "2026-07-07T13:18:15.992995"
+  },
+  {
+    "fb_campaign_id": "camp_601423703157316",
+    "ad_account_id": "act_528517109012460",
+    "name": "SALES Campaign - Fatigue (3)",
+    "status": "ACTIVE",
+    "objective": "SALES",
+    "daily_budget": 50,
+    "start_time": "2026-07-07T13:18:15.992995"
+  },
+  {
+    "fb_campaign_id": "camp_835149948635230",
+    "ad_account_id": "act_528517109012460",
+    "name": "APP_PROMOTION Campaign - Underperforming (4)",
+    "status": "ACTIVE",
+    "objective": "APP_PROMOTION",
+    "daily_budget": 50,
+    "start_time": "2026-07-07T13:18:15.992995"
+  },
+  {
+    "fb_campaign_id": "camp_377485728077125",
+    "ad_account_id": "act_309437694757273",
+    "name": "SALES Campaign - Average (5)",
+    "status": "ACTIVE",
+    "objective": "SALES",
+    "daily_budget": 500,
+    "start_time": "2026-07-07T13:18:15.992995"
+  },
+  {
+    "fb_campaign_id": "camp_575609559443652",
+    "ad_account_id": "act_398097611328870",
+    "name": "AWARENESS Campaign - Fatigue (6)",
+    "status": "ACTIVE",
+    "objective": "AWARENESS",
+    "daily_budget": 200,
+    "start_time": "2026-07-07T13:18:15.992995"
+  },
+  {
+    "fb_campaign_id": "camp_401964901818023",
+    "ad_account_id": "act_528517109012460",
+    "name": "TRAFFIC Campaign - Average (7)",
+    "status": "ACTIVE",
+    "objective": "TRAFFIC",
+    "daily_budget": 50,
+    "start_time": "2026-07-07T13:18:15.992995"
+  },
+  {
+    "fb_campaign_id": "camp_432291701879833",
+    "ad_account_id": "act_309437694757273",
+    "name": "APP_PROMOTION Campaign - Fatigue (8)",
+    "status": "ACTIVE",
+    "objective": "APP_PROMOTION",
+    "daily_budget": 200,
+    "start_time": "2026-07-07T13:18:15.992995"
+  }
+]

@@ -1,0 +1,42 @@
+﻿=== Checking branded_content_advertisable_medias ===
+Status: 400
+Body: {
+  "error": {
+    "message": "(#1) An unknown error occurred",
+    "type": "OAuthException",
+    "code": 1,
+    "fbtrace_id": "AqX5bhm4JgiDJ0Z7-_Z6OLZ"
+  }
+}
+
+--- Testing: Partnership: source_instagram_media_id + object_id + instagram_branded_content(our_id) ---
+Payload keys: ['name', 'source_instagram_media_id', 'object_id', 'instagram_user_id', 'instagram_branded_content', 'call_to_action']
+Response Status: 400
+Response Body: {
+  "error": {
+    "message": "Permissions error",
+    "type": "OAuthException",
+    "code": 200,
+    "error_subcode": 3867105,
+    "is_transient": false,
+    "error_user_title": "Review 1 error",
+    "error_user_msg": "This content can't be used for your partnership ad. Select different content.",
+    "fbtrace_id": "AyK61sQVtgyJDYB9Fgsvt45"
+  }
+}
+
+--- Testing: Top-level fields, NO CTA at all ---
+Payload keys: ['name', 'source_instagram_media_id', 'object_id', 'instagram_user_id']
+Response Status: 400
+Response Body: {
+  "error": {
+    "message": "Invalid parameter",
+    "type": "OAuthException",
+    "code": 100,
+    "error_subcode": 2875138,
+    "is_transient": false,
+    "error_user_title": "Instagram media not found",
+    "error_user_msg": "The Instagram media 18125277838616328 does not correspond to any existing media. The media may have been deleted.",
+    "fbtrace_id": "AM_A47oazSyZySHSIxmnvkh"
+  }
+}

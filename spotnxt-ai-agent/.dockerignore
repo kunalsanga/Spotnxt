@@ -1,0 +1,18 @@
+# Local secrets
+.env
+*.env.local
+
+# Git and project configuration
+.git
+.gitignore
+.dockerignore
+README.md
+app.yaml
+app.uat.yaml
+service.yaml
+
+# Python cache and virtual environment
+__pycache__/
+*.pyc
+.pytest_cache
+agent-venv/

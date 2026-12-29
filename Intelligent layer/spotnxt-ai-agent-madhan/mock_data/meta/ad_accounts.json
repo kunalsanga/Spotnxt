@@ -1,0 +1,23 @@
+[
+  {
+    "fb_account_id": "act_398097611328870",
+    "name": "Mock Meta Account 1",
+    "currency": "USD",
+    "timezone": "America/Los_Angeles",
+    "pixel_id": "pixel_340800872879789"
+  },
+  {
+    "fb_account_id": "act_528517109012460",
+    "name": "Mock Meta Account 2",
+    "currency": "USD",
+    "timezone": "America/Los_Angeles",
+    "pixel_id": "pixel_731738860215523"
+  },
+  {
+    "fb_account_id": "act_309437694757273",
+    "name": "Mock Meta Account 3",
+    "currency": "USD",
+    "timezone": "America/Los_Angeles",
+    "pixel_id": "pixel_909105436904316"
+  }
+]

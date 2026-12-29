@@ -1,0 +1,50 @@
+# 1,000-brand live benchmark — real consumer/DTC brands
+# Format: Brand Name,page_id (optional — resolver handles name-only)
+# No duplicates. No overlap with brands_live_100.txt.
+
+# ═══════════════════════════════════════════════════════════════
+# FASHION & APPAREL (1–100)
+# ═══════════════════════════════════════════════════════════════
+Tommy Hilfiger
+Calvin Klein
+Ralph Lauren
+Michael Kors
+Coach
+Kate Spade
+Tory Burch
+Gap
+Banana Republic
+Old Navy
+J.Crew
+Anthropologie
+Free People
+Urban Outfitters
+ASOS
+Boohoo
+PrettyLittleThing
+Shein
+Temu
+Uniqlo
+Mango
+Massimo Dutti
+Pull & Bear
+Bershka
+Stradivarius
+COS
+& Other Stories
+Weekday
+Monki
+Esprit
+Tommy Jeans
+Diesel
+True Religion
+7 For All Mankind
+Citizens of Humanity
+AG Jeans
+Frame Denim
+Good American
+Skims
+Fabletics
+Alo Yoga
+Lululemon Athletica
+Athleta

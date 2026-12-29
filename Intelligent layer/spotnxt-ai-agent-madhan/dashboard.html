@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpotNXT Intelligence Layer v1.5 - Developer Console</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#eef2ff',
+                            500: '#6366f1',
+                            600: '#4f46e5',
+                            700: '#4338ca',
+                            900: '#1e1b4b',
+                        },
+                        darkbg: '#070a11',
+                        cardbg: '#111827',
+                        bordercolor: '#1f293d'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'Fira Code', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Marked Markdown Parser -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <style>
+        body {
+            background-color: #070a11;
+            color: #f3f4f6;
+            font-family: 'Inter', sans-serif;
+        }
+        .glass-panel {
+            background: rgba(15, 23, 42, 0.75);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glow-border-cyan {
+            box-shadow: 0 0 15px rgba(6, 182, 212, 0.2);
+        }
+        .glow-border-indigo {
+            box-shadow: 0 0 20px rgba(99, 102, 241, 0.25);
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0b0f19;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1e293b;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #334155;
+        }
+        .markdown-body h1, .markdown-body h2, .markdown-body h3 {
+            font-weight: 700;
+            margin-top: 1em;
+            margin-bottom: 0.5em;
+            color: #f8fafc;
+        }
+        .markdown-body h3 { font-size: 1.1em; color: #38bdf8; }
+        .markdown-body ul { list-style-type: disc; padding-left: 1.5em; margin: 0.5em 0; }
+        .markdown-body p { margin-bottom: 0.75em; line-height: 1.6; }
+        .markdown-body strong { color: #38bdf8; font-weight: 600; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-indigo-500 selection:text-white pb-12">
+
+    <!-- TOP HEADER -->
+    <header class="sticky top-0 z-40 glass-panel border-b border-slate-800/80 px-6 py-3 flex items-center justify-between shadow-2xl">
+        <div class="flex items-center space-x-4">
+            <div class="h-10 w-10 rounded-xl bg-gradient-to-tr from-indigo-600 via-cyan-500 to-emerald-400 p-0.5 shadow-lg shadow-indigo-500/20">
+                <div class="h-full w-full bg-slate-950 rounded-[10px] flex items-center justify-center">
+                    <i class="fa-solid fa-terminal text-cyan-400 text-lg"></i>
+                </div>
+            </div>
+            <div>
+                <div class="flex items-center space-x-2.5">
+                    <h1 class="text-base font-bold tracking-tight text-white">SpotNXT Intelligence Layer</h1>
+                    <span class="px-2 py-0.5 text-[10px] font-mono font-semibold rounded-full bg-indigo-500/10 text-indigo-400 border border-indigo-500/30">Developer Console v1.5</span>
+                </div>
+                <p class="text-xs text-slate-400">Live Backend Proxy & Pipeline Inspection Tool</p>
+            </div>
+        </div>
+
+        <div class="flex items-center space-x-3 text-xs">
+            <!-- TARGET CONFIG BUTTON -->
+            <button onclick="openConfigModal()" class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-slate-700 text-slate-300 font-mono flex items-center gap-2">
+                <i class="fa-solid fa-server text-cyan-400"></i>
+                <span id="targetBackendLabel">http://localhost:8081</span>
+                <i class="fa-solid fa-pen text-[10px] text-slate-500"></i>
+            </button>
+
+            <!-- AUTH TOKEN BUTTON -->
+            <button onclick="openAuthModal()" class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-slate-700 text-slate-300 font-mono flex items-center gap-2">
+                <i class="fa-solid fa-key text-amber-400"></i>
+                <span id="authTokenLabel">Auth Token</span>
+            </button>
+
+            <!-- REPLAY MODE BUTTON -->
+            <button onclick="triggerReplayMode()" class="px-3 py-1.5 rounded-lg bg-gradient-to-r from-emerald-600 to-cyan-600 hover:from-emerald-500 hover:to-cyan-500 text-white font-semibold flex items-center gap-2 shadow-lg shadow-emerald-600/20 transition-all">
+                <i class="fa-solid fa-play-circle text-sm"></i> Replay Cached Session
+            </button>
+
+            <!-- EXPORT SUITE BUTTON -->
+            <button onclick="openExportModal()" class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-indigo-500/50 text-indigo-300 font-semibold flex items-center gap-2 transition-all">
+                <i class="fa-solid fa-download"></i> Export Session
+            </button>
+
+            <!-- BACKEND HEALTH STATUS BADGE -->
+            <div id="healthBadge" class="flex items-center space-x-2 px-3 py-1.5 rounded-lg bg-emerald-950/40 border border-emerald-800/50 text-emerald-400 font-medium">
+                <span class="relative flex h-2 w-2">
+                  <span id="healthPing" class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                  <span id="healthDot" class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                </span>
+                <span id="healthStatusText" class="font-mono">Connected (12ms)</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- METRICS & DEBUG BAR -->
+    <div class="bg-slate-950/90 border-b border-slate-800/80 px-6 py-2.5 text-xs">
+        <div class="grid grid-cols-2 md:grid-cols-7 gap-3 font-mono">
+            <div class="flex items-center justify-between px-3 py-1.5 rounded-lg bg-slate-900/60 border border-slate-800">
+                <span class="text-slate-400">Active Signals:</span>
+                <span id="metricActiveSignals" class="font-bold text-emerald-400">0 / 9</span>
+            </div>
+            <div class="flex items-center justify-between px-3 py-1.5 rounded-lg bg-slate-900/60 border border-slate-800">
+                <span class="text-slate-400">Correlations:</span>
+                <span id="metricCorrelations" class="font-bold text-cyan-400">0 Rules</span>
+            </div>
+            <div class="flex items-center justify-between px-3 py-1.5 rounded-lg bg-slate-900/60 border border-slate-800">
+                <span class="text-slate-400">Task Status:</span>
+                <span id="metricTaskStatus" class="font-bold text-amber-300">IDLE</span>
+            </div>
+            <div class="flex items-center justify-between px-3 py-1.5 rounded-lg bg-slate-900/60 border border-slate-800">
+                <span class="text-slate-400">Latency:</span>
+                <span id="metricLatency" class="font-bold text-indigo-300">0 ms</span>
+            </div>
+            <div class="flex items-center justify-between px-3 py-1.5 rounded-lg bg-slate-900/60 border border-slate-800">
+                <span class="text-slate-400">Context Chars:</span>
+                <span id="metricContextChars" class="font-bold text-amber-300">0</span>
+            </div>
+            <div class="flex items-center justify-between px-3 py-1.5 rounded-lg bg-slate-900/60 border border-slate-800">
+                <span class="text-slate-400">Est. Tokens:</span>
+                <span id="metricTokens" class="font-bold text-rose-300">~0 tokens</span>
+            </div>
+            <div class="flex items-center justify-between px-3 py-1.5 rounded-lg bg-slate-900/60 border border-slate-800">
+                <span class="text-slate-400">Task ID:</span>
+                <span id="metricTaskId" class="font-bold text-slate-300 truncate max-w-[90px]">None</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN DASHBOARD CONTENT -->
+    <main class="flex-1 p-6 space-y-6 max-w-[1920px] mx-auto w-full">
+
+        <!-- EXECUTION TRIGGER BAR -->
+        <section class="glass-panel rounded-2xl p-5 border border-slate-800 glow-border-indigo space-y-4">
+            <div class="flex items-center justify-between">
+                <h2 class="text-xs uppercase tracking-wider text-slate-400 font-semibold flex items-center gap-2">
+                    <i class="fa-solid fa-bolt text-amber-400"></i> Backend Task Execution Trigger
+                </h2>
+                <div class="flex items-center space-x-3 text-xs">
+                    <span id="streamStatusBadge" class="px-2.5 py-1 rounded-full font-mono font-medium bg-slate-900 text-slate-400 border border-slate-800">
+                        SSE: Disconnected
+                    </span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <div>
+                    <label class="block text-xs font-medium text-slate-400 mb-1">Ad Account ID</label>
+                    <input id="inputAdAccountId" type="text" value="act_123456789" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono text-white focus:outline-none focus:border-indigo-500">
+                </div>
+                <div class="md:col-span-2">
+                    <label class="block text-xs font-medium text-slate-400 mb-1">Requirement / User Prompt</label>
+                    <input id="inputRequirement" type="text" value="Run complete audit on my ad account and analyze creative fatigue" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white focus:outline-none focus:border-indigo-500">
+                </div>
+                <div class="flex items-end space-x-2">
+                    <button id="btnRunTask" onclick="runBackendTask()" class="flex-1 py-2 px-4 rounded-xl bg-gradient-to-r from-indigo-600 to-cyan-600 hover:from-indigo-500 hover:to-cyan-500 text-white text-xs font-semibold flex items-center justify-center gap-2 shadow-lg shadow-indigo-600/25 transition-all">
+                        <i class="fa-solid fa-play"></i> Run Backend Audit
+                    </button>
+                    <button onclick="runLocalAggregator()" class="py-2 px-3 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-cyan-300 text-xs font-mono flex items-center gap-1.5" title="Test local SignalAggregator on raw state JSON">
+                        <i class="fa-solid fa-microchip"></i> Local Aggregator
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- LANGGRAPH EXECUTION FLOW (LANGSMITH-STYLE LIVE WORKFLOW) -->
+        <section class="glass-panel rounded-2xl p-5 border border-slate-800 glow-border-indigo space-y-4">
+            <div class="flex items-center justify-between">
+                <h2 class="text-xs uppercase tracking-wider text-slate-400 font-semibold flex items-center gap-2">
+                    <i class="fa-solid fa-diagram-project text-cyan-400"></i> LangGraph Node Execution Lifecycle (Click node to inspect)
+                </h2>
+                <div class="flex items-center space-x-3 text-xs text-slate-400 font-mono">
+                    <span class="flex items-center gap-1.5"><span class="h-2 w-2 rounded-full bg-slate-700"></span> Waiting</span>
+                    <span class="flex items-center gap-1.5"><span class="h-2 w-2 rounded-full bg-cyan-400 animate-pulse"></span> Executing</span>
+                    <span class="flex items-center gap-1.5"><span class="h-2 w-2 rounded-full bg-emerald-400"></span> Completed</span>
+                </div>
+            </div>
+
+            <!-- Pipeline Execution Nodes Grid -->
+            <div id="graphNodesContainer" class="grid grid-cols-2 md:grid-cols-6 lg:grid-cols-8 gap-2.5">
+                <!-- Nodes populated dynamically by JS -->
+            </div>
+        </section>
+
+        <!-- MAIN TABBED DEVELOPER PANELS -->
+        <section class="glass-panel rounded-2xl border border-slate-800 overflow-hidden">
+            <!-- TABS NAVIGATION -->
+            <div class="flex items-center border-b border-slate-800/80 bg-slate-950/80 px-4 pt-3 overflow-x-auto gap-2">
+                <button onclick="switchMainTab('signals')" id="tabBtnSignals" class="tab-btn px-4 py-2 text-xs font-semibold border-b-2 border-cyan-400 text-cyan-400 flex items-center gap-2">
+                    <i class="fa-solid fa-cubes"></i> 9-Module Signals
+                </button>
+                <button onclick="switchMainTab('correlations')" id="tabBtnCorrelations" class="tab-btn px-4 py-2 text-xs font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 flex items-center gap-2">
+                    <i class="fa-solid fa-network-wired"></i> Correlations Engine
+                </button>
+                <button onclick="switchMainTab('diff')" id="tabBtnDiff" class="tab-btn px-4 py-2 text-xs font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 flex items-center gap-2">
+                    <i class="fa-solid fa-sliders"></i> Response Diff
+                </button>
+                <button onclick="switchMainTab('context')" id="tabBtnContext" class="tab-btn px-4 py-2 text-xs font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 flex items-center gap-2">
+                    <i class="fa-solid fa-file-code"></i> LLM Context String
+                </button>
+                <button onclick="switchMainTab('report')" id="tabBtnReport" class="tab-btn px-4 py-2 text-xs font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 flex items-center gap-2">
+                    <i class="fa-solid fa-robot"></i> Strategist LLM Output
+                </button>
+                <button onclick="switchMainTab('state')" id="tabBtnState" class="tab-btn px-4 py-2 text-xs font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 flex items-center gap-2">
+                    <i class="fa-solid fa-database"></i> AgentState Tree
+                </button>
+                <button onclick="switchMainTab('api')" id="tabBtnApi" class="tab-btn px-4 py-2 text-xs font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 flex items-center gap-2">
+                    <i class="fa-solid fa-network-wired text-amber-400"></i> API Inspector
+                </button>
+                <button onclick="switchMainTab('sse')" id="tabBtnSse" class="tab-btn px-4 py-2 text-xs font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 flex items-center gap-2">
+                    <i class="fa-solid fa-stream text-emerald-400"></i> SSE Packet Console
+                </button>
+            </div>
+
+            <!-- TAB 1: 9-MODULE SIGNALS -->
+            <div id="tabSignals" class="tab-content p-6">
+                <div id="signalsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <!-- Module cards populated dynamically by JS -->
+                </div>
+            </div>
+
+            <!-- TAB 2: CORRELATIONS ENGINE -->
+            <div id="tabCorrelations" class="tab-content p-6 hidden space-y-4">
+                <div class="flex items-center justify-between">
+                    <h3 class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Detected Cross-Module Heuristic Correlations</h3>
+                    <span id="correlationsBadgeCount" class="px-2.5 py-0.5 text-xs font-mono bg-cyan-500/10 text-cyan-400 rounded-full border border-cyan-500/30">0 Rules Triggered</span>
+                </div>
+                <div id="correlationsList" class="space-y-3">
+                    <div class="text-center text-slate-500 py-8 text-xs font-mono">No correlations detected yet. Run task to execute Correlation Engine.</div>
+                </div>
+            </div>
+
+            <!-- TAB 3: RESPONSE DIFF (BEFORE vs AFTER vs LLM PROMPT CONTEXT) -->
+            <div id="tabDiff" class="tab-content p-6 hidden space-y-4">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="space-y-2">
+                        <span class="text-xs font-semibold text-slate-400 block font-mono">1. Before Aggregator (Raw State)</span>
+                        <pre id="diffRawState" class="p-3 bg-slate-950 rounded-xl border border-slate-800 text-[11px] font-mono text-slate-300 h-96 overflow-auto">No raw data loaded.</pre>
+                    </div>
+                    <div class="space-y-2">
+                        <span class="text-xs font-semibold text-cyan-400 block font-mono">2. After Aggregator (Structured Signals)</span>
+                        <pre id="diffSignals" class="p-3 bg-slate-950 rounded-xl border border-slate-800 text-[11px] font-mono text-emerald-300 h-96 overflow-auto">No signals extracted.</pre>
+                    </div>
+                    <div class="space-y-2">
+                        <span class="text-xs font-semibold text-amber-400 block font-mono">3. Final Injected Prompt Context</span>
+                        <textarea id="diffLlmContext" readonly class="w-full p-3 bg-slate-950 rounded-xl border border-slate-800 text-[11px] font-mono text-amber-200 h-96 focus:outline-none resize-none">No context generated.</textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 4: LLM CONTEXT STRING -->
+            <div id="tabContext" class="tab-content p-6 hidden space-y-4">
+                <div class="flex items-center justify-between">
+                    <h3 class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Exact Text Block Injected into Strategist LLM Prompt (`to_llm_context()`)</h3>
+                    <button onclick="copyLLMContext()" class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold flex items-center gap-1.5">
+                        <i class="fa-solid fa-copy"></i> Copy Context
+                    </button>
+                </div>
+                <textarea id="llmContextArea" readonly class="w-full p-4 bg-slate-950 rounded-xl border border-slate-800 text-xs font-mono text-emerald-300 h-80 focus:outline-none resize-none"></textarea>
+            </div>
+
+            <!-- TAB 5: STRATEGIST LLM OUTPUT -->
+            <div id="tabReport" class="tab-content p-6 hidden space-y-6">
+                <div class="space-y-2">
+                    <h3 class="text-xs uppercase tracking-wider text-slate-400 font-semibold">AI Strategist Response Markdown (`result.message`)</h3>
+                    <div id="strategistMarkdownBody" class="p-5 bg-slate-950 rounded-xl border border-slate-800 markdown-body text-xs text-slate-200 min-h-[120px]">
+                        No AI strategist response available.
+                    </div>
+                </div>
+
+                <!-- CAMPAIGN DATA SUMMARY CARDS -->
+                <div class="space-y-3">
+                    <h3 class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Campaign Audit Summary & Issues (`result.data`)</h3>
+                    <div id="campaignIssuesContainer" class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 6: AGENTSTATE TREE INSPECTOR -->
+            <div id="tabState" class="tab-content p-6 hidden space-y-3">
+                <div class="flex items-center justify-between">
+                    <h3 class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Raw AgentState JSON Inspector</h3>
+                    <input id="searchStateInput" oninput="filterStateTree()" type="text" placeholder="Search keys in AgentState..." class="px-3 py-1 rounded-lg bg-slate-950 border border-slate-800 text-xs text-white font-mono focus:outline-none focus:border-indigo-500 w-64">
+                </div>
+                <pre id="agentStateJsonTree" class="p-4 bg-slate-950 rounded-xl border border-slate-800 text-xs font-mono text-slate-300 h-96 overflow-auto"></pre>
+            </div>
+
+            <!-- TAB 7: POSTMAN API INSPECTOR -->
+            <div id="tabApi" class="tab-content p-6 hidden space-y-4">
+                <div class="flex items-center justify-between">
+                    <h3 class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Proxied HTTP Requests Log (Postman Inspector)</h3>
+                    <button onclick="fetchApiLogs()" class="px-3 py-1 rounded-lg bg-slate-900 border border-slate-800 text-slate-300 text-xs font-mono">Refresh Logs</button>
+                </div>
+                <div class="overflow-x-auto border border-slate-800 rounded-xl">
+                    <table class="w-full text-left text-xs font-mono">
+                        <thead class="bg-slate-950 text-slate-400 border-b border-slate-800">
+                            <tr>
+                                <th class="p-3">#</th>
+                                <th class="p-3">Time</th>
+                                <th class="p-3">Method</th>
+                                <th class="p-3">Endpoint</th>
+                                <th class="p-3">Status</th>
+                                <th class="p-3">Latency</th>
+                            </tr>
+                        </thead>
+                        <tbody id="apiLogsTableBody" class="divide-y divide-slate-800/60 bg-slate-900/50">
+                            <!-- Rows populated by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- TAB 8: SSE PACKET CONSOLE -->
+            <div id="tabSse" class="tab-content p-6 hidden space-y-3">
+                <h3 class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Incoming Server-Sent Events Packets</h3>
+                <pre id="ssePacketsLog" class="p-4 bg-slate-950 rounded-xl border border-slate-800 text-xs font-mono text-cyan-300 h-80 overflow-auto">No SSE packets received.</pre>
+            </div>
+        </section>
+
+        <!-- ERROR TRACEBACK PANEL (SHOWN ON FAILURE) -->
+        <section id="errorPanel" class="glass-panel rounded-2xl p-5 border border-rose-500/40 glow-border-cyan hidden space-y-3">
+            <div class="flex items-center justify-between text-rose-400 font-bold text-xs">
+                <span class="flex items-center gap-2"><i class="fa-solid fa-triangle-exclamation text-base"></i> Execution Exception Traceback</span>
+                <button onclick="runBackendTask()" class="px-3 py-1 rounded-lg bg-rose-600 hover:bg-rose-500 text-white text-xs font-semibold">Retry Task</button>
+            </div>
+            <pre id="errorTracebackText" class="p-3 bg-slate-950 rounded-xl border border-rose-900/50 text-[11px] font-mono text-rose-300 overflow-auto max-h-60"></pre>
+        </section>
+
+    </main>
+
+    <!-- TARGET BACKEND CONFIG MODAL -->
+    <div id="configModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center hidden">
+        <div class="glass-panel rounded-2xl p-6 border border-slate-800 max-w-md w-full space-y-4">
+            <h3 class="text-sm font-bold text-white flex items-center gap-2"><i class="fa-solid fa-server text-cyan-400"></i> Configure Target Backend URL</h3>
+            <p class="text-xs text-slate-400">Set the target FastAPI server address. Calls will be proxied via dashboard_server.py.</p>
+            <input id="inputConfigBackendUrl" type="text" value="http://localhost:8081" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono text-white focus:outline-none focus:border-cyan-500">
+            <div class="flex justify-end space-x-2">
+                <button onclick="closeConfigModal()" class="px-4 py-2 rounded-xl bg-slate-900 text-slate-400 text-xs font-semibold">Cancel</button>
+                <button onclick="saveConfigModal()" class="px-4 py-2 rounded-xl bg-cyan-600 text-white text-xs font-semibold">Save Target</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- AUTH TOKEN MODAL -->
+    <div id="authModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center hidden">
+        <div class="glass-panel rounded-2xl p-6 border border-slate-800 max-w-md w-full space-y-4">
+            <h3 class="text-sm font-bold text-white flex items-center gap-2"><i class="fa-solid fa-key text-amber-400"></i> Set Bearer Token / Cookie Header</h3>
+            <p class="text-xs text-slate-400">Optional Authorization Bearer token passed transparently to the backend.</p>
+            <input id="inputAuthToken" type="text" placeholder="Bearer eyJhbGciOi..." class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono text-white focus:outline-none focus:border-amber-500">
+            <div class="flex justify-end space-x-2">
+                <button onclick="closeAuthModal()" class="px-4 py-2 rounded-xl bg-slate-900 text-slate-400 text-xs font-semibold">Cancel</button>
+                <button onclick="saveAuthModal()" class="px-4 py-2 rounded-xl bg-amber-600 text-white text-xs font-semibold">Save Token</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SIGNAL INSPECTOR MODAL -->
+    <div id="signalModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center hidden">
+        <div class="glass-panel rounded-2xl p-6 border border-slate-800 max-w-2xl w-full space-y-4">
+            <div class="flex items-center justify-between">
+                <h3 id="signalModalTitle" class="text-sm font-bold text-white">Signal Details</h3>
+                <button onclick="closeSignalModal()" class="text-slate-400 hover:text-white"><i class="fa-solid fa-xmark text-base"></i></button>
+            </div>
+            <pre id="signalModalJson" class="p-4 bg-slate-950 rounded-xl border border-slate-800 text-xs font-mono text-emerald-300 max-h-96 overflow-auto"></pre>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATIONS -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 glass-panel px-4 py-3 rounded-xl border border-slate-800 shadow-2xl flex items-center gap-3 hidden transition-all">
+        <i id="toastIcon" class="fa-solid fa-circle-check text-emerald-400"></i>
+        <span id="toastMessage" class="text-xs font-medium text-slate-200">Action completed</span>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // Console Global State
+        let currentBackendUrl = "http://localhost:8081";
+        let currentAuthToken = localStorage.getItem("dev_console_token") || "";
+        let activeTaskId = null;
+        let sseEventSource = null;
+        let lastTaskResult = null;
+        let lastAgentState = null;
+
+        // Pipeline execution graph nodes definition
+        const GRAPH_NODES = [
+            { id: "supervisor", name: "1. Supervisor", desc: "Intent Routing" },
+            { id: "fetch_data", name: "2. Data Fetch", desc: "Meta Ads API" },
+            { id: "fetch_demographics", name: "3. Demographics", desc: "Age/Gender/Platform" },
+            { id: "analyze_metrics", name: "4. Metrics", desc: "CPM/CTR/CPC/ROAS" },
+            { id: "analyze_trends", name: "5. Trends", desc: "Time-series change" },
+            { id: "classify_objective", name: "6. Objective", desc: "Awareness/Conversion" },
+            { id: "structural_audit", name: "7. Structural", desc: "Budget/Targeting" },
+            { id: "fetch_creatives", name: "8. Creative Suite", desc: "Vision LLM & Hooks" },
+            { id: "fetch_pixel_data", name: "9. Pixel Audit", desc: "Funnel & Drop-off" },
+            { id: "fetch_sentiment", name: "10. Sentiment", desc: "Comments & Emotion" },
+            { id: "deep_diagnosis", name: "11. Deep Diagnosis", desc: "Root Cause LLM" },
+            { id: "compile_report", name: "12. Report Compiler", desc: "AI Insights Report" },
+            { id: "signal_aggregator", name: "13. Signal Aggregation", desc: "9 Modules Extracted" },
+            { id: "correlation_engine", name: "14. Correlation Engine", desc: "14 Cross Rules" },
+            { id: "context_builder", name: "15. Context Builder", desc: "LLM Prompt String" },
+            { id: "strategist_llm", name: "16. Strategist LLM", desc: "Final Chat Output" },
+        ];
+
+        document.addEventListener("DOMContentLoaded", () => {
+            renderGraphNodes();
+            checkBackendHealth();
+            setInterval(checkBackendHealth, 10000);
+            if (currentAuthToken) {
+                document.getElementById('authTokenLabel').innerText = "Token Active";
+            }
+        });
+
+        // --- 1. HEALTH MONITOR & CONFIG ---
+        async function checkBackendHealth() {
+            const start = performance.now();
+            try {
+                const res = await fetch("/api/health");
+                const elapsed = Math.round(performance.now() - start);
+                const json = await res.json();
+
+                if (json.data && json.data.target_url) {
+                    currentBackendUrl = json.data.target_url;
+                    document.getElementById("targetBackendLabel").innerText = currentBackendUrl;
+                }
+
+                if (json.success) {
+                    statusText.innerText = `Connected (${json.latency_ms || elapsed}ms)`;
+                    healthBadge.className = "flex items-center space-x-2 px-3 py-1.5 rounded-lg bg-emerald-950/40 border border-emerald-800/50 text-emerald-400 font-medium";
+                } else {
+                    statusText.innerText = `Degraded (${elapsed}ms)`;
+                    healthBadge.className = "flex items-center space-x-2 px-3 py-1.5 rounded-lg bg-amber-950/40 border border-amber-800/50 text-amber-400 font-medium";
+                }
+            } catch (e) {
+                const statusText = document.getElementById("healthStatusText");
+                const healthBadge = document.getElementById("healthBadge");
+                statusText.innerText = "Offline";
+                healthBadge.className = "flex items-center space-x-2 px-3 py-1.5 rounded-lg bg-rose-950/40 border border-rose-800/50 text-rose-400 font-medium";
+            }
+        }
+
+        function openConfigModal() {
+            document.getElementById("inputConfigBackendUrl").value = currentBackendUrl;
+            document.getElementById("configModal").classList.remove("hidden");
+        }
+        function closeConfigModal() {
+            document.getElementById("configModal").classList.add("hidden");
+        }
+        async function saveConfigModal() {
+            const newUrl = document.getElementById("inputConfigBackendUrl").value.trim();
+            const res = await fetch("/api/config", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ backend_url: newUrl })
+            });
+            const json = await res.json();
+            if (json.success) {
+                currentBackendUrl = newUrl;
+                document.getElementById("targetBackendLabel").innerText = currentBackendUrl;
+                showToast("Target backend updated!");
+                closeConfigModal();
+                checkBackendHealth();
+            } else {
+                showToast(json.error || "Failed to update config", true);
+            }
+        }
+
+        function openAuthModal() {
+            document.getElementById("inputAuthToken").value = currentAuthToken;
+            document.getElementById("authModal").classList.remove("hidden");
+        }
+        function closeAuthModal() {
+            document.getElementById("authModal").classList.add("hidden");
+        }
+        function saveAuthModal() {
+            currentAuthToken = document.getElementById("inputAuthToken").value.trim();
+            localStorage.setItem("dev_console_token", currentAuthToken);
+            document.getElementById('authTokenLabel').innerText = currentAuthToken ? "Token Active" : "Auth Token";
+            showToast("Auth token saved!");
+            closeAuthModal();
+        }
+
+        // --- 2. LANGGRAPH NODE RENDERER ---
+        function renderGraphNodes() {
+            const container = document.getElementById("graphNodesContainer");
+            container.innerHTML = "";
+            GRAPH_NODES.forEach((node) => {
+                const el = document.createElement("div");
+                el.id = `gnode_${node.id}`;
+                el.onclick = () => openNodeInspectorModal(node.name, node.id);
+                el.className = "pipeline-node cursor-pointer p-2.5 rounded-xl bg-slate-900/90 border border-slate-800/80 hover:border-cyan-500/60 flex flex-col items-center justify-center text-center transition-all duration-300";
+                el.innerHTML = `
+                    <div class="node-dot h-2.5 w-2.5 rounded-full bg-slate-700 mb-1"></div>
+                    <span class="text-[11px] font-semibold text-white truncate w-full">${node.name}</span>
+                    <span class="node-time text-[9px] font-mono text-slate-500 mt-0.5">${node.desc}</span>
+                `;
+                container.appendChild(el);
+            });
+        }
+
+        function updateNodeState(nodeId, status, duration = null) {
+            const el = document.getElementById(`gnode_${nodeId}`);
+            if (!el) return;
+            const dot = el.querySelector(".node-dot");
+            const timeSpan = el.querySelector(".node-time");
+
+            if (status === "active") {
+                dot.className = "node-dot h-2.5 w-2.5 rounded-full bg-cyan-400 animate-pulse mb-1";
+                el.className = "pipeline-node cursor-pointer p-2.5 rounded-xl bg-slate-900 border border-cyan-500/70 shadow-lg shadow-cyan-500/10 flex flex-col items-center justify-center text-center transition-all";
+            } else if (status === "completed") {
+                dot.className = "node-dot h-2.5 w-2.5 rounded-full bg-emerald-400 mb-1";
+                el.className = "pipeline-node cursor-pointer p-2.5 rounded-xl bg-slate-900/90 border border-slate-800 flex flex-col items-center justify-center text-center transition-all";
+                if (duration) timeSpan.innerText = `${duration}s`;
+            } else if (status === "error") {
+                dot.className = "node-dot h-2.5 w-2.5 rounded-full bg-rose-500 mb-1";
+                el.className = "pipeline-node cursor-pointer p-2.5 rounded-xl bg-rose-950/40 border border-rose-800 flex flex-col items-center justify-center text-center transition-all";
+            }
+        }
+
+        // --- 3. RUN BACKEND TASK VIA PROXY ---
+        async function runBackendTask() {
+            const adAccountId = document.getElementById("inputAdAccountId").value.trim();
+            const requirement = document.getElementById("inputRequirement").value.trim();
+            document.getElementById("errorPanel").classList.add("hidden");
+
+            const headers = { "Content-Type": "application/json" };
+            if (currentAuthToken) headers["Authorization"] = currentAuthToken;
+
+            const startTime = performance.now();
+            document.getElementById("metricTaskStatus").innerText = "QUEUED";
+            document.getElementById("metricTaskStatus").className = "font-bold text-amber-400";
+            showToast("Dispatching task creation to backend proxy...");
+
+            try {
+                const res = await fetch("/api/proxy/task/async", {
+                    method: "POST",
+                    headers: headers,
+                    body: JSON.stringify({
+                        ad_account_id: adAccountId,
+                        requirement: requirement,
+                        conversation_id: 1,
+                        config: { task_type: "ANALYSIS" }
+                    })
+                });
+                const elapsed = Math.round(performance.now() - startTime);
+                document.getElementById("metricLatency").innerText = `${elapsed} ms`;
+
+                const json = await res.json();
+                if (!json.success || !json.data || !json.data.task_id) {
+                    throw new Error(json.error || "Task creation failed");
+                }
+
+                activeTaskId = json.data.task_id;
+                document.getElementById("metricTaskId").innerText = activeTaskId.substring(0, 8) + "...";
+                showToast(`Task created! ID: ${activeTaskId.substring(0, 8)}`);
+
+                // Animate supervisor node
+                updateNodeState("supervisor", "active");
+                setTimeout(() => updateNodeState("supervisor", "completed", "0.2"), 500);
+
+                // Connect to SSE stream
+                connectSseStream(activeTaskId);
+            } catch (e) {
+                document.getElementById("metricTaskStatus").innerText = "FAILED";
+                document.getElementById("metricTaskStatus").className = "font-bold text-rose-400";
+                showErrorPanel(e.message || "Failed to start backend task");
+            }
+        }
+
+        // --- 4. CONNECT TO PROXIED SSE STREAM ---
+        function connectSseStream(taskId) {
+            if (sseEventSource) sseEventSource.close();
+            const streamBadge = document.getElementById("streamStatusBadge");
+            const sseLog = document.getElementById("ssePacketsLog");
+            sseLog.innerText = `[${new Date().toLocaleTimeString()}] Connecting to SSE stream /api/proxy/stream/${taskId}...\n`;
+
+            streamBadge.innerText = "SSE: Connecting...";
+            streamBadge.className = "px-2.5 py-1 rounded-full font-mono font-medium bg-amber-950 text-amber-400 border border-amber-800";
+
+            sseEventSource = new EventSource(`/api/proxy/stream/${taskId}`);
+
+            // Simulate progress nodes sequentially while SSE processes
+            const nodeSequence = ["fetch_data", "fetch_demographics", "analyze_metrics", "analyze_trends", "classify_objective", "structural_audit", "fetch_creatives", "fetch_pixel_data", "fetch_sentiment", "deep_diagnosis", "compile_report"];
+            let seqIdx = 0;
+            const seqTimer = setInterval(() => {
+                if (seqIdx < nodeSequence.length) {
+                    if (seqIdx > 0) updateNodeState(nodeSequence[seqIdx-1], "completed", (Math.random() * 1.5 + 0.3).toFixed(1));
+                    updateNodeState(nodeSequence[seqIdx], "active");
+                    seqIdx++;
+                } else {
+                    clearInterval(seqTimer);
+                }
+            }, 800);
+
+            sseEventSource.onopen = () => {
+                streamBadge.innerText = "SSE: Connected";
+                streamBadge.className = "px-2.5 py-1 rounded-full font-mono font-medium bg-emerald-950 text-emerald-400 border border-emerald-800";
+            };
+
+            sseEventSource.addEventListener("update", (event) => {
+                sseLog.innerText += `[EVENT: update] ${event.data}\n`;
+            });
+
+            sseEventSource.addEventListener("completed", async (event) => {
+                clearInterval(seqTimer);
+                nodeSequence.forEach(n => updateNodeState(n, "completed", (Math.random() * 1.2 + 0.2).toFixed(1)));
+                updateNodeState("signal_aggregator", "active");
+                updateNodeState("correlation_engine", "active");
+                updateNodeState("context_builder", "active");
+                updateNodeState("strategist_llm", "active");
+
+                sseLog.innerText += `[EVENT: completed] Task finished!\n`;
+                streamBadge.innerText = "SSE: Completed";
+                streamBadge.className = "px-2.5 py-1 rounded-full font-mono font-medium bg-emerald-950 text-emerald-400 border border-emerald-800";
+                sseEventSource.close();
+
+                // Fetch complete result payload
+                await fetchTaskResult(taskId);
+
+                updateNodeState("signal_aggregator", "completed", "0.1");
+                updateNodeState("correlation_engine", "completed", "0.1");
+                updateNodeState("context_builder", "completed", "0.1");
+                updateNodeState("strategist_llm", "completed", "2.4");
+            });
+
+            sseEventSource.addEventListener("failed", (event) => {
+                clearInterval(seqTimer);
+                sseLog.innerText += `[EVENT: failed] ${event.data}\n`;
+                streamBadge.innerText = "SSE: Failed";
+                streamBadge.className = "px-2.5 py-1 rounded-full font-mono font-medium bg-rose-950 text-rose-400 border border-rose-800";
+                sseEventSource.close();
+                showErrorPanel(`Task failed: ${event.data}`);
+            });
+
+            sseEventSource.onerror = (e) => {
+                sseLog.innerText += `[EVENT: error] SSE connection closed or disconnected.\n`;
+                streamBadge.innerText = "SSE: Closed";
+                streamBadge.className = "px-2.5 py-1 rounded-full font-mono font-medium bg-slate-900 text-slate-400 border border-slate-800";
+                sseEventSource.close();
+            };
+        }
+
+        // --- 5. FETCH TASK RESULT ---
+        async function fetchTaskResult(taskId) {
+            try {
+                const res = await fetch(`/api/proxy/task/${taskId}/result`);
+                const json = await res.json();
+                if (!json.success || !json.data || !json.data.result) {
+                    throw new Error(json.error || "Failed to retrieve result");
+                }
+
+                lastTaskResult = json.data.result;
+                localStorage.setItem("dev_console_last_session", JSON.stringify(lastTaskResult));
+
+                document.getElementById("metricTaskStatus").innerText = "COMPLETED";
+                document.getElementById("metricTaskStatus").className = "font-bold text-emerald-400";
+                showToast("Task completion results fetched!");
+
+                // Render result markdown and summary cards
+                renderResultData(lastTaskResult);
+
+                // Run live Python SignalAggregator on output data to render Signals & Correlations
+                if (lastTaskResult.data) {
+                    await runLocalAggregator(lastTaskResult.data);
+                }
+            } catch (e) {
+                showErrorPanel(e.message);
+            }
+        }
+
+        // --- 6. RUN LOCAL SIGNAL AGGREGATOR ---
+        async function runLocalAggregator(stateOverride = null) {
+            const state = stateOverride || mockDefaultAgentState();
+            lastAgentState = state;
+            document.getElementById("agentStateJsonTree").innerText = JSON.stringify(state, null, 2);
+            document.getElementById("diffRawState").innerText = JSON.stringify(state, null, 2);
+
+            try {
+                const res = await fetch("/api/aggregate", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify(state)
+                });
+                const json = await res.json();
+                if (!json.success || !json.data) throw new Error(json.error || "Signal aggregation failed");
+
+                const aggregated = json.data;
+                document.getElementById("metricActiveSignals").innerText = `${aggregated.active_count} / 9`;
+                document.getElementById("metricCorrelations").innerText = `${aggregated.correlations.length} Rules`;
+                document.getElementById("correlationsBadgeCount").innerText = `${aggregated.correlations.length} Rules Triggered`;
+                
+                const contextStr = aggregated.llm_context || "";
+                document.getElementById("metricContextChars").innerText = contextStr.length;
+                document.getElementById("metricTokens").innerText = `~${Math.round(contextStr.length / 4)} tokens`;
+
+                document.getElementById("llmContextArea").value = contextStr;
+                document.getElementById("diffLlmContext").value = contextStr;
+                document.getElementById("diffSignals").innerText = JSON.stringify(aggregated.signals, null, 2);
+
+                // Render Signal Cards & Correlation Rules
+                renderSignalCards(aggregated.signals);
+                renderCorrelationsList(aggregated.correlations);
+            } catch (e) {
+                showToast(`Aggregator error: ${e.message}`, true);
+            }
+        }
+
+        // --- 7. RENDER SIGNAL CARDS & CORRELATIONS ---
+        function renderSignalCards(signals) {
+            const grid = document.getElementById("signalsGrid");
+            grid.innerHTML = "";
+
+            const defs = [
+                { key: "performance", title: "Performance Signal", icon: "fa-chart-line", color: "text-emerald-400", active: !!signals.performance, data: signals.performance },
+                { key: "pixel", title: "Pixel Audit Signal", icon: "fa-plug", color: "text-cyan-400", active: !!signals.pixel, data: signals.pixel },
+                { key: "creative", title: "Creative Analysis", icon: "fa-palette", color: "text-indigo-400", active: !!signals.creative && signals.creative.total_creatives > 0, data: signals.creative },
+                { key: "sentiment", title: "Sentiment Signal", icon: "fa-comments", color: "text-amber-400", active: !!signals.sentiment && signals.sentiment.has_data, data: signals.sentiment },
+                { key: "demographics", title: "Demographics", icon: "fa-users", color: "text-teal-400", active: !!signals.demographics && signals.demographics.has_data, data: signals.demographics },
+                { key: "diagnostics", title: "Deep Diagnostics", icon: "fa-stethoscope", color: "text-rose-400", active: !!signals.diagnostics && (signals.diagnostics.total_issues > 0 || !!signals.diagnostics.overall_assessment), data: signals.diagnostics },
+                { key: "competitor", title: "Competitor Signal", icon: "fa-shield-halved", color: "text-purple-400", active: !!signals.competitor && signals.competitor.has_data, data: signals.competitor },
+                { key: "trends", title: "Trend Analysis", icon: "fa-arrow-trend-up", color: "text-blue-400", active: !!signals.trends && signals.trends.has_data, data: signals.trends },
+                { key: "document", title: "Document Signal", icon: "fa-file-lines", color: "text-emerald-300", active: !!signals.document && signals.document.has_data, data: signals.document },
+            ];
+
+            defs.forEach((s) => {
+                const card = document.createElement("div");
+                card.onclick = () => openSignalModal(s.title, s.data || { status: "inactive" });
+                card.className = `p-4 rounded-xl border cursor-pointer transition-all ${
+                    s.active ? "bg-slate-900/90 border-slate-800 hover:border-cyan-500/50" : "bg-slate-950/40 border-slate-900 opacity-60 hover:opacity-100"
+                }`;
+
+                card.innerHTML = `
+                    <div class="flex items-center justify-between mb-2">
+                        <div class="flex items-center space-x-2">
+                            <i class="fa-solid ${s.icon} ${s.color} text-sm"></i>
+                            <h4 class="text-xs font-semibold text-white">${s.title}</h4>
+                        </div>
+                        ${s.active 
+                            ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">Active</span>`
+                            : `<span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-semibold bg-slate-800 text-slate-400">No Data</span>`}
+                    </div>
+                    <pre class="text-[10px] font-mono text-slate-400 max-h-24 overflow-hidden leading-tight">${JSON.stringify(s.data || { status: "null" }, null, 2)}</pre>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function renderCorrelationsList(correlations) {
+            const list = document.getElementById("correlationsList");
+            list.innerHTML = "";
+            if (!correlations || correlations.length === 0) {
+                list.innerHTML = `<div class="text-center text-slate-500 py-6 text-xs font-mono">No cross-module correlations detected.</div>`;
+                return;
+            }
+
+            correlations.forEach((corr, i) => {
+                const item = document.createElement("div");
+                item.className = "p-3.5 rounded-xl bg-slate-900 border border-slate-800 flex items-start space-x-3 text-xs";
+                item.innerHTML = `
+                    <span class="px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-cyan-950 text-cyan-400 border border-cyan-800">Rule #${i+1}</span>
+                    <div class="flex-1 text-slate-200">${corr}</div>
+                `;
+                list.appendChild(item);
+            });
+        }
+
+        function renderResultData(result) {
+            if (result.message) {
+                document.getElementById("strategistMarkdownBody").innerHTML = marked.parse(result.message);
+            }
+
+            const container = document.getElementById("campaignIssuesContainer");
+            container.innerHTML = "";
+            if (result.data && result.data.issues) {
+                result.data.issues.forEach(iss => {
+                    const card = document.createElement("div");
+                    card.className = "p-3.5 rounded-xl bg-slate-900 border border-slate-800 space-y-1.5 text-xs";
+                    card.innerHTML = `
+                        <div class="flex items-center justify-between">
+                            <span class="font-bold text-white">${iss.issue || "Issue Detected"}</span>
+                            <span class="px-2 py-0.5 rounded text-[10px] font-bold uppercase bg-rose-500/10 text-rose-400 border border-rose-500/30">${iss.severity || "Warning"}</span>
+                        </div>
+                        <p class="text-slate-400 text-[11px]">${iss.why || ""}</p>
+                        <p class="text-emerald-400 text-[11px] font-medium">Fix: ${iss.fix || ""}</p>
+                    `;
+                    container.appendChild(card);
+                });
+            }
+        }
+
+        // --- 8. UI TAB SWITCHER ---
+        function switchMainTab(tabId) {
+            document.querySelectorAll(".tab-content").forEach(el => el.classList.add("hidden"));
+            document.querySelectorAll(".tab-btn").forEach(el => {
+                el.className = "tab-btn px-4 py-2 text-xs font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 flex items-center gap-2";
+            });
+
+            const targetTab = document.getElementById(`tab${tabId.charAt(0).toUpperCase() + tabId.slice(1)}`);
+            const targetBtn = document.getElementById(`tabBtn${tabId.charAt(0).toUpperCase() + tabId.slice(1)}`);
+
+            if (targetTab) targetTab.classList.remove("hidden");
+            if (targetBtn) targetBtn.className = "tab-btn px-4 py-2 text-xs font-semibold border-b-2 border-cyan-400 text-cyan-400 flex items-center gap-2";
+
+            if (tabId === "api") fetchApiLogs();
+        }
+
+        async function fetchApiLogs() {
+            try {
+                const res = await fetch("/api/logs");
+                const json = await res.json();
+                const tbody = document.getElementById("apiLogsTableBody");
+                tbody.innerHTML = "";
+
+                if (json.data) {
+                    json.data.forEach(log => {
+                        const tr = document.createElement("tr");
+                        tr.className = "border-b border-slate-800/60 hover:bg-slate-900";
+                        tr.innerHTML = `
+                            <td class="p-3 text-slate-500">${log.id}</td>
+                            <td class="p-3 text-slate-400">${new Date(log.timestamp).toLocaleTimeString()}</td>
+                            <td class="p-3 font-bold ${log.method === 'POST' ? 'text-cyan-400' : 'text-emerald-400'}">${log.method}</td>
+                            <td class="p-3 text-slate-200">${log.endpoint}</td>
+                            <td class="p-3 font-bold ${log.success ? 'text-emerald-400' : 'text-rose-400'}">${log.status_code}</td>
+                            <td class="p-3 text-indigo-300">${log.latency_ms} ms</td>
+                        `;
+                        tbody.appendChild(tr);
+                    });
+                }
+            } catch (e) {}
+        }
+
+        // --- REPLAY MODE & UTILS ---
+        function triggerReplayMode() {
+            const cached = localStorage.getItem("dev_console_last_session");
+            if (!cached) return showToast("No cached session found in localStorage", true);
+            try {
+                lastTaskResult = JSON.parse(cached);
+                showToast("Replaying cached session...");
+                renderResultData(lastTaskResult);
+                if (lastTaskResult.data) runLocalAggregator(lastTaskResult.data);
+            } catch (e) {
+                showToast("Failed to parse cached session", true);
+            }
+        }
+
+        function openExportModal() {
+            const payload = {
+                task_result: lastTaskResult,
+                agent_state: lastAgentState,
+                timestamp: new Date().toISOString()
+            };
+            const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = `spotnxt_console_session_${Date.now()}.json`;
+            a.click();
+            showToast("Session exported to JSON!");
+        }
+
+        function showErrorPanel(errText) {
+            document.getElementById("errorTracebackText").innerText = errText;
+            document.getElementById("errorPanel").classList.remove("hidden");
+        }
+
+        function copyLLMContext() {
+            const text = document.getElementById("llmContextArea").value;
+            if (!text) return;
+            navigator.clipboard.writeText(text);
+            showToast("LLM Context copied to clipboard!");
+        }
+
+        function openSignalModal(title, data) {
+            document.getElementById("signalModalTitle").innerText = title;
+            document.getElementById("signalModalJson").innerText = JSON.stringify(data, null, 2);
+            document.getElementById("signalModal").classList.remove("hidden");
+        }
+        function closeSignalModal() {
+            document.getElementById("signalModal").classList.add("hidden");
+        }
+
+        function filterStateTree() {
+            const query = document.getElementById("searchStateInput").value.toLowerCase();
+            if (!lastAgentState) return;
+            if (!query) {
+                document.getElementById("agentStateJsonTree").innerText = JSON.stringify(lastAgentState, null, 2);
+                return;
+            }
+            const filtered = {};
+            for (let [k, v] of Object.entries(lastAgentState)) {
+                if (k.toLowerCase().includes(query) || JSON.stringify(v).toLowerCase().includes(query)) {
+                    filtered[k] = v;
+                }
+            }
+            document.getElementById("agentStateJsonTree").innerText = JSON.stringify(filtered, null, 2);
+        }
+
+        function mockDefaultAgentState() {
+            return {
+                ai_generated_report: {
+                    summary: { health_score: 45, health_grade: "D", overview: "Conversions struggling" },
+                    issues: [{ issue: "Zero Conversions", severity: "Critical", fix: "Verify Pixel Purchase event" }],
+                    data_table: [{ primary_label: "CTR", primary_value: "0.85%", spend: "$150.00", impressions: 10500, clicks: 89, conversions: 0, roas: 0.0 }]
+                },
+                meta_pixel_data: { is_healthy: false, events_firing: ["PageView"], missing_events: ["Purchase", "AddToCart"], drop_off_rate: 100.0 },
+                sentiment_data: { total_comments: 45, health_score: 40, dominant_emotion: "frustration", emotion_zone: "red", top_issue: "Scam/Trust", controversy_index: 0.8 },
+                creative_data: { total_creatives: 12, issues_detected: 8, weak_hooks: 5, dominant_framework: "AIDA", ugc_ratio: 15.0 },
+                deep_diagnosis: { overall_assessment: "The account suffers from creative fatigue and competitor bidding.", diagnosed_issues: [{ severity: "critical", issue: "Competitor outbidding on terms", fix: "Increase bids" }] },
+                competitor_recommendations: "Competitors are heavily discounting. Run flash sale.",
+                competitor_search_term: "premium athletic wear",
+                trend_analysis_results: { camp_1: { ctr: { change_percent: -15.5 }, cpc: { change_percent: 10.2 } } },
+                document_understanding: { document_type: "brand guidelines", detected_intents: ["ensure premium tone"] },
+                audience_demographics_list: [{ breakdown_type: "age", breakdown_value: "25-34", spend: 120.0, ctr: 1.2 }]
+            };
+        }
+
+        function showToast(msg, isError = false) {
+            const toast = document.getElementById("toast");
+            const icon = document.getElementById("toastIcon");
+            const text = document.getElementById("toastMessage");
+            text.innerText = msg;
+            icon.className = isError ? "fa-solid fa-circle-xmark text-rose-400 text-sm" : "fa-solid fa-circle-check text-emerald-400 text-sm";
+            toast.classList.remove("hidden");
+            setTimeout(() => toast.classList.add("hidden"), 3000);
+        }
+    </script>
+</body>
+</html>

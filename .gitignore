@@ -1,0 +1,113 @@
+# ============================================================
+# Virtual Environments
+# ============================================================
+.venv/
+venv/
+env/
+ENV/
+agent-venv/
+
+# ============================================================
+# Python Cache & Build Artifacts
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ============================================================
+# Node / Frontend
+# ============================================================
+node_modules/
+dist-ssr/
+*.tsbuildinfo
+
+# ============================================================
+# Local Databases
+# ============================================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ============================================================
+# OS / IDE / Local Tool State
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+**/.claude/settings.local.json
+**/.kilo/
+.freebuff/
+
+# ============================================================
+# Large Binaries
+# ============================================================
+cloud_sql_proxy
+cloud_sql_proxy.exe
+
+# ============================================================
+# Environment Files & Private Keys
+# ============================================================
+.env
+.env.*
+!.env.example
+image-generation-*.json
+*credentials*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ============================================================
+# Files Excluded Due to Hardcoded Secrets / Credentials
+# (Kept intact locally — sanitize and replace with env vars before committing)
+# ============================================================
+# GCP / AWS / App Engine / ECS configs with plaintext secrets
+spotnxt-ai-agent/dev-task.json
+spotnxt-ai-agent/app.yaml
+spotnxt-ai-agent/app.uat.yaml
+spotnxt-ai-agent/test_ad_account.py
+spotnxt-ai-agent/full_output_2.txt
+spotnxt-ai-agent/test_rule.py
+spotnxt-ai-agent/api/routes/webhooks.py
+
+Intelligent layer/spotnxt-ai-agent-madhan/dev-task.json
+Intelligent layer/spotnxt-ai-agent-madhan/app.yaml
+Intelligent layer/spotnxt-ai-agent-madhan/app.uat.yaml
+Intelligent layer/spotnxt-ai-agent-madhan/test_ad_account.py
+Intelligent layer/spotnxt-ai-agent-madhan/full_output_2.txt
+
+# Scratch scripts containing hardcoded Meta access tokens
+spotnxt-ai-agent/scratch/discover_user.py
+spotnxt-ai-agent/scratch/fetch_collab.py
+spotnxt-ai-agent/scratch/find_regular_id.py
+spotnxt-ai-agent/scratch/inspect_collab_owner.py
+spotnxt-ai-agent/scratch/inspect_media.py
+spotnxt-ai-agent/scratch/log_keys.py
+spotnxt-ai-agent/scratch/print_collab_limited.py
+spotnxt-ai-agent/scratch/print_fields_output.py
+spotnxt-ai-agent/scratch/print_regular_ids.py
+spotnxt-ai-agent/scratch/test_collaborators.py
+spotnxt-ai-agent/scratch/test_creative_creation.py
+spotnxt-ai-agent/scratch/test_fields.py
+spotnxt-ai-agent/scratch/test_own_creative.py
+spotnxt-ai-agent/scratch/test_page_token.py
+spotnxt-ai-agent/scratch/test_partnership_ad.py
+
+# Files containing hardcoded Supabase database URL with password
+spotnxt-meta-competitors-ads/.env.example
+spotnxt-meta-competitors-ads/config.py
+spotnxt-meta-competitors-ads/db_inspect.py
+spotnxt-meta-competitors-ads/generate_final_report.py
+spotnxt-meta-competitors-ads/match_companies.py
+spotnxt-meta-competitors-ads/verify_competitors.py

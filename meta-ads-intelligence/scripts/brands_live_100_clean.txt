@@ -1,0 +1,100 @@
+Nike,15087023444
+Adidas,397720602171826
+Apple,582077662425218
+Samsung,106351471445895
+Coca-Cola,536578795054997
+McDonald's,253742882398598
+Starbucks,213755390290398
+Amazon,142458862861406
+Google,104453783135587
+BMW,100498026610049
+Mercedes-Benz,345827532593498
+Pepsi,140752356325037
+Red Bull,146995895793984
+Toyota,101514036432498
+Honda,228939391953213
+Ford,203950333314014
+Sony,146925859197635
+Microsoft,163484877852864
+Netflix,143876474756294
+Spotify,345742529292014
+Uber,579254778935246
+Airbnb,195323556406727
+Tesla,497465804568994
+PayPal,137963624704382
+eBay,108597474178623
+Walmart,385600843810061
+Target,142625574430188
+Best Buy,114798479967489
+Costco,156737102010560
+Home Depot,170426220144313
+Nike Run Club,15087023444
+Under Armour,122577889509863
+Puma,137324768077883
+New Balance,162600558966534
+Reebok,825394439203867
+Asics,108298086862888
+Skechers,162666208910854
+Converse,164223800420958
+Vans,140797925303913
+Levi's,106467117914498
+H&M,111813847020940
+Zara,123588679143077
+Gucci,110136303557041
+Louis Vuitton,145529762603513
+Prada,112575373954817
+Chanel,107026055655360
+Dior,110808200150848
+Burberry,114650220004753
+Versace,112937790575348
+Tommy Hilfiger
+Calvin Klein
+Ralph Lauren
+Michael Kors
+Coach
+Kate Spade
+Tory Burch
+Gap
+Banana Republic
+Old Navy
+J.Crew
+Anthropologie
+Free People
+Urban Outfitters
+ASOS
+Boohoo
+PrettyLittleThing
+Shein
+Temu
+Uniqlo
+Mango
+Massimo Dutti
+Pull & Bear
+Bershka
+Stradivarius
+COS
+& Other Stories
+Weekday
+Monki
+Esprit
+Tommy Jeans
+Diesel
+True Religion
+7 For All Mankind
+Citizens of Humanity
+AG Jeans
+Frame Denim
+Good American
+Skims
+Fabletics
+Alo Yoga
+Lululemon Athletica
+Athleta
+Gymshark
+Set Active
+Aritzia
+Simons
+Everlane
+Reformation
+Staud
+Doen

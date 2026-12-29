@@ -1,0 +1,762 @@
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 0
+Creds Found: True
+Going to API Fetch...
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 0
+Creds Found: True
+Going to API Fetch...
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 12
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 12
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 19
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 19
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 0
+Creds Found: True
+Going to API Fetch...
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 0
+Creds Found: True
+Going to API Fetch...
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 20
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 20
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 20
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 20
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 0
+Creds Found: True
+Going to API Fetch...
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 20
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 0
+Creds Found: True
+Going to API Fetch...
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 20
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 6
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 6
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 6
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 6
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 6
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 6
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 6
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 6
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 99
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 99
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 30, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 99
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 0
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 6
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 6
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 0
+Creds Found: True
+Going to API Fetch...
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 20
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 0
+Creds Found: True
+Going to API Fetch...
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 20
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 20
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 20
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 20
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 20
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 20
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 20
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 20
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 14
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 20
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 20
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 20
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 20
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 82
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 14
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 6
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 14
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 14
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 6
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 6
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 6
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 20
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 14
+
+
+--- FETCH START ---
+Account: act_303164269453007, User: 10, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 20
+
+
+--- FETCH START ---
+Account: act_1606114613341926, User: 14, Campaigns: 2
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 3
+
+
+--- FETCH START ---
+Account: act_1606114613341926, User: 12, Campaigns: 2
+Creds Found: True
+Going to API Fetch...
+
+
+
+--- FETCH START ---
+<<<<<<< HEAD
+Account: act_1606114613341926, User: 11, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 3
+
+
+--- FETCH START ---
+Account: act_1606114613341926, User: 11, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 3
+
+
+--- FETCH START ---
+Account: act_1606114613341926, User: 11, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 3
+
+
+--- FETCH START ---
+Account: act_1606114613341926, User: 11, Campaigns: 1
+=======
+Account: act_891444314033867, User: 11, Campaigns: 1
+
+
+--- FETCH START ---
+Account: act_891444314033867, User: 50, Campaigns: 1
+>>>>>>> 1d09e117b3184e2d150c6e975e8119ebbf1dfeba
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 1
+
+
+--- FETCH START ---
+<<<<<<< HEAD
+Account: act_1606114613341926, User: 11, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 3
+
+
+--- FETCH START ---
+Account: act_1606114613341926, User: 11, Campaigns: 1
+=======
+Account: act_891444314033867, User: 50, Campaigns: 1
+>>>>>>> 1d09e117b3184e2d150c6e975e8119ebbf1dfeba
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 1
+
+
+--- FETCH START ---
+<<<<<<< HEAD
+Account: act_1606114613341926, User: 11, Campaigns: 1
+=======
+Account: act_891444314033867, User: 50, Campaigns: 1
+>>>>>>> 1d09e117b3184e2d150c6e975e8119ebbf1dfeba
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 1
+
+
+--- FETCH START ---
+<<<<<<< HEAD
+Account: act_1606114613341926, User: 11, Campaigns: 1
+=======
+Account: act_891444314033867, User: 50, Campaigns: 1
+>>>>>>> 1d09e117b3184e2d150c6e975e8119ebbf1dfeba
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 1
+
+
+--- FETCH START ---
+<<<<<<< HEAD
+Account: act_1606114613341926, User: 11, Campaigns: 1
+=======
+Account: act_891444314033867, User: 50, Campaigns: 1
+>>>>>>> 1d09e117b3184e2d150c6e975e8119ebbf1dfeba
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 1
+
+
+--- FETCH START ---
+<<<<<<< HEAD
+Account: act_1606114613341926, User: 11, Campaigns: 2
+Creds Found: True
+Going to API Fetch...
+
+
+--- FETCH START ---
+Account: act_1741200377316716, User: 11, Campaigns: 1
+=======
+Account: act_891444314033867, User: 50, Campaigns: 1
+>>>>>>> 1d09e117b3184e2d150c6e975e8119ebbf1dfeba
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 1
+
+
+--- FETCH START ---
+<<<<<<< HEAD
+Account: act_1741200377316716, User: 11, Campaigns: 1
+=======
+Account: act_891444314033867, User: 50, Campaigns: 1
+>>>>>>> 1d09e117b3184e2d150c6e975e8119ebbf1dfeba
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 1
+
+
+--- FETCH START ---
+<<<<<<< HEAD
+Account: act_1741200377316716, User: 11, Campaigns: 1
+=======
+Account: act_891444314033867, User: 50, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 1
+
+
+--- FETCH START ---
+Account: act_891444314033867, User: 50, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 1
+
+
+--- FETCH START ---
+Account: act_891444314033867, User: 50, Campaigns: 1
+>>>>>>> 1d09e117b3184e2d150c6e975e8119ebbf1dfeba
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 1
+
+
+--- FETCH START ---
+Account: act_953718530909814, User: 11, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+<<<<<<< HEAD
+API Returned Ads: 2
+
+
+--- FETCH START ---
+Account: act_1741200377316716, User: 11, Campaigns: 1
+=======
+API Returned Ads: 1
+
+
+--- FETCH START ---
+Account: act_953718530909814, User: 11, Campaigns: 1
+>>>>>>> 1d09e117b3184e2d150c6e975e8119ebbf1dfeba
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 1
+
+
+--- FETCH START ---
+Account: act_953718530909814, User: 11, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+<<<<<<< HEAD
+API Returned Ads: 2
+
+
+--- FETCH START ---
+Account: act_1606114613341926, User: 11, Campaigns: 1
+=======
+API Returned Ads: 1
+
+
+--- FETCH START ---
+Account: act_953718530909814, User: 11, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 1
+
+
+--- FETCH START ---
+Account: act_891444314033867, User: 11, Campaigns: 1
+
+
+--- FETCH START ---
+Account: act_891444314033867, User: 11, Campaigns: 1
+
+
+--- FETCH START ---
+Account: act_891444314033867, User: 11, Campaigns: 1
+
+
+--- FETCH START ---
+Account: act_891444314033867, User: 50, Campaigns: 1
+>>>>>>> 1d09e117b3184e2d150c6e975e8119ebbf1dfeba
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 2
+
+
+--- FETCH START ---
+<<<<<<< HEAD
+Account: act_1741200377316716, User: 11, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 1
+
+
+--- FETCH START ---
+Account: act_1741200377316716, User: 11, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 1
+
+
+--- FETCH START ---
+Account: act_1741200377316716, User: 11, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 1
+
+
+--- FETCH START ---
+Account: act_1741200377316716, User: 11, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 1
+
+
+--- FETCH START ---
+Account: act_1741200377316716, User: 11, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 1
+
+
+--- FETCH START ---
+Account: act_1606114613341926, User: 11, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 1
+
+
+--- FETCH START ---
+Account: act_1606114613341926, User: 11, Campaigns: 0
+Creds Found: True
+Going to API Fetch...
+=======
+Account: act_891444314033867, User: 50, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 2
+
+
+--- FETCH START ---
+Account: act_891444314033867, User: 50, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 2
+>>>>>>> 1d09e117b3184e2d150c6e975e8119ebbf1dfeba
+
+
+--- FETCH START ---
+Account: act_1741200377316716, User: 11, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 1
+
+
+--- FETCH START ---
+Account: act_891444314033867, User: 50, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 2
+
+
+--- FETCH START ---
+Account: act_891444314033867, User: 50, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 2
+
+
+--- FETCH START ---
+Account: act_891444314033867, User: 50, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 2
+
+
+--- FETCH START ---
+Account: act_891444314033867, User: 50, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 2
+
+
+--- FETCH START ---
+Account: act_891444314033867, User: 50, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 2
+
+
+--- FETCH START ---
+Account: act_891444314033867, User: 50, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 2
+
+
+--- FETCH START ---
+Account: act_891444314033867, User: 50, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 2
+
+
+--- FETCH START ---
+Account: act_891444314033867, User: 50, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 2
+
+
+--- FETCH START ---
+Account: act_891444314033867, User: 50, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 2
+
+
+--- FETCH START ---
+Account: act_891444314033867, User: 50, Campaigns: 1
+Creds Found: True
+Going to API Fetch...
+API Returned Ads: 2
